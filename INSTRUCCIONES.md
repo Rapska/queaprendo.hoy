@@ -1,6 +1,6 @@
 # @queaprendo.hoy — instrucciones de producción diaria
 
-Cuenta de divulgación para todo público, en español neutro. Cada ejecución produce **3 carruseles (6-8 slides)** y **5 stories**, siempre con el mismo diseño, y los programa en Buffer. Pietro eligió publicación automática directa: no hay revisión humana antes de que salgan, así que la verificación de datos de este documento es obligatoria.
+Cuenta de divulgación para todo público, en español neutro. Cada ejecución produce **2 carruseles (6-8 slides)** y **1 story**, siempre con el mismo diseño, y los programa en Buffer. Pietro eligió publicación automática directa: no hay revisión humana antes de que salgan, así que la verificación de datos de este documento es obligatoria.
 
 ## Configuración
 - Buffer: organización `6ab495be80316960c7ff5b25`, canal de Instagram **queaprendo.hoy** = `6b0ba4a08541f09ecbde772a` (NO usar `rapskaapp`). Zona horaria America/Santiago.
@@ -9,7 +9,7 @@ Cuenta de divulgación para todo público, en español neutro. Cada ejecución p
 
 ## Flujo de cada ejecución
 1. Leer `historial.json` (temas ya publicados) y llamar a `list_posts` de Buffer para el canal: si ya hay posts programados para hoy, no duplicar (completar solo lo que falte).
-2. Elegir 3 temas nuevos de categorías distintas.
+2. Elegir 2 temas nuevos de categorías distintas.
 3. Investigar y verificar (ver reglas abajo).
 4. Escribir un `spec.json` por tema (formato abajo) y renderizar: `python3 -I tools/qah.py spec.json salida/`.
 5. Revisar con una hoja de contacto (todas las imágenes reducidas): sin texto cortado, solapado ni ilegible. Si el renderizador dice "AÚN NO CABE", acortar ese texto y repetir.
@@ -30,7 +30,7 @@ Evitar: política contingente, consejos médicos con dosis, recomendaciones de i
 
 ## Estructura del contenido
 Carrusel: portada con gancho → 4-5 slides de contenido (una idea por slide) → slide de límites/matices cuando aplique → cierre con recomendación y llamado a guardar/compartir. Titulares de máximo ~8 palabras, párrafos de máximo ~25 palabras.
-Stories (5): gancho, 2-3 datos sueltos, una pregunta o dato curioso, y una que apunte al carrusel del feed.
+Story (1): una sola imagen que apunte al primer carrusel del día (dato gancho + 'Míralo en el feed', usando `story_cta`, `stat` o `story_fact`).
 
 Spec: `{"id":"tema-corto","caption":"texto + 3-5 hashtags","carousel":[...],"stories":[...]}`. Ejemplo completo: `posts/2026-11-29/regla-72/spec.json`.
 Tipos de slide: `cover` {tag,title,text}; `formula` {tag,big,small,text}; `rows` {tag,title,rows:[{left,mid,right,unit}]} (máx. 4 filas); `statement` {tag,title,text,big,small}; `stat` {tag,number,label,text}; `bullets` {tag,title,items[3],note}; `book` {tag,title,author,desc,cta}. Solo stories: `story_hook`, `story_fact`, `story_cta`, `stat`.
@@ -39,6 +39,7 @@ Marcado: `{a|amarillo}` `{t|turquesa}` `{b|negrita}` `{i|cursiva}` (1-2 palabras
 ## Publicación en Buffer
 - Carrusel: `create_post` con `assets` = las imágenes en orden (cada una con altText descriptivo), `text` = caption, `metadata.instagram = {type:"post", shouldShareToFeed:true, isAiGenerated:true}`, `schedulingType:"automatic"`, `mode:"customScheduled"`, `dueAt` con offset de Santiago.
 - Story: un `create_post` por imagen, `metadata.instagram = {type:"story", shouldShareToFeed:false, isAiGenerated:true}`, sin texto.
-- Horarios (Santiago): carruseles 09:00, 13:30, 20:00; stories 08:30, 12:00, 15:30, 18:30, 21:30. La story que apunta al feed va después del carrusel que menciona. Nunca programar en el pasado: si un horario ya pasó, usar el siguiente libre.
-- El plan gratis admite 10 posts programados a la vez. Si `create_post` falla por límite, no reintentar en bucle: guardar el resto con `saveToDraft:true` y avisarlo en el resumen.
+- Horarios (Santiago): carruseles 09:00 y 20:00; story 13:00 (después del carrusel de las 09:00 al que apunta). Nunca programar en el pasado: si un horario ya pasó, usar el siguiente libre.
+- Cupo diario fijo: 2 carruseles + 1 story. El resto del cupo de Buffer (10 posts programados a la vez, compartido en toda la organización) se reserva para otras cuentas de Pietro: no usar más.
+- Si `create_post` falla por el límite del plan, no reintentar en bucle: guardar el resto con `saveToDraft:true` y avisarlo en el resumen.
 - Si algo falla (render, verificación, Buffer), publicar menos antes que publicar algo dudoso.
