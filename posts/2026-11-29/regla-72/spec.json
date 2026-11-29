@@ -1,0 +1,15 @@
+{"id":"regla-72","caption":"¿En cuánto tiempo se duplica tu dinero? 💰 Divide 72 entre la tasa de interés anual y tienes la respuesta aproximada. Guárdalo y compártelo con alguien que quiera entender el interés compuesto. Contenido educativo, no es asesoría financiera.\n\n#finanzaspersonales #interescompuesto #educacionfinanciera #ahorro #aprenderhoy",
+"carousel":[
+{"kind":"cover","tag":"Finanzas personales","title":"¿En cuánto tiempo se {a|duplica} tu dinero?","text":"Un truco de 3 segundos. Sin calculadora."},
+{"kind":"formula","tag":"La regla del 72","big":"{a|72} ÷ tasa anual","small":"= años para duplicar tu dinero","text":"Divide 72 entre el interés anual que ganas. El resultado es el tiempo aproximado que tarda tu dinero en duplicarse."},
+{"kind":"rows","tag":"Pruébalo","title":"Mismo dinero, {a|distinto ritmo}","rows":[{"left":"2%","mid":"72 ÷ 2 =","right":"36","unit":"años"},{"left":"6%","mid":"72 ÷ 6 =","right":"12","unit":"años"},{"left":"8%","mid":"72 ÷ 8 =","right":"9","unit":"años"},{"left":"12%","mid":"72 ÷ 12 =","right":"6","unit":"años"}]},
+{"kind":"statement","tag":"También al revés","title":"¿Quieres duplicar tu dinero en {a|10 años}?","big":"{a|72} ÷ 10 = {t|7,2%}","small":"es el rendimiento anual que necesitas"},
+{"kind":"statement","tag":"Dato curioso","title":"Tiene más de {a|500 años}","text":"La primera referencia conocida a esta regla aparece en la {i|Summa de arithmetica}, un manual de matemáticas y contabilidad que Luca Pacioli publicó en 1494."},
+{"kind":"bullets","tag":"Ojo con esto","title":"Es un atajo, {a|no magia}","items":["{b|Es una aproximación.} Funciona mejor con tasas entre 6% y 10%.","{b|Supone que reinviertes} las ganancias y no tocas el dinero.","{b|La inflación importa:} duplicar el monto no es duplicar lo que puedes comprar."],"note":"Contenido educativo. No es asesoría financiera."},
+{"kind":"book","tag":"Para seguir aprendiendo","title":"La psicología del dinero","author":"Morgan Housel · 2020","desc":"Por qué te va mejor con el dinero por cómo te comportas, más que por lo que sabes.","cta":"Guarda este post y compártelo con alguien que lo necesite."}
+],
+"stories":[
+{"kind":"story_hook","tag":"Finanzas personales","title":"¿Sabías que hay un truco para saber cuándo se {a|duplica} tu dinero?","text":"Desliza para verlo."},
+{"kind":"stat","tag":"La regla del 72","number":"72 ÷ %","label":"= años para duplicar tu dinero","text":"Al 8% anual: 72 ÷ 8 = {a|9 años}."},
+{"kind":"story_cta","tag":"Hoy en el feed","title":"La regla del 72","author":"Carrusel nuevo","desc":"Cuánto tarda tu dinero en duplicarse, con ejemplos y sus límites.","cta":"Míralo en el último post."}
+]}

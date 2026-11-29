@@ -1,0 +1,17 @@
+[
+  {
+    "fecha": "2026-11-29",
+    "id": "regla-72",
+    "tema": "La regla del 72 (cuánto tarda en duplicarse el dinero)",
+    "categoria": "finanzas personales",
+    "libro_recomendado": "La psicología del dinero — Morgan Housel (2020)",
+    "fuentes": [
+      "https://www.lanacion.com.ar/estados-unidos/la-regla-del-72-el-atajo-matematico-para-duplicar-tu-dinero-con-intereses-nid27072024/",
+      "https://www.bbvamijubilacion.es/blog/como-elegir-entre-las-mejores-opciones-de-ahorro-para-una-familia/",
+      "https://www.cronista.com/finanzas-mercados/regla-del-72-una-herramienta-para-estimar-en-cuantos-anos-se-duplica-un-capital/",
+      "https://en.wikipedia.org/wiki/The_Psychology_of_Money",
+      "https://www.panmacmillan.com/authors/morgan-housel/the-psychology-of-money/9780857197689"
+    ],
+    "nota": "El dato de Luca Pacioli (Summa de arithmetica, 1494) viene de conocimiento previo; las fuentes consultadas solo dicen 'más de 500 años'."
+  }
+]
