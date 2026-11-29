@@ -15,5 +15,22 @@
       "https://en.wikipedia.org/wiki/Rule_of_72"
     ],
     "nota": "Dato de Luca Pacioli (Summa de arithmetica, 1494) verificado el 2026-11-29 con Rankia y Wikipedia."
+  },
+  {
+    "fecha": "2026-11-29",
+    "id": "paradoja-cumpleanos",
+    "tema": "La paradoja del cumpleaños (23 personas, 50,7%)",
+    "categoria": "datos curiosos / ciencia",
+    "libro_recomendado": "How Not to Be Wrong — Jordan Ellenberg (2014)",
+    "fuentes": [
+      "https://math.hmc.edu/funfacts/birthday-problem/",
+      "https://www.scientificamerican.com/article/bring-science-home-probability-birthday-paradox/",
+      "https://www.livescience.com/what-is-birthday-paradox",
+      "https://statisticsbyjim.com/fun/birthday-problem/",
+      "https://courses.cs.washington.edu/courses/cse312/26sp/files/notes/birthday_paradox.html",
+      "https://www.publishersweekly.com/9781594205224",
+      "https://www.penguinrandomhouse.com/books/312349/how-not-to-be-wrong-by-jordan-ellenberg/9780698163843"
+    ],
+    "nota": "Verificado 2026-11-29: 23 personas >50% (HMC, SciAm, UW, LiveScience, SBJ); 50,73% (LiveScience, SBJ); 57 personas ~99% (HMC, LiveScience, SBJ); 253 parejas (SciAm, SBJ); supuestos 365 días/uniforme (UW, LiveScience, SBJ). Descartado por falta de 2 fuentes: efecto de cumpleaños no uniformes, 70 personas=99,9%, garantía con 366. Libro: edición en inglés; no se confirmó edición en español, por eso se usa el título original."
   }
 ]

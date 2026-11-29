@@ -1,0 +1,11 @@
+{"id":"paradoja-cumpleanos","caption":"¿Cuántas personas necesitas en una sala para que dos cumplan el mismo día? 🎂 Con solo 23, la probabilidad ya supera el 50%. Guárdalo y compártelo con alguien que cumpla años pronto.\n\n#datoscuriosos #matematicas #probabilidad #ciencia #aprenderhoy",
+"carousel":[
+{"kind":"cover","tag":"Datos curiosos","title":"¿Cuántas personas para que {a|dos} cumplan el mismo día?","text":"La respuesta es mucho menor de lo que crees."},
+{"kind":"stat","tag":"La respuesta","number":"23","label":"personas en una sala","text":"Con 23 personas, la probabilidad de que dos compartan cumpleaños es de {a|50,7%}."},
+{"kind":"statement","tag":"¿Por qué?","title":"No comparas solo tu fecha: comparas {a|todas las parejas}","text":"Tú contarías 22 comparaciones. Pero entre 23 personas hay {a|253 parejas} posibles, y cualquiera puede coincidir."},
+{"kind":"stat","tag":"Casi seguro","number":"57","label":"personas","text":"Con 57 personas, la probabilidad ya ronda el {a|99%}."},
+{"kind":"statement","tag":"El truco del cálculo","title":"Es más fácil calcular lo {a|contrario}","big":"{a|1 −} P(nadie coincide)","small":"se multiplican las probabilidades de que cada fecha sea distinta"},
+{"kind":"bullets","tag":"Ojo con esto","title":"Sorprende, pero tiene {a|supuestos}","items":["{b|Supone 365 días} y deja fuera el 29 de febrero.","{b|Supone fechas igual de probables} para todos los cumpleaños.","{b|Es probabilidad, no certeza:} un grupo de 23 puede no tener ninguna coincidencia."],"note":"Se llama paradoja porque la intuición suele fallar."},
+{"kind":"book","tag":"Para seguir aprendiendo","title":"How Not to Be Wrong","author":"Jordan Ellenberg · 2014","desc":"Matemáticas para razonar mejor: loterías, estadística y riesgos de la vida real.","cta":"Guarda este post y compártelo con alguien que lo necesite."}
+],
+"stories":[]}
