@@ -32,5 +32,37 @@
       "https://www.penguinrandomhouse.com/books/312349/how-not-to-be-wrong-by-jordan-ellenberg/9780698163843"
     ],
     "nota": "Verificado 2026-11-29: 23 personas >50% (HMC, SciAm, UW, LiveScience, SBJ); 50,73% (LiveScience, SBJ); 57 personas ~99% (HMC, LiveScience, SBJ); 253 parejas (SciAm, SBJ); supuestos 365 días/uniforme (UW, LiveScience, SBJ). Descartado por falta de 2 fuentes: efecto de cumpleaños no uniformes, 70 personas=99,9%, garantía con 366. Libro: edición en inglés; no se confirmó edición en español, por eso se usa el título original."
+  },
+  {
+    "fecha": "2026-11-30",
+    "id": "curva-olvido",
+    "tema": "La curva del olvido de Ebbinghaus (1885) y cómo frenar el olvido",
+    "categoria": "psicología / aprendizaje",
+    "libro_recomendado": "Make It Stick — Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel (Harvard University Press, 2014)",
+    "fuentes": [
+      "https://www.britannica.com/biography/Hermann-Ebbinghaus",
+      "https://en.wikipedia.org/wiki/Forgetting_curve",
+      "https://www.yorku.ca/pclassic/Ebbinghaus/wozniak.htm",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4492928",
+      "https://source.washu.edu/2014/04/science-of-learning-book-offers-tips-to-make-it-stick/",
+      "https://www.timeshighereducation.com/books/make-it-stick-the-science-of-successful-learning-by-peter-c-brown-henry-l-roediger-iii-and-mark-a-mcdaniel/2012346.article"
+    ],
+    "nota": "Verificado 2026-11-30: Über das Gedächtnis 1885, autoexperimentación (Britannica, Wozniak/yorku, Wikipedia); ~2.300 sílabas sin sentido, WID/ZOF (Britannica, yorku, Wikipedia); método de ahorro (yorku, PMC, Wikipedia); replicación 2015 con resultados similares y 1 sujeto (PMC, Wikipedia); espaciar y practicar recuperación (WashU, THE, yorku para práctica distribuida). Descartado por falta de 2 fuentes verificadas: porcentajes exactos de olvido por intervalo, 'se reduce a la mitad en días', salto a las 24 h. Libro: edición en inglés; no se confirmó edición en español."
+  },
+  {
+    "fecha": "2026-11-30",
+    "id": "polilla-hopper",
+    "tema": "La polilla de la Harvard Mark II (1947) y el origen de la palabra 'bug'",
+    "categoria": "informática / historia",
+    "libro_recomendado": "Grace Hopper and the Invention of the Information Age — Kurt W. Beyer (MIT Press, 2009)",
+    "fuentes": [
+      "https://www.si.edu/object/log-book-computer-bug:nmah_334663",
+      "https://daily.jstor.org/the-bug-in-the-computer-bug-story",
+      "https://www.computerhistory.org/tdih/September/09/",
+      "https://spectrum.ieee.org/the-institute/ieee-history/did-you-know-edison-coined-the-term-bug",
+      "https://mitpressbookstore.mit.edu/book/9780262517263",
+      "https://www.sciencenews.org/article/grace-hopper-and-invention-information-age-kurt-w-beyer"
+    ],
+    "nota": "Verificado 2026-11-30: 9-sep-1947, Harvard Mark II, polilla pegada en el cuaderno con 'first actual case of bug being found' (CHM, Smithsonian, JSTOR); Edison usó 'bug' en 1878 (IEEE, JSTOR); Hopper no figura como quien la encontró, el cuaderno probablemente no era suyo (Smithsonian, JSTOR, CHM); cuaderno en la colección del Smithsonian, hoy no exhibido (Smithsonian, JSTOR). Libro confirmado (MIT Press 2009: Science News y MIT Press Bookstore). Se evitó afirmar que Hopper encontró la polilla y el número de relé (solo una fuente)."
   }
 ]

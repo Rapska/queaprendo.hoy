@@ -1,0 +1,13 @@
+{"id":"curva-olvido","caption":"¿Por qué olvidas lo que estudiaste? 🧠 En 1885, Hermann Ebbinghaus se usó a sí mismo para medir la memoria, y un estudio de 2015 repitió su experimento con resultados similares. Guárdalo y compártelo con quien esté estudiando.\n\n#psicologia #memoria #estudiar #aprendizaje #aprenderhoy",
+"carousel":[
+{"kind":"cover","tag":"Psicología","title":"¿Por qué {a|olvidas} lo que estudiaste?","text":"Un psicólogo alemán lo midió en 1885."},
+{"kind":"statement","tag":"Hermann Ebbinghaus","title":"Se usó a sí mismo como {a|sujeto de estudio}","text":"En 1885 publicó {i|Über das Gedächtnis}, un estudio sobre la memoria con datos que obtuvo de sí mismo."},
+{"kind":"stat","tag":"Su material","number":"2.300","label":"sílabas {a|sin sentido}","text":"Sílabas como WID o ZOF, para medir la memoria sin que el significado ayudara."},
+{"kind":"statement","tag":"Su método","title":"Medía cuánto {a|esfuerzo} le ahorraba repasar","text":"Aprendía una lista y la volvía a aprender después. Si necesitaba menos repeticiones, algo había quedado en su memoria."},
+{"kind":"statement","tag":"¿Se confirmó?","title":"En 2015 se {a|repitió} el experimento","text":"Un estudio replicó su método y obtuvo resultados similares a los datos originales. Participó una sola persona."},
+{"kind":"bullets","tag":"Cómo frenar el olvido","title":"Tres ideas para {a|recordar más}","items":["{b|Espacia el repaso:} volver al tema cada cierto tiempo rinde más que estudiar todo de una vez.","{b|Practica recordar:} intentar sacar la idea de memoria rinde más que releer.","{b|Mezcla temas} relacionados en vez de cerrar uno antes de pasar al siguiente."],"note":"Ebbinghaus usó sílabas sin sentido; con material con significado recuerdas distinto."},
+{"kind":"book","tag":"Para seguir aprendiendo","title":"Make It Stick","author":"Brown, Roediger y McDaniel · 2014","desc":"The Science of Successful Learning: qué dice la ciencia para estudiar y recordar mejor.","cta":"Guarda este post y compártelo con quien estudia."}
+],
+"stories":[
+{"kind":"story_fact","tag":"Psicología","title":"En 1885 un psicólogo se usó a sí mismo para medir el {a|olvido}","text":"Míralo en el feed."}
+]}

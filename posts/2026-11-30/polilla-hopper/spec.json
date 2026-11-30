@@ -1,0 +1,11 @@
+{"id":"polilla-hopper","caption":"¿El primer bug informático fue una polilla? 🪲 En 1947 apareció una en la Harvard Mark II, pero la palabra bug ya se usaba desde el siglo XIX. Guárdalo y compártelo con alguien que programe.\n\n#informatica #historia #programacion #gracehopper #aprenderhoy",
+"carousel":[
+{"kind":"cover","tag":"Historia de la informática","title":"El primer {a|bug} fue una polilla… ¿o no?","text":"La historia real es más interesante."},
+{"kind":"statement","tag":"9 de septiembre de 1947","title":"Una polilla se coló en una {a|computadora}","text":"En la Harvard Mark II, un equipo encontró una polilla atrapada entre los contactos de un relé."},
+{"kind":"statement","tag":"La anotación","title":"La pegaron en el {a|cuaderno} de registro","text":"Con una nota: {i|“first actual case of bug being found”}. Es decir, primer caso real de bicho encontrado."},
+{"kind":"stat","tag":"Ojo","number":"1878","label":"ya se hablaba de {a|bugs}","text":"Thomas Edison escribió ese año sobre “bugs”, las pequeñas fallas de un aparato. La palabra es anterior a la polilla."},
+{"kind":"statement","tag":"¿Y Grace Hopper?","title":"¿La encontró {a|Hopper}?","text":"Las fuentes no dicen que ella la encontrara. Estaba en el equipo y ayudó a hacer famosa la historia."},
+{"kind":"bullets","tag":"Qué es cierto y qué no","title":"Entre {a|hecho} y mito","items":["{b|Cierto:} en 1947 apareció una polilla en la Harvard Mark II.","{b|Cierto:} el cuaderno con la polilla está en la colección del Smithsonian.","{b|Mito:} que el término {i|bug} naciera ahí. Se usaba desde el siglo XIX."],"note":"Fuentes: Smithsonian, Computer History Museum, JSTOR Daily."},
+{"kind":"book","tag":"Para seguir aprendiendo","title":"Grace Hopper and the Invention of the Information Age","author":"Kurt W. Beyer · MIT Press, 2009","desc":"Biografía de la pionera que creó herramientas para programar sin escribir solo ceros y unos.","cta":"Guarda este post y compártelo con quien programa."}
+],
+"stories":[]}
