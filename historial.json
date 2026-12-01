@@ -64,5 +64,39 @@
       "https://www.sciencenews.org/article/grace-hopper-and-invention-information-age-kurt-w-beyer"
     ],
     "nota": "Verificado 2026-11-30: 9-sep-1947, Harvard Mark II, polilla pegada en el cuaderno con 'first actual case of bug being found' (CHM, Smithsonian, JSTOR); Edison usó 'bug' en 1878 (IEEE, JSTOR); Hopper no figura como quien la encontró, el cuaderno probablemente no era suyo (Smithsonian, JSTOR, CHM); cuaderno en la colección del Smithsonian, hoy no exhibido (Smithsonian, JSTOR). Libro confirmado (MIT Press 2009: Science News y MIT Press Bookstore). Se evitó afirmar que Hopper encontró la polilla y el número de relé (solo una fuente)."
+  },
+  {
+    "fecha": "2026-12-01",
+    "id": "pulpo-corazones",
+    "tema": "El pulpo: tres corazones y sangre azul (hemocianina)",
+    "categoria": "ciencia / datos curiosos",
+    "libro_recomendado": "Other Minds: The Octopus, the Sea, and the Deep Origins of Consciousness — Peter Godfrey-Smith (Farrar, Straus and Giroux, 2016)",
+    "fuentes": [
+      "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/",
+      "https://www.livescience.com/how-many-hearts-does-an-octopus-have",
+      "https://www.scientificamerican.com/blog/octopus-chronicles/octopuses-survive-sub-zero-temps-thanks-to-specialized-blue-blood/",
+      "https://www.sciencefocus.com/nature/why-does-an-octopus-have-more-than-one-heart",
+      "https://www.publishersweekly.com/9780374227760",
+      "https://academic.macmillan.com/academictrade/9780374537197/otherminds",
+      "https://en.wikipedia.org/wiki/Other_Minds:_The_Octopus,_the_Sea,_and_the_Deep_Origins_of_Consciousness"
+    ],
+    "nota": "Verificado 2026-12-01: tres corazones, dos branquiales y uno sistémico (Smithsonian, Live Science, BBC Science Focus; SciAm lo menciona); corazón principal se detiene al nadar y prefieren reptar (Smithsonian, Live Science; esta dice 'unos instantes' y que no se sabe por qué); hemocianina con cobre, sangre azul (4 fuentes); mejor que la hemoglobina con frío/poco oxígeno (Smithsonian, Live Science, SciAm); menos eficiente a temperatura ambiente (Live Science, BBC Science Focus); explicaciones distintas de por qué tres corazones (Live Science: presión sanguínea; BBC: compensar la hemocianina). Descartado por una sola fuente: dos tercios de las neuronas en los brazos (solo Smithsonian). NOAA no se pudo leer. Libro: autor y editorial en Publishers Weekly/Macmillan; el año 2016 se apoya en Wikipedia y en la fecha de la reseña de PW (sep. 2016); edición en inglés."
+  },
+  {
+    "fecha": "2026-12-01",
+    "id": "tecnica-pomodoro",
+    "tema": "La técnica Pomodoro: origen, nombre y reglas",
+    "categoria": "productividad",
+    "libro_recomendado": "The Pomodoro Technique — Francesco Cirillo (Crown Currency, 2018; edición UK: Virgin Books, 2018)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Pomodoro_Technique",
+      "https://arc.duke.edu/pomodoro-technique",
+      "https://www.faasafety.gov/files/events/SO/SO15/2024/SO15134204/Cirillo_--_Pomodoro_Technique.pdf",
+      "https://www.weforum.org/stories/jobs-and-the-future-of-work/could-the-pomodoro-technique-make-you-more-productive/",
+      "https://www.penguinrandomhouse.com/books/555557/the-pomodoro-technique-by-francesco-cirillo/",
+      "https://openlibrary.org/books/OL26975227M",
+      "https://www.penguin.co.uk/books/435991/the-pomodoro-technique-by-francesco-cirillo/9780753548387"
+    ],
+    "nota": "Verificado 2026-12-01: creada por Francesco Cirillo a fines de los 80 como estudiante universitario (Wikipedia, Duke, manual de Cirillo); nombre por el temporizador de cocina con forma de tomate (Wikipedia, Duke, manual de Cirillo); 25 min de trabajo + ~5 de descanso (Duke, WEF, manual de Cirillo; Wikipedia dice 5-10 y el manual 3-5 en otra sección, por eso se dijo 'unos 5'); descanso largo cada 4 pomodoros de 15-30 min (Duke, WEF, manual de Cirillo); un pomodoro no se divide y se anula si se interrumpe del todo (Wikipedia, manual de Cirillo). Descartado por una sola fuente: estudio de 25 vs 35 estudiantes y scoping review 2025 (solo Wikipedia), intervalos 52/17 (solo Duke); no se afirma nada sobre eficacia. Libro 2018 confirmado en PRH, Open Library y Penguin UK."
   }
 ]

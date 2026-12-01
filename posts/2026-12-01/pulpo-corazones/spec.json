@@ -1,0 +1,11 @@
+{"id":"pulpo-corazones","caption":"¿Sabías que el pulpo tiene tres corazones? 🐙 Y su sangre es azul porque usa cobre para llevar el oxígeno. Guárdalo y compártelo con alguien que ame el mar.\n\n#ciencia #pulpo #biologia #animales #aprenderhoy",
+"carousel":[
+{"kind":"cover","tag":"Ciencia","title":"El pulpo tiene {a|tres corazones} y sangre azul","text":"¿Para qué le sirve todo eso?"},
+{"kind":"statement","tag":"Tres corazones","title":"Dos para las {a|branquias}, uno para el cuerpo","text":"Dos corazones envían la sangre a las branquias. El tercero la reparte al resto del cuerpo."},
+{"kind":"statement","tag":"Un detalle raro","title":"Al nadar, su corazón principal {a|se detiene}","text":"Se para unos instantes y nadie sabe bien por qué. Por eso suelen preferir reptar."},
+{"kind":"statement","tag":"Sangre azul","title":"Su sangre usa {a|cobre}","text":"Una proteína llamada hemocianina lleva el oxígeno con cobre, y eso hace que la sangre se vea azul."},
+{"kind":"stat","tag":"¿Para qué sirve?","number":"Frío","label":"y poco {a|oxígeno}","text":"En agua fría o con poco oxígeno, la hemocianina transporta oxígeno mejor que la hemoglobina."},
+{"kind":"bullets","tag":"Qué es cierto y qué se discute","title":"Entre {a|hecho} y debate","items":["{b|Cierto:} tienen tres corazones, dos branquiales y uno principal.","{b|Ojo:} a temperatura ambiente la hemocianina rinde menos que la hemoglobina.","{b|Debate:} los expertos explican de formas distintas por qué necesitan tres."],"note":"Fuentes: Smithsonian, Live Science, Scientific American, BBC Science Focus."},
+{"kind":"book","tag":"Para seguir aprendiendo","title":"Other Minds","author":"Peter Godfrey-Smith · Farrar, Straus and Giroux, 2016","desc":"Un filósofo de la ciencia explora la mente del pulpo y los orígenes de la conciencia.","cta":"Guarda este post y compártelo con quien ama el mar."}
+],
+"stories":[{"kind":"story_fact","tag":"Ciencia","title":"Un animal tiene {a|tres corazones} y sangre azul","text":"Míralo en el feed."}]}
