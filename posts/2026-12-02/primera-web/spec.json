@@ -1,0 +1,13 @@
+{"id":"primera-web","caption":"¿Sabías que la Web nació con una nota de su jefe que decía «Vague but exciting»? 🌐 Te cuento cómo pasó de una propuesta en el CERN a un software libre para todos. Guárdalo y compártelo con alguien curioso de la tecnología.\n\n#historiadeinternet #worldwideweb #tecnologia #curiosidades #aprenderhoy",
+"carousel":[
+{"kind":"cover","tag":"Informática · Historia","title":"Así nació la {a|Web}","text":"Una propuesta, una nota de su jefe y una decisión que la abrió al mundo."},
+{"kind":"stat","tag":"Marzo de 1989","number":"1989","label":"la propuesta","text":"En el CERN, Tim Berners-Lee escribió una propuesta para compartir información entre científicos."},
+{"kind":"statement","tag":"La nota de su jefe","title":"«Vague but {a|exciting}»","text":"Eso anotó a mano Mike Sendall, jefe de Berners-Lee, en la propuesta. Significa «vaga, pero emocionante»."},
+{"kind":"stat","tag":"Fines de 1990","number":"1990","label":"primer servidor y navegador","text":"Ya funcionaban el primer servidor y navegador. La primera web vivía en info.cern.ch, en un computador NeXT."},
+{"kind":"statement","tag":"30 de abril de 1993","title":"El CERN {a|libera} el software de la Web","text":"Renunció a sus derechos sobre el código: cualquiera podía usarlo, copiarlo, modificarlo y distribuirlo."},
+{"kind":"bullets","tag":"Resumen","title":"La Web en {a|tres pasos}","items":["{b|Marzo de 1989:} propuesta de Berners-Lee en el CERN.","{b|Fines de 1990:} primer servidor y navegador funcionando.","{b|1991 y 1993:} el software se difunde y el CERN lo libera."],"note":"Fuentes: CERN y W3C."},
+{"kind":"book","tag":"Para seguir aprendiendo","title":"Weaving the Web","author":"Tim Berners-Lee y Mark Fischetti · 1999","desc":"El origen y el diseño original de la Web, contados por su inventor.","cta":"Guarda este post y compártelo con alguien que lo necesite."}
+],
+"stories":[
+{"kind":"stat","tag":"Informática · Historia","number":"1993","label":"el año en que el CERN liberó el software de la Web","text":"Míralo en el feed."}
+]}

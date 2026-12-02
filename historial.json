@@ -98,5 +98,38 @@
       "https://www.penguin.co.uk/books/435991/the-pomodoro-technique-by-francesco-cirillo/9780753548387"
     ],
     "nota": "Verificado 2026-12-01: creada por Francesco Cirillo a fines de los 80 como estudiante universitario (Wikipedia, Duke, manual de Cirillo); nombre por el temporizador de cocina con forma de tomate (Wikipedia, Duke, manual de Cirillo); 25 min de trabajo + ~5 de descanso (Duke, WEF, manual de Cirillo; Wikipedia dice 5-10 y el manual 3-5 en otra sección, por eso se dijo 'unos 5'); descanso largo cada 4 pomodoros de 15-30 min (Duke, WEF, manual de Cirillo); un pomodoro no se divide y se anula si se interrumpe del todo (Wikipedia, manual de Cirillo). Descartado por una sola fuente: estudio de 25 vs 35 estudiantes y scoping review 2025 (solo Wikipedia), intervalos 52/17 (solo Duke); no se afirma nada sobre eficacia. Libro 2018 confirmado en PRH, Open Library y Penguin UK."
+  },
+  {
+    "fecha": "2026-12-02",
+    "id": "primera-web",
+    "tema": "El nacimiento de la World Wide Web en el CERN (1989-1993)",
+    "categoria": "informática / historia",
+    "libro_recomendado": "Weaving the Web — Tim Berners-Lee y Mark Fischetti (HarperSanFrancisco, 1999)",
+    "fuentes": [
+      "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/",
+      "https://www.w3.org/History.html",
+      "https://home.cern/science/computing/the-birth-of-the-web/licensing-web/",
+      "https://home.cern/science/computing/the-birth-of-the-web/",
+      "https://www.w3.org/community/webhistory/2012/10/30/vague-but-exciting/",
+      "https://info.cern.ch/Proposal.html",
+      "https://www.computerhistory.org/collections/catalog/102632048",
+      "https://en.wikipedia.org/wiki/Weaving_the_Web"
+    ],
+    "nota": "Verificado 2026-12-02: propuesta en marzo de 1989 en el CERN (CERN short history, W3C History, info.cern.ch); nota manuscrita de Mike Sendall 'Vague but exciting' (W3C webhistory, info.cern.ch); primer servidor y navegador a fines de 1990 e info.cern.ch en un NeXT (CERN short history, W3C History, CERN birth of the web); 30-abr-1993 CERN renuncia a derechos del código y permite usar, copiar, modificar y distribuir (CERN licensing, CERN birth of the web, W3C History). Descartado: detalles de 1991 (marzo/mayo/agosto, solo W3C con matices del CERN) y 'royalty-free' en 1993 (la frase aparece en la licencia de 1994). Libro confirmado en Computer History Museum (HarperSanFrancisco 1999) y Wikipedia (Harper 1999); edición en inglés."
+  },
+  {
+    "fecha": "2026-12-02",
+    "id": "origen-enie",
+    "tema": "El origen de la letra ñ (abreviatura de nn de los escribas medievales)",
+    "categoria": "idiomas",
+    "libro_recomendado": "Breve historia de la lengua española — David A. Pharies (University of Chicago Press, 2007)",
+    "fuentes": [
+      "https://theconversation.com/where-does-the-n-come-from-the-history-of-a-very-special-spanish-letter-206628",
+      "https://www.lanacion.com.ar/lifestyle/cual-es-el-origen-de-la-letra-n-nid24052023/",
+      "https://www.udep.edu.pe/castellanoactual/sobre-la-ene/",
+      "https://libcat.library.tamu.edu/Record/in00005708280",
+      "https://www.abebooks.fr/9780226666808/Breve-Historia-Lengua-Espanola-Brief-0226666808/plp"
+    ],
+    "nota": "Verificado 2026-12-02: sonido ausente en latín, annus > año, escritura con ni/gn/nn (The Conversation, La Nación; UDEP para nn/gn/ni); nn abreviada con n y virgulilla para ahorrar tiempo, papel y tinta (The Conversation, La Nación; UDEP: copistas, costo de tiempo, tinta y pergamino); Alfonso X siglo XIII clave para fijarla (The Conversation, La Nación, UDEP); Nebrija 1492 (las tres); RAE 1803 como letra inicial diferenciada (The Conversation, La Nación; UDEP: entrada propia); nh (portugués), gn (francés, italiano) y ny (catalán) (La Nación, UDEP); gallego adoptó ñ (La Nación, UDEP). Descartado: intento de teclados de 1991 (solo The Conversation), RAE/DPD y Ortografía RAE no se pudieron leer. Libro: Pharies, University of Chicago Press, 2007 (AbeBooks) y 2ª ed. 2015 (TAMU); no se verificó su cobertura de la ñ, por eso la descripción es general."
   }
 ]
