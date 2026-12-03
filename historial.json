@@ -131,5 +131,41 @@
       "https://www.abebooks.fr/9780226666808/Breve-Historia-Lengua-Espanola-Brief-0226666808/plp"
     ],
     "nota": "Verificado 2026-12-02: sonido ausente en latín, annus > año, escritura con ni/gn/nn (The Conversation, La Nación; UDEP para nn/gn/ni); nn abreviada con n y virgulilla para ahorrar tiempo, papel y tinta (The Conversation, La Nación; UDEP: copistas, costo de tiempo, tinta y pergamino); Alfonso X siglo XIII clave para fijarla (The Conversation, La Nación, UDEP); Nebrija 1492 (las tres); RAE 1803 como letra inicial diferenciada (The Conversation, La Nación; UDEP: entrada propia); nh (portugués), gn (francés, italiano) y ny (catalán) (La Nación, UDEP); gallego adoptó ñ (La Nación, UDEP). Descartado: intento de teclados de 1991 (solo The Conversation), RAE/DPD y Ortografía RAE no se pudieron leer. Libro: Pharies, University of Chicago Press, 2007 (AbeBooks) y 2ª ed. 2015 (TAMU); no se verificó su cobertura de la ñ, por eso la descripción es general."
+  },
+  {
+    "fecha": "2026-12-03",
+    "id": "baader-meinhof",
+    "tema": "El fenómeno Baader-Meinhof o ilusión de frecuencia",
+    "categoria": "psicología",
+    "libro_recomendado": "Pensar rápido, pensar despacio — Daniel Kahneman (Thinking, Fast and Slow, Farrar, Straus and Giroux, 2011; ed. en español Debolsillo/PRH)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Frequency_illusion",
+      "https://languagelog.ldc.upenn.edu/nll/?p=42180",
+      "https://shkspr.mobi/blog/2023/06/whats-the-origin-of-the-phrase-baader-meinhof-phenomenon/",
+      "https://science.howstuffworks.com/life/inside-the-mind/human-brain/mandela-effect.htm",
+      "https://www.penguinrandomhouse.com/books/240541/pensar-rapido-pensar-despacio--thinking-fast-and-slow-by-daniel-kahneman/",
+      "https://libcat.scu.edu/Record/b2635141/TOC",
+      "https://class.unt.edu/communication/publications/thinking-fast-and-slow.html"
+    ],
+    "nota": "Verificado 2026-12-03: definición (Wikipedia, Language Log/OED, HowStuffWorks); nombre en 1994 en el St. Paul Pioneer Press por un lector, por el grupo armado de Alemania Occidental (Wikipedia, Language Log, shkspr, HowStuffWorks); Zwicky acuñó 'frequency illusion' en 2005 en Language Log (Wikipedia, Language Log, shkspr); OED lo incorporó en 2019 (Language Log, shkspr); atención selectiva + sesgo de confirmación (Wikipedia, HowStuffWorks); ilusión de lo reciente de Zwicky (Language Log, HowStuffWorks, Wikipedia); publicidad (Wikipedia, HowStuffWorks). Descartado: nombre del autor de la carta (Terry Mullen, no verificado según shkspr) y 'dos veces en 24 horas' (versiones distintas). Libro: FSG 2011 (SCU, UNT); edición en español en PRH (Debolsillo 2014); no trata este sesgo en particular, por eso la descripción es general."
+  },
+  {
+    "fecha": "2026-12-03",
+    "id": "kilogramo",
+    "tema": "Le Grand K y la redefinición del kilogramo con la constante de Planck (1889-2019)",
+    "categoria": "ciencia / historia",
+    "libro_recomendado": "Beyond Measure: The Hidden History of Measurement from Cubits to Quantum Constants — James Vincent (Norton, 2022)",
+    "fuentes": [
+      "https://www.bipm.org/mass-metrology/ipk",
+      "https://bipm.org/en/history-si/kilogram",
+      "https://www.britannica.com/science/kilogram",
+      "https://www.nist.gov/news-events/news/2018/11/historic-vote-ties-kilogram-and-other-units-natural-constants",
+      "https://www.nist.gov/si-redefinition/kilogram-present",
+      "https://www.nationalgeographic.com/science/article/kilogram-forever-changed-why-mass-matters",
+      "https://physicsworld.com/?p=75672",
+      "https://www.publishersweekly.com/9781324035855",
+      "https://kirkusreviews.com/book-reviews/james-vincent/beyond-measure-vincent/print"
+    ],
+    "nota": "Verificado 2026-12-03: IPK sancionado por la 1.ª CGPM en 1889 (BIPM x2, Britannica, NatGeo); 90% platino / 10% iridio (BIPM, NIST); ~39 mm alto y diámetro (BIPM; Britannica: alto = diámetro); BIPM en Sèvres (Britannica, NatGeo, BIPM); apodo Le Grand K (NIST, NatGeo, physicsworld); ~50 µg de diferencia con copias (NIST, NatGeo, Britannica; BIPM da mediana ~25 µg en 1989-91 para prototipos de 1889, por eso se dice 'aproximada'); absorbe moléculas del aire / pierde al limpiarse (NIST x2); voto 16-nov-2018 en Versalles, 26.ª CGPM (NIST, NatGeo, physicsworld); vigente 20-may-2019 (NIST x2, NatGeo, physicsworld, Britannica, BIPM); h = 6,62607015e-34 J·s (NIST, Britannica, physicsworld, NatGeo); balanza de Kibble con bobina y fuerza electromagnética (NIST, NatGeo). Descartado: tres campanas de vidrio y 'grano de sal' (solo NatGeo), número de países (cifras dispares). Libro: Norton, 1-nov-2022 (Kirkus, PW); edición en inglés."
   }
 ]

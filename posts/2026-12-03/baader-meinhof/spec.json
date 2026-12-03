@@ -1,0 +1,14 @@
+{"id":"baader-meinhof","caption":"¿Te pasó que aprendes una palabra nueva y de pronto la ves en todas partes? 👀 No es casualidad: tiene nombre, y te cuento de dónde viene. Guárdalo y compártelo con alguien a quien le haya pasado.\n\n#psicologia #sesgoscognitivos #cerebro #curiosidades #aprenderhoy",
+"carousel":[
+{"kind":"cover","tag":"Psicología","title":"¿Por qué ahora lo ves {a|en todas partes}?","text":"Aprendes una palabra nueva y de pronto aparece por todos lados. Tiene nombre."},
+{"kind":"statement","tag":"Tiene nombre","title":"La ilusión de {a|frecuencia}","text":"También llamada fenómeno Baader-Meinhof: después de notar algo por primera vez, parece que aparece en todas partes."},
+{"kind":"stat","tag":"El origen del nombre","number":"1994","label":"una carta a un diario","text":"Un lector del {i|St. Paul Pioneer Press} (EE. UU.) lo bautizó así al toparse otra vez con el nombre de un grupo armado alemán."},
+{"kind":"stat","tag":"El nombre científico","number":"2005","label":"«frequency illusion»","text":"Lo acuñó el lingüista Arnold Zwicky, de Stanford, en el blog Language Log. El diccionario Oxford lo incorporó en 2019."},
+{"kind":"bullets","tag":"Cómo funciona","title":"Tu cerebro {a|filtra}","items":["{b|Atención selectiva:} lo nuevo se vuelve relevante y empiezas a detectarlo.","{b|Sesgo de confirmación:} cada aparición te convence de que es más común.","{b|La frecuencia real} puede no haber cambiado en nada."],"note":"No es que el mundo cambie: cambia en qué te fijas."},
+{"kind":"statement","tag":"Su pariente cercano","title":"La ilusión de lo {t|reciente}","text":"Zwicky describió otra: creer que algo que notaste hace poco es algo nuevo. Que lo notes ahora no significa que lo sea."},
+{"kind":"bullets","tag":"Ojo con esto","title":"Antes de decir {a|«está de moda»}","items":["{b|Publicidad:} ver una marca una y otra vez puede hacerla parecer más popular.","{b|Busca datos} antes de concluir que algo es más frecuente.","{b|Lo que notas} no es lo mismo que lo que ocurre."],"note":"Fuentes: Language Log y Wikipedia (Frequency illusion)."},
+{"kind":"book","tag":"Para seguir aprendiendo","title":"Pensar rápido, pensar despacio","author":"Daniel Kahneman · 2011","desc":"Los dos sistemas con los que pensamos y los errores típicos de la intuición.","cta":"Guarda este post y compártelo con alguien que lo necesite."}
+],
+"stories":[
+{"kind":"stat","tag":"Psicología","number":"1994","label":"el año en que nació el nombre «fenómeno Baader-Meinhof»","text":"¿Por qué de pronto lo ves en todas partes? {a|Míralo en el feed.}"}
+]}
