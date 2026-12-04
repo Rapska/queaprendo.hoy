@@ -1,0 +1,14 @@
+{"id":"inundacion-melaza","caption":"En 1919, una ola de melaza recorrió las calles de Boston 🍯 Parece un chiste, pero fue una tragedia real. Te cuento qué pasó y por qué el frío la empeoró. Guárdalo y compártelo con alguien a quien le guste la historia.\n\n#historia #datoscuriosos #ciencia #boston #aprenderhoy",
+"carousel":[
+{"kind":"cover","tag":"Historia","title":"La ola {a|más dulce} y más mortal","text":"En 1919, una ola de melaza arrasó un barrio de Boston. Esto fue lo que pasó."},
+{"kind":"stat","tag":"15 de enero de 1919","number":"8,7 M","label":"de litros de melaza","text":"Pasado el mediodía, un tanque de acero de unos 15 metros de alto se rompió en el {b|North End} de Boston."},
+{"kind":"statement","tag":"La ola","title":"Una pared {a|pegajosa}","big":"{a|4,5 a 7,5 m}","small":"de altura, según distintos relatos","text":"Avanzó a unos {t|55 km/h} y arrasó con lo que encontró a su paso."},
+{"kind":"stat","tag":"El saldo","number":"21","label":"personas muertas","text":"Además, unas {a|150} resultaron heridas. Muchas víctimas quedaron atrapadas en la melaza."},
+{"kind":"bullets","tag":"¿Para qué era?","title":"Alcohol para {a|la guerra}","items":["{b|El dueño:} la empresa United States Industrial Alcohol.","{b|La melaza} se fermentaba para producir alcohol industrial.","{b|Ese alcohol} servía para fabricar municiones en la Primera Guerra Mundial."],"note":"La melaza llegaba en barco desde el Caribe."},
+{"kind":"statement","tag":"La ciencia detrás","title":"El frío la volvió {a|una trampa}","text":"En 2016, físicos de Harvard explicaron que la melaza estaba más tibia que el aire. Al enfriarse se espesó mucho y dificultó los rescates."},
+{"kind":"bullets","tag":"¿De quién fue la culpa?","title":"No fue sabotaje: fue {a|negligencia}","items":["{b|El tanque} se construyó con prisa y no se probó bien.","{b|Goteaba} desde el principio y la empresa no lo arregló.","{b|En 1925,} un tribunal culpó a la empresa, que alegaba sabotaje."],"note":"La empresa tuvo que pagar indemnizaciones a las víctimas."},
+{"kind":"book","tag":"Para seguir aprendiendo","title":"Dark Tide","author":"Stephen Puleo · 2003","desc":"La historia de la inundación de melaza de Boston, sus víctimas y el juicio que siguió (en inglés).","cta":"Guarda este post y compártelo con alguien que lo necesite."}
+],
+"stories":[
+{"kind":"stat","tag":"Historia","number":"8,7 M","label":"de litros de melaza inundaron Boston en 1919","text":"Una ola dulce y mortal. {a|Míralo en el feed.}"}
+]}

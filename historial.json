@@ -1,171 +1,207 @@
 [
-  {
-    "fecha": "2026-11-29",
-    "id": "regla-72",
-    "tema": "La regla del 72 (cuánto tarda en duplicarse el dinero)",
-    "categoria": "finanzas personales",
-    "libro_recomendado": "La psicología del dinero — Morgan Housel (2020)",
-    "fuentes": [
-      "https://www.lanacion.com.ar/estados-unidos/la-regla-del-72-el-atajo-matematico-para-duplicar-tu-dinero-con-intereses-nid27072024/",
-      "https://www.bbvamijubilacion.es/blog/como-elegir-entre-las-mejores-opciones-de-ahorro-para-una-familia/",
-      "https://www.cronista.com/finanzas-mercados/regla-del-72-una-herramienta-para-estimar-en-cuantos-anos-se-duplica-un-capital/",
-      "https://en.wikipedia.org/wiki/The_Psychology_of_Money",
-      "https://www.panmacmillan.com/authors/morgan-housel/the-psychology-of-money/9780857197689",
-      "https://www.rankia.com/blog/horticultura-financiera/6802861-regla-72-formula-centenaria-para-comprender-interes-compuesto",
-      "https://en.wikipedia.org/wiki/Rule_of_72"
-    ],
-    "nota": "Dato de Luca Pacioli (Summa de arithmetica, 1494) verificado el 2026-11-29 con Rankia y Wikipedia."
-  },
-  {
-    "fecha": "2026-11-29",
-    "id": "paradoja-cumpleanos",
-    "tema": "La paradoja del cumpleaños (23 personas, 50,7%)",
-    "categoria": "datos curiosos / ciencia",
-    "libro_recomendado": "How Not to Be Wrong — Jordan Ellenberg (2014)",
-    "fuentes": [
-      "https://math.hmc.edu/funfacts/birthday-problem/",
-      "https://www.scientificamerican.com/article/bring-science-home-probability-birthday-paradox/",
-      "https://www.livescience.com/what-is-birthday-paradox",
-      "https://statisticsbyjim.com/fun/birthday-problem/",
-      "https://courses.cs.washington.edu/courses/cse312/26sp/files/notes/birthday_paradox.html",
-      "https://www.publishersweekly.com/9781594205224",
-      "https://www.penguinrandomhouse.com/books/312349/how-not-to-be-wrong-by-jordan-ellenberg/9780698163843"
-    ],
-    "nota": "Verificado 2026-11-29: 23 personas >50% (HMC, SciAm, UW, LiveScience, SBJ); 50,73% (LiveScience, SBJ); 57 personas ~99% (HMC, LiveScience, SBJ); 253 parejas (SciAm, SBJ); supuestos 365 días/uniforme (UW, LiveScience, SBJ). Descartado por falta de 2 fuentes: efecto de cumpleaños no uniformes, 70 personas=99,9%, garantía con 366. Libro: edición en inglés; no se confirmó edición en español, por eso se usa el título original."
-  },
-  {
-    "fecha": "2026-11-30",
-    "id": "curva-olvido",
-    "tema": "La curva del olvido de Ebbinghaus (1885) y cómo frenar el olvido",
-    "categoria": "psicología / aprendizaje",
-    "libro_recomendado": "Make It Stick — Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel (Harvard University Press, 2014)",
-    "fuentes": [
-      "https://www.britannica.com/biography/Hermann-Ebbinghaus",
-      "https://en.wikipedia.org/wiki/Forgetting_curve",
-      "https://www.yorku.ca/pclassic/Ebbinghaus/wozniak.htm",
-      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4492928",
-      "https://source.washu.edu/2014/04/science-of-learning-book-offers-tips-to-make-it-stick/",
-      "https://www.timeshighereducation.com/books/make-it-stick-the-science-of-successful-learning-by-peter-c-brown-henry-l-roediger-iii-and-mark-a-mcdaniel/2012346.article"
-    ],
-    "nota": "Verificado 2026-11-30: Über das Gedächtnis 1885, autoexperimentación (Britannica, Wozniak/yorku, Wikipedia); ~2.300 sílabas sin sentido, WID/ZOF (Britannica, yorku, Wikipedia); método de ahorro (yorku, PMC, Wikipedia); replicación 2015 con resultados similares y 1 sujeto (PMC, Wikipedia); espaciar y practicar recuperación (WashU, THE, yorku para práctica distribuida). Descartado por falta de 2 fuentes verificadas: porcentajes exactos de olvido por intervalo, 'se reduce a la mitad en días', salto a las 24 h. Libro: edición en inglés; no se confirmó edición en español."
-  },
-  {
-    "fecha": "2026-11-30",
-    "id": "polilla-hopper",
-    "tema": "La polilla de la Harvard Mark II (1947) y el origen de la palabra 'bug'",
-    "categoria": "informática / historia",
-    "libro_recomendado": "Grace Hopper and the Invention of the Information Age — Kurt W. Beyer (MIT Press, 2009)",
-    "fuentes": [
-      "https://www.si.edu/object/log-book-computer-bug:nmah_334663",
-      "https://daily.jstor.org/the-bug-in-the-computer-bug-story",
-      "https://www.computerhistory.org/tdih/September/09/",
-      "https://spectrum.ieee.org/the-institute/ieee-history/did-you-know-edison-coined-the-term-bug",
-      "https://mitpressbookstore.mit.edu/book/9780262517263",
-      "https://www.sciencenews.org/article/grace-hopper-and-invention-information-age-kurt-w-beyer"
-    ],
-    "nota": "Verificado 2026-11-30: 9-sep-1947, Harvard Mark II, polilla pegada en el cuaderno con 'first actual case of bug being found' (CHM, Smithsonian, JSTOR); Edison usó 'bug' en 1878 (IEEE, JSTOR); Hopper no figura como quien la encontró, el cuaderno probablemente no era suyo (Smithsonian, JSTOR, CHM); cuaderno en la colección del Smithsonian, hoy no exhibido (Smithsonian, JSTOR). Libro confirmado (MIT Press 2009: Science News y MIT Press Bookstore). Se evitó afirmar que Hopper encontró la polilla y el número de relé (solo una fuente)."
-  },
-  {
-    "fecha": "2026-12-01",
-    "id": "pulpo-corazones",
-    "tema": "El pulpo: tres corazones y sangre azul (hemocianina)",
-    "categoria": "ciencia / datos curiosos",
-    "libro_recomendado": "Other Minds: The Octopus, the Sea, and the Deep Origins of Consciousness — Peter Godfrey-Smith (Farrar, Straus and Giroux, 2016)",
-    "fuentes": [
-      "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/",
-      "https://www.livescience.com/how-many-hearts-does-an-octopus-have",
-      "https://www.scientificamerican.com/blog/octopus-chronicles/octopuses-survive-sub-zero-temps-thanks-to-specialized-blue-blood/",
-      "https://www.sciencefocus.com/nature/why-does-an-octopus-have-more-than-one-heart",
-      "https://www.publishersweekly.com/9780374227760",
-      "https://academic.macmillan.com/academictrade/9780374537197/otherminds",
-      "https://en.wikipedia.org/wiki/Other_Minds:_The_Octopus,_the_Sea,_and_the_Deep_Origins_of_Consciousness"
-    ],
-    "nota": "Verificado 2026-12-01: tres corazones, dos branquiales y uno sistémico (Smithsonian, Live Science, BBC Science Focus; SciAm lo menciona); corazón principal se detiene al nadar y prefieren reptar (Smithsonian, Live Science; esta dice 'unos instantes' y que no se sabe por qué); hemocianina con cobre, sangre azul (4 fuentes); mejor que la hemoglobina con frío/poco oxígeno (Smithsonian, Live Science, SciAm); menos eficiente a temperatura ambiente (Live Science, BBC Science Focus); explicaciones distintas de por qué tres corazones (Live Science: presión sanguínea; BBC: compensar la hemocianina). Descartado por una sola fuente: dos tercios de las neuronas en los brazos (solo Smithsonian). NOAA no se pudo leer. Libro: autor y editorial en Publishers Weekly/Macmillan; el año 2016 se apoya en Wikipedia y en la fecha de la reseña de PW (sep. 2016); edición en inglés."
-  },
-  {
-    "fecha": "2026-12-01",
-    "id": "tecnica-pomodoro",
-    "tema": "La técnica Pomodoro: origen, nombre y reglas",
-    "categoria": "productividad",
-    "libro_recomendado": "The Pomodoro Technique — Francesco Cirillo (Crown Currency, 2018; edición UK: Virgin Books, 2018)",
-    "fuentes": [
-      "https://en.wikipedia.org/wiki/Pomodoro_Technique",
-      "https://arc.duke.edu/pomodoro-technique",
-      "https://www.faasafety.gov/files/events/SO/SO15/2024/SO15134204/Cirillo_--_Pomodoro_Technique.pdf",
-      "https://www.weforum.org/stories/jobs-and-the-future-of-work/could-the-pomodoro-technique-make-you-more-productive/",
-      "https://www.penguinrandomhouse.com/books/555557/the-pomodoro-technique-by-francesco-cirillo/",
-      "https://openlibrary.org/books/OL26975227M",
-      "https://www.penguin.co.uk/books/435991/the-pomodoro-technique-by-francesco-cirillo/9780753548387"
-    ],
-    "nota": "Verificado 2026-12-01: creada por Francesco Cirillo a fines de los 80 como estudiante universitario (Wikipedia, Duke, manual de Cirillo); nombre por el temporizador de cocina con forma de tomate (Wikipedia, Duke, manual de Cirillo); 25 min de trabajo + ~5 de descanso (Duke, WEF, manual de Cirillo; Wikipedia dice 5-10 y el manual 3-5 en otra sección, por eso se dijo 'unos 5'); descanso largo cada 4 pomodoros de 15-30 min (Duke, WEF, manual de Cirillo); un pomodoro no se divide y se anula si se interrumpe del todo (Wikipedia, manual de Cirillo). Descartado por una sola fuente: estudio de 25 vs 35 estudiantes y scoping review 2025 (solo Wikipedia), intervalos 52/17 (solo Duke); no se afirma nada sobre eficacia. Libro 2018 confirmado en PRH, Open Library y Penguin UK."
-  },
-  {
-    "fecha": "2026-12-02",
-    "id": "primera-web",
-    "tema": "El nacimiento de la World Wide Web en el CERN (1989-1993)",
-    "categoria": "informática / historia",
-    "libro_recomendado": "Weaving the Web — Tim Berners-Lee y Mark Fischetti (HarperSanFrancisco, 1999)",
-    "fuentes": [
-      "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/",
-      "https://www.w3.org/History.html",
-      "https://home.cern/science/computing/the-birth-of-the-web/licensing-web/",
-      "https://home.cern/science/computing/the-birth-of-the-web/",
-      "https://www.w3.org/community/webhistory/2012/10/30/vague-but-exciting/",
-      "https://info.cern.ch/Proposal.html",
-      "https://www.computerhistory.org/collections/catalog/102632048",
-      "https://en.wikipedia.org/wiki/Weaving_the_Web"
-    ],
-    "nota": "Verificado 2026-12-02: propuesta en marzo de 1989 en el CERN (CERN short history, W3C History, info.cern.ch); nota manuscrita de Mike Sendall 'Vague but exciting' (W3C webhistory, info.cern.ch); primer servidor y navegador a fines de 1990 e info.cern.ch en un NeXT (CERN short history, W3C History, CERN birth of the web); 30-abr-1993 CERN renuncia a derechos del código y permite usar, copiar, modificar y distribuir (CERN licensing, CERN birth of the web, W3C History). Descartado: detalles de 1991 (marzo/mayo/agosto, solo W3C con matices del CERN) y 'royalty-free' en 1993 (la frase aparece en la licencia de 1994). Libro confirmado en Computer History Museum (HarperSanFrancisco 1999) y Wikipedia (Harper 1999); edición en inglés."
-  },
-  {
-    "fecha": "2026-12-02",
-    "id": "origen-enie",
-    "tema": "El origen de la letra ñ (abreviatura de nn de los escribas medievales)",
-    "categoria": "idiomas",
-    "libro_recomendado": "Breve historia de la lengua española — David A. Pharies (University of Chicago Press, 2007)",
-    "fuentes": [
-      "https://theconversation.com/where-does-the-n-come-from-the-history-of-a-very-special-spanish-letter-206628",
-      "https://www.lanacion.com.ar/lifestyle/cual-es-el-origen-de-la-letra-n-nid24052023/",
-      "https://www.udep.edu.pe/castellanoactual/sobre-la-ene/",
-      "https://libcat.library.tamu.edu/Record/in00005708280",
-      "https://www.abebooks.fr/9780226666808/Breve-Historia-Lengua-Espanola-Brief-0226666808/plp"
-    ],
-    "nota": "Verificado 2026-12-02: sonido ausente en latín, annus > año, escritura con ni/gn/nn (The Conversation, La Nación; UDEP para nn/gn/ni); nn abreviada con n y virgulilla para ahorrar tiempo, papel y tinta (The Conversation, La Nación; UDEP: copistas, costo de tiempo, tinta y pergamino); Alfonso X siglo XIII clave para fijarla (The Conversation, La Nación, UDEP); Nebrija 1492 (las tres); RAE 1803 como letra inicial diferenciada (The Conversation, La Nación; UDEP: entrada propia); nh (portugués), gn (francés, italiano) y ny (catalán) (La Nación, UDEP); gallego adoptó ñ (La Nación, UDEP). Descartado: intento de teclados de 1991 (solo The Conversation), RAE/DPD y Ortografía RAE no se pudieron leer. Libro: Pharies, University of Chicago Press, 2007 (AbeBooks) y 2ª ed. 2015 (TAMU); no se verificó su cobertura de la ñ, por eso la descripción es general."
-  },
-  {
-    "fecha": "2026-12-03",
-    "id": "baader-meinhof",
-    "tema": "El fenómeno Baader-Meinhof o ilusión de frecuencia",
-    "categoria": "psicología",
-    "libro_recomendado": "Pensar rápido, pensar despacio — Daniel Kahneman (Thinking, Fast and Slow, Farrar, Straus and Giroux, 2011; ed. en español Debolsillo/PRH)",
-    "fuentes": [
-      "https://en.wikipedia.org/wiki/Frequency_illusion",
-      "https://languagelog.ldc.upenn.edu/nll/?p=42180",
-      "https://shkspr.mobi/blog/2023/06/whats-the-origin-of-the-phrase-baader-meinhof-phenomenon/",
-      "https://science.howstuffworks.com/life/inside-the-mind/human-brain/mandela-effect.htm",
-      "https://www.penguinrandomhouse.com/books/240541/pensar-rapido-pensar-despacio--thinking-fast-and-slow-by-daniel-kahneman/",
-      "https://libcat.scu.edu/Record/b2635141/TOC",
-      "https://class.unt.edu/communication/publications/thinking-fast-and-slow.html"
-    ],
-    "nota": "Verificado 2026-12-03: definición (Wikipedia, Language Log/OED, HowStuffWorks); nombre en 1994 en el St. Paul Pioneer Press por un lector, por el grupo armado de Alemania Occidental (Wikipedia, Language Log, shkspr, HowStuffWorks); Zwicky acuñó 'frequency illusion' en 2005 en Language Log (Wikipedia, Language Log, shkspr); OED lo incorporó en 2019 (Language Log, shkspr); atención selectiva + sesgo de confirmación (Wikipedia, HowStuffWorks); ilusión de lo reciente de Zwicky (Language Log, HowStuffWorks, Wikipedia); publicidad (Wikipedia, HowStuffWorks). Descartado: nombre del autor de la carta (Terry Mullen, no verificado según shkspr) y 'dos veces en 24 horas' (versiones distintas). Libro: FSG 2011 (SCU, UNT); edición en español en PRH (Debolsillo 2014); no trata este sesgo en particular, por eso la descripción es general."
-  },
-  {
-    "fecha": "2026-12-03",
-    "id": "kilogramo",
-    "tema": "Le Grand K y la redefinición del kilogramo con la constante de Planck (1889-2019)",
-    "categoria": "ciencia / historia",
-    "libro_recomendado": "Beyond Measure: The Hidden History of Measurement from Cubits to Quantum Constants — James Vincent (Norton, 2022)",
-    "fuentes": [
-      "https://www.bipm.org/mass-metrology/ipk",
-      "https://bipm.org/en/history-si/kilogram",
-      "https://www.britannica.com/science/kilogram",
-      "https://www.nist.gov/news-events/news/2018/11/historic-vote-ties-kilogram-and-other-units-natural-constants",
-      "https://www.nist.gov/si-redefinition/kilogram-present",
-      "https://www.nationalgeographic.com/science/article/kilogram-forever-changed-why-mass-matters",
-      "https://physicsworld.com/?p=75672",
-      "https://www.publishersweekly.com/9781324035855",
-      "https://kirkusreviews.com/book-reviews/james-vincent/beyond-measure-vincent/print"
-    ],
-    "nota": "Verificado 2026-12-03: IPK sancionado por la 1.ª CGPM en 1889 (BIPM x2, Britannica, NatGeo); 90% platino / 10% iridio (BIPM, NIST); ~39 mm alto y diámetro (BIPM; Britannica: alto = diámetro); BIPM en Sèvres (Britannica, NatGeo, BIPM); apodo Le Grand K (NIST, NatGeo, physicsworld); ~50 µg de diferencia con copias (NIST, NatGeo, Britannica; BIPM da mediana ~25 µg en 1989-91 para prototipos de 1889, por eso se dice 'aproximada'); absorbe moléculas del aire / pierde al limpiarse (NIST x2); voto 16-nov-2018 en Versalles, 26.ª CGPM (NIST, NatGeo, physicsworld); vigente 20-may-2019 (NIST x2, NatGeo, physicsworld, Britannica, BIPM); h = 6,62607015e-34 J·s (NIST, Britannica, physicsworld, NatGeo); balanza de Kibble con bobina y fuerza electromagnética (NIST, NatGeo). Descartado: tres campanas de vidrio y 'grano de sal' (solo NatGeo), número de países (cifras dispares). Libro: Norton, 1-nov-2022 (Kirkus, PW); edición en inglés."
-  }
+ {
+  "fecha": "2026-11-29",
+  "id": "regla-72",
+  "tema": "La regla del 72 (cuánto tarda en duplicarse el dinero)",
+  "categoria": "finanzas personales",
+  "libro_recomendado": "La psicología del dinero — Morgan Housel (2020)",
+  "fuentes": [
+   "https://www.lanacion.com.ar/estados-unidos/la-regla-del-72-el-atajo-matematico-para-duplicar-tu-dinero-con-intereses-nid27072024/",
+   "https://www.bbvamijubilacion.es/blog/como-elegir-entre-las-mejores-opciones-de-ahorro-para-una-familia/",
+   "https://www.cronista.com/finanzas-mercados/regla-del-72-una-herramienta-para-estimar-en-cuantos-anos-se-duplica-un-capital/",
+   "https://en.wikipedia.org/wiki/The_Psychology_of_Money",
+   "https://www.panmacmillan.com/authors/morgan-housel/the-psychology-of-money/9780857197689",
+   "https://www.rankia.com/blog/horticultura-financiera/6802861-regla-72-formula-centenaria-para-comprender-interes-compuesto",
+   "https://en.wikipedia.org/wiki/Rule_of_72"
+  ],
+  "nota": "Dato de Luca Pacioli (Summa de arithmetica, 1494) verificado el 2026-11-29 con Rankia y Wikipedia."
+ },
+ {
+  "fecha": "2026-11-29",
+  "id": "paradoja-cumpleanos",
+  "tema": "La paradoja del cumpleaños (23 personas, 50,7%)",
+  "categoria": "datos curiosos / ciencia",
+  "libro_recomendado": "How Not to Be Wrong — Jordan Ellenberg (2014)",
+  "fuentes": [
+   "https://math.hmc.edu/funfacts/birthday-problem/",
+   "https://www.scientificamerican.com/article/bring-science-home-probability-birthday-paradox/",
+   "https://www.livescience.com/what-is-birthday-paradox",
+   "https://statisticsbyjim.com/fun/birthday-problem/",
+   "https://courses.cs.washington.edu/courses/cse312/26sp/files/notes/birthday_paradox.html",
+   "https://www.publishersweekly.com/9781594205224",
+   "https://www.penguinrandomhouse.com/books/312349/how-not-to-be-wrong-by-jordan-ellenberg/9780698163843"
+  ],
+  "nota": "Verificado 2026-11-29: 23 personas >50% (HMC, SciAm, UW, LiveScience, SBJ); 50,73% (LiveScience, SBJ); 57 personas ~99% (HMC, LiveScience, SBJ); 253 parejas (SciAm, SBJ); supuestos 365 días/uniforme (UW, LiveScience, SBJ). Descartado por falta de 2 fuentes: efecto de cumpleaños no uniformes, 70 personas=99,9%, garantía con 366. Libro: edición en inglés; no se confirmó edición en español, por eso se usa el título original."
+ },
+ {
+  "fecha": "2026-11-30",
+  "id": "curva-olvido",
+  "tema": "La curva del olvido de Ebbinghaus (1885) y cómo frenar el olvido",
+  "categoria": "psicología / aprendizaje",
+  "libro_recomendado": "Make It Stick — Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel (Harvard University Press, 2014)",
+  "fuentes": [
+   "https://www.britannica.com/biography/Hermann-Ebbinghaus",
+   "https://en.wikipedia.org/wiki/Forgetting_curve",
+   "https://www.yorku.ca/pclassic/Ebbinghaus/wozniak.htm",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4492928",
+   "https://source.washu.edu/2014/04/science-of-learning-book-offers-tips-to-make-it-stick/",
+   "https://www.timeshighereducation.com/books/make-it-stick-the-science-of-successful-learning-by-peter-c-brown-henry-l-roediger-iii-and-mark-a-mcdaniel/2012346.article"
+  ],
+  "nota": "Verificado 2026-11-30: Über das Gedächtnis 1885, autoexperimentación (Britannica, Wozniak/yorku, Wikipedia); ~2.300 sílabas sin sentido, WID/ZOF (Britannica, yorku, Wikipedia); método de ahorro (yorku, PMC, Wikipedia); replicación 2015 con resultados similares y 1 sujeto (PMC, Wikipedia); espaciar y practicar recuperación (WashU, THE, yorku para práctica distribuida). Descartado por falta de 2 fuentes verificadas: porcentajes exactos de olvido por intervalo, 'se reduce a la mitad en días', salto a las 24 h. Libro: edición en inglés; no se confirmó edición en español."
+ },
+ {
+  "fecha": "2026-11-30",
+  "id": "polilla-hopper",
+  "tema": "La polilla de la Harvard Mark II (1947) y el origen de la palabra 'bug'",
+  "categoria": "informática / historia",
+  "libro_recomendado": "Grace Hopper and the Invention of the Information Age — Kurt W. Beyer (MIT Press, 2009)",
+  "fuentes": [
+   "https://www.si.edu/object/log-book-computer-bug:nmah_334663",
+   "https://daily.jstor.org/the-bug-in-the-computer-bug-story",
+   "https://www.computerhistory.org/tdih/September/09/",
+   "https://spectrum.ieee.org/the-institute/ieee-history/did-you-know-edison-coined-the-term-bug",
+   "https://mitpressbookstore.mit.edu/book/9780262517263",
+   "https://www.sciencenews.org/article/grace-hopper-and-invention-information-age-kurt-w-beyer"
+  ],
+  "nota": "Verificado 2026-11-30: 9-sep-1947, Harvard Mark II, polilla pegada en el cuaderno con 'first actual case of bug being found' (CHM, Smithsonian, JSTOR); Edison usó 'bug' en 1878 (IEEE, JSTOR); Hopper no figura como quien la encontró, el cuaderno probablemente no era suyo (Smithsonian, JSTOR, CHM); cuaderno en la colección del Smithsonian, hoy no exhibido (Smithsonian, JSTOR). Libro confirmado (MIT Press 2009: Science News y MIT Press Bookstore). Se evitó afirmar que Hopper encontró la polilla y el número de relé (solo una fuente)."
+ },
+ {
+  "fecha": "2026-12-01",
+  "id": "pulpo-corazones",
+  "tema": "El pulpo: tres corazones y sangre azul (hemocianina)",
+  "categoria": "ciencia / datos curiosos",
+  "libro_recomendado": "Other Minds: The Octopus, the Sea, and the Deep Origins of Consciousness — Peter Godfrey-Smith (Farrar, Straus and Giroux, 2016)",
+  "fuentes": [
+   "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/",
+   "https://www.livescience.com/how-many-hearts-does-an-octopus-have",
+   "https://www.scientificamerican.com/blog/octopus-chronicles/octopuses-survive-sub-zero-temps-thanks-to-specialized-blue-blood/",
+   "https://www.sciencefocus.com/nature/why-does-an-octopus-have-more-than-one-heart",
+   "https://www.publishersweekly.com/9780374227760",
+   "https://academic.macmillan.com/academictrade/9780374537197/otherminds",
+   "https://en.wikipedia.org/wiki/Other_Minds:_The_Octopus,_the_Sea,_and_the_Deep_Origins_of_Consciousness"
+  ],
+  "nota": "Verificado 2026-12-01: tres corazones, dos branquiales y uno sistémico (Smithsonian, Live Science, BBC Science Focus; SciAm lo menciona); corazón principal se detiene al nadar y prefieren reptar (Smithsonian, Live Science; esta dice 'unos instantes' y que no se sabe por qué); hemocianina con cobre, sangre azul (4 fuentes); mejor que la hemoglobina con frío/poco oxígeno (Smithsonian, Live Science, SciAm); menos eficiente a temperatura ambiente (Live Science, BBC Science Focus); explicaciones distintas de por qué tres corazones (Live Science: presión sanguínea; BBC: compensar la hemocianina). Descartado por una sola fuente: dos tercios de las neuronas en los brazos (solo Smithsonian). NOAA no se pudo leer. Libro: autor y editorial en Publishers Weekly/Macmillan; el año 2016 se apoya en Wikipedia y en la fecha de la reseña de PW (sep. 2016); edición en inglés."
+ },
+ {
+  "fecha": "2026-12-01",
+  "id": "tecnica-pomodoro",
+  "tema": "La técnica Pomodoro: origen, nombre y reglas",
+  "categoria": "productividad",
+  "libro_recomendado": "The Pomodoro Technique — Francesco Cirillo (Crown Currency, 2018; edición UK: Virgin Books, 2018)",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Pomodoro_Technique",
+   "https://arc.duke.edu/pomodoro-technique",
+   "https://www.faasafety.gov/files/events/SO/SO15/2024/SO15134204/Cirillo_--_Pomodoro_Technique.pdf",
+   "https://www.weforum.org/stories/jobs-and-the-future-of-work/could-the-pomodoro-technique-make-you-more-productive/",
+   "https://www.penguinrandomhouse.com/books/555557/the-pomodoro-technique-by-francesco-cirillo/",
+   "https://openlibrary.org/books/OL26975227M",
+   "https://www.penguin.co.uk/books/435991/the-pomodoro-technique-by-francesco-cirillo/9780753548387"
+  ],
+  "nota": "Verificado 2026-12-01: creada por Francesco Cirillo a fines de los 80 como estudiante universitario (Wikipedia, Duke, manual de Cirillo); nombre por el temporizador de cocina con forma de tomate (Wikipedia, Duke, manual de Cirillo); 25 min de trabajo + ~5 de descanso (Duke, WEF, manual de Cirillo; Wikipedia dice 5-10 y el manual 3-5 en otra sección, por eso se dijo 'unos 5'); descanso largo cada 4 pomodoros de 15-30 min (Duke, WEF, manual de Cirillo); un pomodoro no se divide y se anula si se interrumpe del todo (Wikipedia, manual de Cirillo). Descartado por una sola fuente: estudio de 25 vs 35 estudiantes y scoping review 2025 (solo Wikipedia), intervalos 52/17 (solo Duke); no se afirma nada sobre eficacia. Libro 2018 confirmado en PRH, Open Library y Penguin UK."
+ },
+ {
+  "fecha": "2026-12-02",
+  "id": "primera-web",
+  "tema": "El nacimiento de la World Wide Web en el CERN (1989-1993)",
+  "categoria": "informática / historia",
+  "libro_recomendado": "Weaving the Web — Tim Berners-Lee y Mark Fischetti (HarperSanFrancisco, 1999)",
+  "fuentes": [
+   "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/",
+   "https://www.w3.org/History.html",
+   "https://home.cern/science/computing/the-birth-of-the-web/licensing-web/",
+   "https://home.cern/science/computing/the-birth-of-the-web/",
+   "https://www.w3.org/community/webhistory/2012/10/30/vague-but-exciting/",
+   "https://info.cern.ch/Proposal.html",
+   "https://www.computerhistory.org/collections/catalog/102632048",
+   "https://en.wikipedia.org/wiki/Weaving_the_Web"
+  ],
+  "nota": "Verificado 2026-12-02: propuesta en marzo de 1989 en el CERN (CERN short history, W3C History, info.cern.ch); nota manuscrita de Mike Sendall 'Vague but exciting' (W3C webhistory, info.cern.ch); primer servidor y navegador a fines de 1990 e info.cern.ch en un NeXT (CERN short history, W3C History, CERN birth of the web); 30-abr-1993 CERN renuncia a derechos del código y permite usar, copiar, modificar y distribuir (CERN licensing, CERN birth of the web, W3C History). Descartado: detalles de 1991 (marzo/mayo/agosto, solo W3C con matices del CERN) y 'royalty-free' en 1993 (la frase aparece en la licencia de 1994). Libro confirmado en Computer History Museum (HarperSanFrancisco 1999) y Wikipedia (Harper 1999); edición en inglés."
+ },
+ {
+  "fecha": "2026-12-02",
+  "id": "origen-enie",
+  "tema": "El origen de la letra ñ (abreviatura de nn de los escribas medievales)",
+  "categoria": "idiomas",
+  "libro_recomendado": "Breve historia de la lengua española — David A. Pharies (University of Chicago Press, 2007)",
+  "fuentes": [
+   "https://theconversation.com/where-does-the-n-come-from-the-history-of-a-very-special-spanish-letter-206628",
+   "https://www.lanacion.com.ar/lifestyle/cual-es-el-origen-de-la-letra-n-nid24052023/",
+   "https://www.udep.edu.pe/castellanoactual/sobre-la-ene/",
+   "https://libcat.library.tamu.edu/Record/in00005708280",
+   "https://www.abebooks.fr/9780226666808/Breve-Historia-Lengua-Espanola-Brief-0226666808/plp"
+  ],
+  "nota": "Verificado 2026-12-02: sonido ausente en latín, annus > año, escritura con ni/gn/nn (The Conversation, La Nación; UDEP para nn/gn/ni); nn abreviada con n y virgulilla para ahorrar tiempo, papel y tinta (The Conversation, La Nación; UDEP: copistas, costo de tiempo, tinta y pergamino); Alfonso X siglo XIII clave para fijarla (The Conversation, La Nación, UDEP); Nebrija 1492 (las tres); RAE 1803 como letra inicial diferenciada (The Conversation, La Nación; UDEP: entrada propia); nh (portugués), gn (francés, italiano) y ny (catalán) (La Nación, UDEP); gallego adoptó ñ (La Nación, UDEP). Descartado: intento de teclados de 1991 (solo The Conversation), RAE/DPD y Ortografía RAE no se pudieron leer. Libro: Pharies, University of Chicago Press, 2007 (AbeBooks) y 2ª ed. 2015 (TAMU); no se verificó su cobertura de la ñ, por eso la descripción es general."
+ },
+ {
+  "fecha": "2026-12-03",
+  "id": "baader-meinhof",
+  "tema": "El fenómeno Baader-Meinhof o ilusión de frecuencia",
+  "categoria": "psicología",
+  "libro_recomendado": "Pensar rápido, pensar despacio — Daniel Kahneman (Thinking, Fast and Slow, Farrar, Straus and Giroux, 2011; ed. en español Debolsillo/PRH)",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Frequency_illusion",
+   "https://languagelog.ldc.upenn.edu/nll/?p=42180",
+   "https://shkspr.mobi/blog/2023/06/whats-the-origin-of-the-phrase-baader-meinhof-phenomenon/",
+   "https://science.howstuffworks.com/life/inside-the-mind/human-brain/mandela-effect.htm",
+   "https://www.penguinrandomhouse.com/books/240541/pensar-rapido-pensar-despacio--thinking-fast-and-slow-by-daniel-kahneman/",
+   "https://libcat.scu.edu/Record/b2635141/TOC",
+   "https://class.unt.edu/communication/publications/thinking-fast-and-slow.html"
+  ],
+  "nota": "Verificado 2026-12-03: definición (Wikipedia, Language Log/OED, HowStuffWorks); nombre en 1994 en el St. Paul Pioneer Press por un lector, por el grupo armado de Alemania Occidental (Wikipedia, Language Log, shkspr, HowStuffWorks); Zwicky acuñó 'frequency illusion' en 2005 en Language Log (Wikipedia, Language Log, shkspr); OED lo incorporó en 2019 (Language Log, shkspr); atención selectiva + sesgo de confirmación (Wikipedia, HowStuffWorks); ilusión de lo reciente de Zwicky (Language Log, HowStuffWorks, Wikipedia); publicidad (Wikipedia, HowStuffWorks). Descartado: nombre del autor de la carta (Terry Mullen, no verificado según shkspr) y 'dos veces en 24 horas' (versiones distintas). Libro: FSG 2011 (SCU, UNT); edición en español en PRH (Debolsillo 2014); no trata este sesgo en particular, por eso la descripción es general."
+ },
+ {
+  "fecha": "2026-12-03",
+  "id": "kilogramo",
+  "tema": "Le Grand K y la redefinición del kilogramo con la constante de Planck (1889-2019)",
+  "categoria": "ciencia / historia",
+  "libro_recomendado": "Beyond Measure: The Hidden History of Measurement from Cubits to Quantum Constants — James Vincent (Norton, 2022)",
+  "fuentes": [
+   "https://www.bipm.org/mass-metrology/ipk",
+   "https://bipm.org/en/history-si/kilogram",
+   "https://www.britannica.com/science/kilogram",
+   "https://www.nist.gov/news-events/news/2018/11/historic-vote-ties-kilogram-and-other-units-natural-constants",
+   "https://www.nist.gov/si-redefinition/kilogram-present",
+   "https://www.nationalgeographic.com/science/article/kilogram-forever-changed-why-mass-matters",
+   "https://physicsworld.com/?p=75672",
+   "https://www.publishersweekly.com/9781324035855",
+   "https://kirkusreviews.com/book-reviews/james-vincent/beyond-measure-vincent/print"
+  ],
+  "nota": "Verificado 2026-12-03: IPK sancionado por la 1.ª CGPM en 1889 (BIPM x2, Britannica, NatGeo); 90% platino / 10% iridio (BIPM, NIST); ~39 mm alto y diámetro (BIPM; Britannica: alto = diámetro); BIPM en Sèvres (Britannica, NatGeo, BIPM); apodo Le Grand K (NIST, NatGeo, physicsworld); ~50 µg de diferencia con copias (NIST, NatGeo, Britannica; BIPM da mediana ~25 µg en 1989-91 para prototipos de 1889, por eso se dice 'aproximada'); absorbe moléculas del aire / pierde al limpiarse (NIST x2); voto 16-nov-2018 en Versalles, 26.ª CGPM (NIST, NatGeo, physicsworld); vigente 20-may-2019 (NIST x2, NatGeo, physicsworld, Britannica, BIPM); h = 6,62607015e-34 J·s (NIST, Britannica, physicsworld, NatGeo); balanza de Kibble con bobina y fuerza electromagnética (NIST, NatGeo). Descartado: tres campanas de vidrio y 'grano de sal' (solo NatGeo), número de países (cifras dispares). Libro: Norton, 1-nov-2022 (Kirkus, PW); edición en inglés."
+ },
+ {
+  "fecha": "2026-12-04",
+  "id": "inundacion-melaza",
+  "tema": "La gran inundación de melaza de Boston (15 de enero de 1919)",
+  "categoria": "historia / datos curiosos",
+  "libro_recomendado": "Dark Tide: The Great Boston Molasses Flood of 1919 — Stephen Puleo (Beacon Press, 2003)",
+  "fuentes": [
+   "https://britannica.com/topic/Great-Molasses-Flood",
+   "https://www.history.com/news/the-great-molasses-flood-of-1919",
+   "https://www.sciencedaily.com/releases/2016/11/161121090721.htm",
+   "https://csmonitor.com/Science/2016/1129/Scientists-finally-decode-the-Great-Molasses-Flood-of-1919",
+   "https://www.boston.com/news/history/2016/11/24/slow-as-molasses-sweet-but-deadly-1919-disaster-explained",
+   "https://beacon.org/Dark-Tide-P1.aspx",
+   "https://kirkusreviews.com/book-reviews/stephen-puleo/dark-tide-2/print",
+   "https://publishersweekly.com/9780807050200"
+  ],
+  "nota": "Verificado 2026-12-04: fecha y North End (Britannica, History, ScienceDaily); pasado el mediodía (12:30 Britannica / 12:40 History, ScienceDaily); tanque ~15 m/50 ft (Britannica, History, Beacon); 2,3 M galones = 8,7 M litros (History, CSM, boston.com, Beacon, ScienceDaily); ola 15 ft (History, Beacon, Kirkus) vs 25 ft/7,6 m (CSM, boston.com, ScienceDaily) -> se publica rango 4,5-7,5 m; ~35 mph/55 km/h (Britannica, History, boston.com, Beacon; ScienceDaily >15 m/s); 21 muertos y ~150 heridos (todas); USIA y alcohol industrial para municiones de la 1.ª GM (Britannica, History, PW); melaza del Caribe (History, boston.com); estudio 2016 Harvard/APS DFD: melaza más tibia que el aire, se espesó al enfriarse y dificultó rescates (ScienceDaily, boston.com, CSM); tanque hecho con prisa, sin pruebas, con fugas (Kirkus, Britannica, History); fallo de 1925 contra USIA, que alegaba sabotaje, y pago de daños (Britannica, History). Descartado: monto exacto de la indemnización y 119 demandas (solo History), cambios en códigos de construcción (solo Britannica), factor exacto de viscosidad (x3 vs x4, fuentes discrepan), cuartel de bomberos (solo Beacon)."
+ },
+ {
+  "fecha": "2026-12-04",
+  "id": "ley-parkinson",
+  "tema": "La ley de Parkinson: el trabajo se expande hasta llenar el tiempo disponible (1955)",
+  "categoria": "productividad",
+  "libro_recomendado": "Cuatro mil semanas. Gestión del tiempo para mortales — Oliver Burkeman (Four Thousand Weeks, FSG 2021; Planeta 2022)",
+  "fuentes": [
+   "https://www.britannica.com/biography/C-Northcote-Parkinson",
+   "https://econ.st/46UU8xO",
+   "https://econ.st/2lmsHZa",
+   "https://weforum.org/agenda/2015/11/this-is-why-work-will-always-fill-up-your-time",
+   "https://mises.org/mises-wire/why-bureaucracy-keeps-getting-bigger",
+   "https://www.atlassian.com/blog/teamwork/what-is-parkinsons-law",
+   "https://www.planetadelibros.com/libro-cuatro-mil-semanas/342880",
+   "https://openlibrary.org/books/OL30438395M/Four_Thousand_Weeks"
+  ],
+  "nota": "Verificado 2026-12-04: enunciado y ensayo humorístico en The Economist 1955 (Britannica, Economist, WEF, Atlassian); historiador británico (Britannica); ejemplo de la postal (Economist, Atlassian); Almirantazgo 1914-1928: funcionarios +78% (2.000 a 3.569), barcos -2/3, personal naval -1/3 (Economist, WEF, Mises); dos fuerzas: multiplicar subordinados, no rivales, y crearse trabajo mutuo (Economist, Mises); ~5,75% anual (Economist, Mises); segunda ley gastos-ingresos (Britannica, WEF). Consejos de plazos cortos y etapas (Atlassian, WEF) presentados como sugerencias. Libro: FSG 13-jul-2021 (Open Library), Planeta 12-ene-2022 (Planeta). Descartado: experimento Brannon et al. 1999 (una sola fuente) y año del libro de Parkinson (1957 vs 1958 según edición)."
+ }
 ]
