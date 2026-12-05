@@ -203,5 +203,42 @@
    "https://openlibrary.org/books/OL30438395M/Four_Thousand_Weeks"
   ],
   "nota": "Verificado 2026-12-04: enunciado y ensayo humorístico en The Economist 1955 (Britannica, Economist, WEF, Atlassian); historiador británico (Britannica); ejemplo de la postal (Economist, Atlassian); Almirantazgo 1914-1928: funcionarios +78% (2.000 a 3.569), barcos -2/3, personal naval -1/3 (Economist, WEF, Mises); dos fuerzas: multiplicar subordinados, no rivales, y crearse trabajo mutuo (Economist, Mises); ~5,75% anual (Economist, Mises); segunda ley gastos-ingresos (Britannica, WEF). Consejos de plazos cortos y etapas (Atlassian, WEF) presentados como sugerencias. Libro: FSG 13-jul-2021 (Open Library), Planeta 12-ene-2022 (Planeta). Descartado: experimento Brannon et al. 1999 (una sola fuente) y año del libro de Parkinson (1957 vs 1958 según edición)."
+ },
+ {
+  "fecha": "2026-12-05",
+  "id": "penicilina",
+  "tema": "El descubrimiento de la penicilina: Fleming (1928), Florey y Chain (1940) y la advertencia sobre la resistencia",
+  "categoria": "ciencia / historia",
+  "libro_recomendado": "The Mold in Dr. Florey's Coat: The Story of the Penicillin Miracle — Eric Lax (Henry Holt, 2004)",
+  "fuentes": [
+   "https://www.sciencehistory.org/education/scientific-biographies/alexander-fleming/",
+   "https://www.worldhistory.org/article/2490/discovery-of-penicillin/",
+   "https://www.pbs.org/newshour/health/the-real-story-behind-the-worlds-first-antibiotic",
+   "https://www.ebsco.com/research-starters/history/fleming-discovers-penicillin-molds",
+   "https://www.livescience.com/health/science-history-alexander-fleming-wakes-up-to-funny-mold-in-his-petri-dish-and-accidentally-discovers-the-first-antibiotic-sept-28-1928",
+   "https://www.livescience.com/health/viruses-infections-disease/how-could-it-have-been-allowed-to-happen-the-threat-of-superbugs-was-known-from-the-first-antibiotic-but-weve-failed-to-stop-it",
+   "https://www.nationalww2museum.org/sites/default/files/2017-07/penicillin-fact-sheet.pdf",
+   "https://news.cals.wisc.edu/2017/06/05/d-day-invasion-was-bolstered-by-uw-madison-penicillin-project",
+   "https://openlibrary.org/isbn/0805067906"
+  ],
+  "nota": "Verificado 2026-12-05: septiembre de 1928, Staphylococcus, Penicillium notatum (Science History, World History, PBS, EBSCO, Live Science); regreso de vacaciones (PBS, Live Science; se omitió duración/lugar por discrepancia); publicación 1929 en British Journal of Experimental Pathology (Science History, World History, EBSCO); Florey y Chain 1940, ratones en mayo de 1940 (World History, Science History, EBSCO); Albert Alexander, policía, mejoró y murió en marzo de 1941 por falta de penicilina (World History, PBS); ~500x producción en Peoria y melón cantalupo (NWW2 Museum, EBSCO, World History); millones de dosis para el Día D (NWW2 Museum 2,3 M, UW-Madison 'millions'); Nobel 1945 compartido (Science History, World History, PBS, Live Science; nobelprize.org no cargó); advertencia de Fleming sobre infradosificación y resistencia (PBS, Live Science). Libro: Open Library (H. Holt 2004). Descartado: cifra exacta de 2,3 M dosis (una sola fuente) y cita textual de Fleming."
+ },
+ {
+  "fecha": "2026-12-05",
+  "id": "efecto-stroop",
+  "tema": "El efecto Stroop: por qué cuesta nombrar el color de una palabra escrita en otro color (1935)",
+  "categoria": "psicología",
+  "libro_recomendado": "Pensar rápido, pensar despacio — Daniel Kahneman (Thinking, Fast and Slow, FSG 2011; Debate 2012)",
+  "fuentes": [
+   "https://www.apa.org/research-practice/conduct-research/stroop-effect",
+   "https://eclass.uoa.gr/modules/document/file.php/PHS244/Stroop%2C%20JEP%20%281935%29.pdf",
+   "https://www.simplypsychology.org/stroop-effect.html",
+   "https://en.wikipedia.org/wiki/Stroop_effect",
+   "https://sites.socsci.uci.edu/~kjameson/ECST/MacLeod_TheStroopEffect.pdf",
+   "https://www.penguinrandomhouse.com/books/240541/pensar-rapido-pensar-despacio--thinking-fast-and-slow-by-daniel-kahneman/",
+   "https://search.worldcat.org/title/pensar-rapido-pensar-despacio/oclc/798648541",
+   "https://search.worldcat.org/oclc/706020998"
+  ],
+  "nota": "Verificado 2026-12-05: Stroop 1935, Journal of Experimental Psychology 18(6) (APA, artículo original, Wikipedia); Exp. 2: 100 sujetos, 63,3 s vs 110,3 s por 100 respuestas, +74% (artículo original, Simply Psychology); Exp. 1: 2,3 s de diferencia en 100 palabras, no significativa (artículo original, Simply Psychology, MacLeod); explicación por automaticidad de la lectura (APA, Wikipedia, Simply Psychology); usos clínicos TDAH, demencia, lesiones; Stroop emocional (APA, Wikipedia, Simply Psychology). Libro: PRH/Debolsillo y WorldCat; año 2011 del original por catálogo WorldCat y conocimiento previo. Descartado: publicación previa de Jaensch 1929 y Exp. 3 de práctica (una sola fuente). La demo del slide 2 usa los colores fijos de la marca (turquesa/amarillo)."
  }
 ]

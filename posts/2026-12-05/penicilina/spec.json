@@ -1,0 +1,14 @@
+{"id":"penicilina","caption":"En 1928, un científico volvió de vacaciones y encontró moho en una de sus placas 🧫 Ese descuido terminó en el primer antibiótico. Te cuento la historia completa y la advertencia que pocos recuerdan. Guárdalo y compártelo con alguien curioso. Contenido educativo, no es asesoría médica.\n\n#historia #ciencia #penicilina #datoscuriosos #aprenderhoy",
+"carousel":[
+{"kind":"cover","tag":"Ciencia e historia","title":"El {a|moho} que cambió la medicina","text":"En 1928, una placa olvidada en un laboratorio de Londres llevó al primer antibiótico."},
+{"kind":"statement","tag":"Septiembre de 1928","title":"Volvió de vacaciones y {a|algo creció}","text":"Alexander Fleming halló un moho en una placa con bacterias {i|Staphylococcus}. Alrededor del moho, las bacterias no crecían."},
+{"kind":"bullets","tag":"El hallazgo","title":"Un moho llamado {a|Penicillium}","items":["{b|El moho} se identificó como {i|Penicillium notatum}.","{b|Llamó penicilina} a la sustancia antibacteriana que producía.","{b|En 1929} publicó su hallazgo en una revista científica británica."],"note":"Pero no logró purificarla lo suficiente para tratar pacientes."},
+{"kind":"statement","tag":"Oxford, 1940","title":"El equipo que la volvió {a|medicamento}","text":"Howard Florey y Ernst Chain lograron extraerla y probarla. En mayo de 1940, los ratones infectados tratados con penicilina sobrevivieron; los demás, no."},
+{"kind":"statement","tag":"1941","title":"El primer paciente y {a|un final amargo}","text":"Albert Alexander, un policía con una infección grave, mejoró con penicilina. Pero no alcanzó para terminar el tratamiento y murió en marzo de 1941."},
+{"kind":"stat","tag":"Segunda Guerra Mundial","number":"500×","label":"más penicilina con el método de Peoria","text":"En EE. UU. se aceleró la producción; ayudó un moho hallado en un {b|melón cantalupo}. Para el Día D, en 1944, había {a|millones de dosis}."},
+{"kind":"bullets","tag":"Su advertencia","title":"Fleming vio venir {a|la resistencia}","items":["{b|En 1945} compartió el Nobel con Florey y Chain.","{b|En ese discurso} advirtió que usar poca penicilina podía volver resistentes a las bacterias.","{b|Hoy} la resistencia a los antibióticos es un problema mundial."],"note":"Contenido educativo, no es asesoría médica. Sigue la indicación de tu médico."},
+{"kind":"book","tag":"Para seguir aprendiendo","title":"The Mold in Dr. Florey's Coat","author":"Eric Lax · 2004","desc":"Cómo la penicilina pasó de un moho a un medicamento gracias al equipo de Oxford (en inglés).","cta":"Guarda este post y compártelo con alguien que lo necesite."}
+],
+"stories":[
+{"kind":"stat","tag":"Ciencia e historia","number":"1928","label":"un moho en una placa cambió la medicina","text":"Así nació la penicilina. {a|Míralo en el feed.}"}
+]}
