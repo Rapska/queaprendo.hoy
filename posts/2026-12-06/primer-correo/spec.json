@@ -1,0 +1,13 @@
+{"id":"primer-correo","caption":"¿Sabes qué decía el primer correo electrónico? 📧 Nadie lo sabe: no se guardó. En 1971, Ray Tomlinson lo envió entre dos computadores de la ARPANET y eligió la @ para las direcciones. Guárdalo y compártelo con alguien curioso.\n\n#informatica #historiadeinternet #correoelectronico #datoscuriosos #aprenderhoy",
+"carousel":[
+{"kind":"cover","tag":"Informática e historia","title":"El primer {a|correo electrónico} de la historia","text":"Se envió en 1971 y nadie guardó lo que decía."},
+{"kind":"stat","tag":"El inicio","number":"1971","label":"el año del primer correo en red","text":"{b|Ray Tomlinson,} ingeniero de la empresa BBN, envió un mensaje entre dos computadores de la {b|ARPANET}."},
+{"kind":"statement","tag":"El escenario","title":"Dos máquinas, {a|una sola sala}","text":"Los teclados estaban a unos {b|3 metros}. Tomlinson solo quería comprobar que su programa funcionaba."},
+{"kind":"statement","tag":"El mensaje","title":"Un mensaje {a|olvidable}","text":"No se conservó. Él creía que fue algo como {b|QWERTYUIOP}, una fila de letras del teclado."},
+{"kind":"formula","tag":"La arroba","big":"usuario {a|@} máquina","small":"quién eres y dónde estás","text":"Tomlinson usó la @ para separar ambos nombres. Era un símbolo poco usado y su sentido, «en», resultaba intuitivo."},
+{"kind":"bullets","tag":"Ojo con esto","title":"Qué {a|sí} sabemos","items":["{b|La ARPANET ya existía:} el correo se montó sobre esa red.","{b|El primer texto se perdió:} por eso no hay un mensaje confirmado.","{b|En 2012} Tomlinson entró al primer grupo del Internet Hall of Fame."],"note":"Datos contrastados con NPR, Guinness e Internet Hall of Fame."},
+{"kind":"book","tag":"Para seguir aprendiendo","title":"Where Wizards Stay Up Late","author":"Katie Hafner y Matthew Lyon · 1996","desc":"La historia de cómo se construyó la ARPANET, el antecesor de internet.","cta":"Guarda este post y compártelo con alguien que lo necesite."}
+],
+"stories":[
+{"kind":"stat","tag":"Informática e historia","number":"1971","label":"el año del primer correo electrónico","text":"Nadie guardó el mensaje. {a|Míralo en el feed.}"}
+]}

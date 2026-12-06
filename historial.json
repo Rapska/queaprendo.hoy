@@ -240,5 +240,37 @@
    "https://search.worldcat.org/oclc/706020998"
   ],
   "nota": "Verificado 2026-12-05: Stroop 1935, Journal of Experimental Psychology 18(6) (APA, artículo original, Wikipedia); Exp. 2: 100 sujetos, 63,3 s vs 110,3 s por 100 respuestas, +74% (artículo original, Simply Psychology); Exp. 1: 2,3 s de diferencia en 100 palabras, no significativa (artículo original, Simply Psychology, MacLeod); explicación por automaticidad de la lectura (APA, Wikipedia, Simply Psychology); usos clínicos TDAH, demencia, lesiones; Stroop emocional (APA, Wikipedia, Simply Psychology). Libro: PRH/Debolsillo y WorldCat; año 2011 del original por catálogo WorldCat y conocimiento previo. Descartado: publicación previa de Jaensch 1929 y Exp. 3 de práctica (una sola fuente). La demo del slide 2 usa los colores fijos de la marca (turquesa/amarillo)."
+ },
+ {
+  "fecha": "2026-12-06",
+  "id": "primer-correo",
+  "tema": "El primer correo electrónico en red (Ray Tomlinson, BBN, 1971) y el uso de la @",
+  "categoria": "informática / historia",
+  "libro_recomendado": "Where Wizards Stay Up Late: The Origins of the Internet — Katie Hafner y Matthew Lyon (Simon & Schuster, 1996)",
+  "fuentes": [
+   "https://www.npr.org/sections/alltechconsidered/2016/03/07/469492182/in-memoriam-ray-tomlinson-who-put-the-sign-in-your-email",
+   "https://www.guinnessworldrecords.com/news/2015/8/60/1971-first-ever-email-392973",
+   "https://en.wikipedia.org/wiki/Ray_Tomlinson",
+   "https://internethalloffame.org/?p=260",
+   "https://www.publishersweekly.com/9780684812014",
+   "https://slate.com/culture/1996/08/net-result.html",
+   "https://www.computinghistory.org.uk/det/13464/Where Wizards Stay Up Late: The Origins Of The Internet"
+  ],
+  "nota": "Verificado 2026-12-06: 1971, BBN, ARPANET (NPR, Guinness, Wikipedia, IHOF); @ para separar usuario y máquina, símbolo poco usado (NPR, Guinness, Wikipedia, IHOF); mensaje no conservado, él lo recordaba como algo tipo QWERTYUIOP (Guinness, Wikipedia, NPR habla de texto sin sentido); teclados a unos 10 pies (~3 m), misma sala (NPR, Guinness); Internet Hall of Fame 2012, primera generación (IHOF, Wikipedia). Libro confirmado (PW, Slate, Computing History UK); edición en inglés, no se confirmó edición en español. Descartado por una sola fuente: 'solo preposición del teclado', entrega a ~12 sitios en 1972, correo local previo en el mismo computador."
+ },
+ {
+  "fecha": "2026-12-06",
+  "id": "costo-hundido",
+  "tema": "El sesgo del costo hundido y el experimento de los abonos de teatro (Arkes y Blumer, 1985)",
+  "categoria": "psicología / toma de decisiones",
+  "libro_recomendado": "Quit: The Power of Knowing When to Walk Away — Annie Duke (Portfolio, 2022)",
+  "fuentes": [
+   "https://cognition.aau.at/bg/BA/Arkes%20%26%20Blumer%201985.pdf",
+   "https://www.thedecisionlab.com/biases/the-sunk-cost-fallacy",
+   "https://www.gwern.net/Sunk-cost",
+   "https://www.publishersweekly.com/9780593422991",
+   "https://www.deloitte.com/us/en/insights/topics/business-strategy-growth/annie-duke-interview-art-of-quitting.html"
+  ],
+  "nota": "Verificado 2026-12-06: definición de Arkes y Blumer 1985 (artículo original, Decision Lab); experimento de teatro de Ohio University: 4,11 / 3,32 / 3,29 entradas usadas en las primeras 5 obras, precio normal $15, descuentos $2 y $7 (artículo original, Decision Lab, Gwern); n=54 (18/19/17) y sin diferencias claras en la segunda mitad (artículo original, Gwern); soltar se siente como perder / aversión a pérdidas (Decision Lab, Deloitte con Annie Duke); consejos: mirar costos/beneficios futuros, metas claras (Decision Lab), saber cuándo abandonar es una habilidad (PW, Deloitte). Libro confirmado (PW 2022, Deloitte). Descartado por falta de 2 fuentes: ejemplo del Concorde (Gwern lo califica de discutido), críticas de Friedman et al. 2006, argumento de Northcraft y Wolf 1984. Wikipedia no pudo consultarse."
  }
 ]
