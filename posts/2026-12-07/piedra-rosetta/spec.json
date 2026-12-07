@@ -1,0 +1,72 @@
+{
+ "id": "piedra-rosetta",
+ "caption": "¿Cómo se volvió a leer una escritura que nadie entendía? 🪨 La clave fue una piedra hallada en 1799 con el mismo texto en tres escrituras. Guárdalo y compártelo con alguien que ame la historia y los idiomas.\n\n#historia #egiptoantiguo #piedraderosetta #idiomas #aprenderhoy",
+ "carousel": [
+  {
+   "kind": "cover",
+   "tag": "Historia e idiomas",
+   "title": "La piedra que {a|descifró} un idioma muerto",
+   "text": "Un bloque de granito, tres escrituras y un enigma de siglos."
+  },
+  {
+   "kind": "stat",
+   "tag": "El hallazgo",
+   "number": "1799",
+   "label": "el año en que apareció",
+   "text": "Soldados franceses la encontraron cerca de Rashid (Rosetta), en Egipto, mientras construían un fuerte."
+  },
+  {
+   "kind": "statement",
+   "tag": "El texto",
+   "title": "Un decreto de {a|196 a. C.}",
+   "text": "Honra al rey Ptolomeo V y está escrito en jeroglíficos, demótico y griego. Es el mismo mensaje en tres escrituras."
+  },
+  {
+   "kind": "statement",
+   "tag": "La clave",
+   "title": "El griego dio la {a|pista}",
+   "text": "El griego antiguo ya se sabía leer. Así se pudo comparar su texto con las otras dos escrituras."
+  },
+  {
+   "kind": "statement",
+   "tag": "Dos protagonistas",
+   "title": "Young y {a|Champollion}",
+   "text": "Thomas Young identificó el nombre de Ptolomeo en los jeroglíficos. Jean-François Champollion dio el paso decisivo."
+  },
+  {
+   "kind": "stat",
+   "tag": "El anuncio",
+   "number": "1822",
+   "label": "Champollion presenta su descifrado",
+   "text": "Fue el 27 de septiembre, ante la Academia de Inscripciones y Bellas Letras de París."
+  },
+  {
+   "kind": "bullets",
+   "tag": "Ojo con esto",
+   "title": "La historia tiene {a|matices}",
+   "items": [
+    "{b|No fue obra de uno solo:} Young y Champollion aportaron piezas distintas.",
+    "{b|Está incompleta:} el granito se rompió en la antigüedad.",
+    "{b|Rosetta es el nombre europeo} de Rashid, la ciudad egipcia cercana."
+   ],
+   "note": "Fuentes: Britannica, Live Science, World History Encyclopedia, JSTOR Daily."
+  },
+  {
+   "kind": "book",
+   "tag": "Para seguir aprendiendo",
+   "title": "Cracking the Egyptian Code",
+   "author": "Andrew Robinson · 2012",
+   "desc": "La biografía de Champollion y la carrera por descifrar los jeroglíficos.",
+   "cta": "Guarda este post y compártelo con alguien que lo necesite."
+  }
+ ],
+ "stories": [
+  {
+   "kind": "stat",
+   "tag": "Historia e idiomas",
+   "number": "1799",
+   "label": "el año en que apareció la clave de los jeroglíficos",
+   "text": "Una piedra con tres escrituras. {a|Míralo en el feed.}"
+  }
+ ]
+}

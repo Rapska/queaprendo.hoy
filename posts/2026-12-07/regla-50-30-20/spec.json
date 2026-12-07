@@ -1,0 +1,82 @@
+{
+ "id": "regla-50-30-20",
+ "caption": "¿En qué se va tu sueldo? 💸 La regla 50/30/20 divide tu ingreso después de impuestos en necesidades, gustos y ahorro. Es un punto de partida, no una ley. Guárdalo y compártelo con alguien que quiera ordenar su presupuesto. Contenido educativo, no es asesoría financiera.\n\n#finanzaspersonales #presupuesto #educacionfinanciera #ahorro #aprenderhoy",
+ "carousel": [
+  {
+   "kind": "cover",
+   "tag": "Finanzas personales",
+   "title": "¿En qué se va tu {a|sueldo}?",
+   "text": "Una regla simple para ordenar tu presupuesto."
+  },
+  {
+   "kind": "rows",
+   "tag": "La regla 50/30/20",
+   "title": "Tu ingreso en {a|tres partes}",
+   "rows": [
+    {
+     "left": "50%",
+     "mid": "Necesidades",
+     "right": "500",
+     "unit": "de 1.000"
+    },
+    {
+     "left": "30%",
+     "mid": "Gustos",
+     "right": "300",
+     "unit": "de 1.000"
+    },
+    {
+     "left": "20%",
+     "mid": "Ahorro y deudas",
+     "right": "200",
+     "unit": "de 1.000"
+    }
+   ]
+  },
+  {
+   "kind": "statement",
+   "tag": "50%",
+   "title": "Necesidades: lo {a|ineludible}",
+   "text": "Vivienda, cuentas básicas, comida, transporte y seguros. Lo que necesitas pagar para vivir y trabajar."
+  },
+  {
+   "kind": "statement",
+   "tag": "30%",
+   "title": "Gustos: lo que {a|disfrutas}",
+   "text": "Salidas, suscripciones y viajes. Es lo primero que puedes recortar sin dejar de cubrir lo esencial."
+  },
+  {
+   "kind": "stat",
+   "tag": "20%",
+   "number": "20%",
+   "label": "para tu yo del futuro",
+   "text": "Fondo de emergencia, jubilación y pagos extra de deudas."
+  },
+  {
+   "kind": "statement",
+   "tag": "El origen",
+   "title": "La popularizó {a|Elizabeth Warren}",
+   "text": "Aparece en el libro All Your Worth (2005), que escribió junto con su hija, Amelia Warren Tyagi. Se calcula sobre el ingreso después de impuestos."
+  },
+  {
+   "kind": "bullets",
+   "tag": "Ojo con esto",
+   "title": "Es un punto de partida, {a|no una ley}",
+   "items": [
+    "{b|Con arriendos altos,} las necesidades pueden superar el 50%.",
+    "{b|Hay variantes,} como 60/30/10, si tus gastos básicos pesan más.",
+    "{b|Ajústala} a tu ingreso, tu ciudad y tus deudas."
+   ],
+   "note": "Contenido educativo. No es asesoría financiera."
+  },
+  {
+   "kind": "book",
+   "tag": "Para seguir aprendiendo",
+   "title": "All Your Worth",
+   "author": "Elizabeth Warren y Amelia Warren Tyagi · 2005",
+   "desc": "El libro que popularizó la idea de equilibrar necesidades, gustos y ahorro.",
+   "cta": "Guarda este post y compártelo con alguien que lo necesite."
+  }
+ ],
+ "stories": []
+}

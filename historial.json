@@ -450,5 +450,38 @@
    "https://openlibrary.org/books/OL5817521M"
   ],
   "nota": "Verificado 2026-12-06: Smith 1776, valor de uso vs valor de cambio (texto original); utilidad marginal por Jevons y Menger (1871) y Walras (1874) de forma independiente (UCLA/Jaffé, EBSCO, Cedarville). DESCARTADO: 'Jevons 1863' (contradice y una fuente), que Smith la formulara como 'paradoja'. Libro: introducción a Smith y economistas; no se confirmó que trate esta paradoja."
+ },
+ {
+  "fecha": "2026-12-07",
+  "id": "piedra-rosetta",
+  "tipo": "carrusel+story",
+  "tema": "La piedra de Rosetta (hallada en 1799) y el descifrado de los jeroglíficos (Young y Champollion, 1822)",
+  "categoria": "historia / idiomas",
+  "libro_recomendado": "Cracking the Egyptian Code — Andrew Robinson (Thames & Hudson / Oxford University Press, 2012)",
+  "fuentes": [
+   "https://www.britannica.com/print/article/509988",
+   "https://www.livescience.com/60154-rosetta-stone.html",
+   "https://www.worldhistory.org/Rosetta_Stone/",
+   "https://daily.jstor.org/jean-francois-champollion-deciphers-the-rosetta-stone/",
+   "https://www.publishersweekly.com/9780199914999",
+   "https://bmcr.brynmawr.edu/2012/2012.09.57/"
+  ],
+  "nota": "Verificado 2026-12-07: hallazgo 1799 cerca de Rashid/Rosetta (Britannica, Live Science, World History); decreto de 196 a. C. en honor de Ptolomeo V, tres escrituras (Britannica, Live Science, World History); Young identificó Ptolomeo, Champollion presentó su descifrado el 27-sep-1822 en la Academia de Inscripciones (Live Science, JSTOR Daily); granito roto en la antigüedad (Britannica). DESCARTADO por discrepancia o fuente única: mes del hallazgo (julio vs agosto), peso, número de líneas por escritura, que Champollion usó el copto como pista central, año exacto de ingreso al British Museum (1801 vs 1802)."
+ },
+ {
+  "fecha": "2026-12-07",
+  "id": "regla-50-30-20",
+  "tipo": "carrusel",
+  "tema": "La regla 50/30/20 del presupuesto (Elizabeth Warren y Amelia Warren Tyagi, All Your Worth, 2005) y sus límites",
+  "categoria": "finanzas personales (educativo)",
+  "libro_recomendado": "All Your Worth: The Ultimate Lifetime Money Plan — Elizabeth Warren y Amelia Warren Tyagi (Free Press, 2005)",
+  "fuentes": [
+   "https://www.kiplinger.com/personal-finance/how-to-save-money/50-30-20-budget-rule-save-money",
+   "https://www.sofi.com/learn/content/50-30-20-budget/",
+   "https://www.cnbc.com/2023/05/23/why-the-50-30-20-budgeting-rule-is-out-of-reach-for-most-americans.html",
+   "https://www.simonandschuster.com/books/All-Your-Worth/Elizabeth-Warren/9780743279741",
+   "https://www.npr.org/92067937"
+  ],
+  "nota": "Verificado 2026-12-07: atribución a Warren y definición 50/30/20 sobre ingreso neto (Kiplinger, SoFi); libro de 2005 con coautora Tyagi, editorial Free Press (Simon & Schuster, NPR); límites y variante 60/30/10 (Kiplinger, SoFi, CNBC). Las páginas de editorial/NPR no mencionan los porcentajes; la atribución del 50/30/20 al libro descansa en Kiplinger y SoFi. Ejemplo de 1.000 es ilustrativo. Incluye aviso 'Contenido educativo'."
  }
 ]
