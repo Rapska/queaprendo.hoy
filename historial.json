@@ -272,5 +272,183 @@
    "https://www.deloitte.com/us/en/insights/topics/business-strategy-growth/annie-duke-interview-art-of-quitting.html"
   ],
   "nota": "Verificado 2026-12-06: definición de Arkes y Blumer 1985 (artículo original, Decision Lab); experimento de teatro de Ohio University: 4,11 / 3,32 / 3,29 entradas usadas en las primeras 5 obras, precio normal $15, descuentos $2 y $7 (artículo original, Decision Lab, Gwern); n=54 (18/19/17) y sin diferencias claras en la segunda mitad (artículo original, Gwern); soltar se siente como perder / aversión a pérdidas (Decision Lab, Deloitte con Annie Duke); consejos: mirar costos/beneficios futuros, metas claras (Decision Lab), saber cuándo abandonar es una habilidad (PW, Deloitte). Libro confirmado (PW 2022, Deloitte). Descartado por falta de 2 fuentes: ejemplo del Concorde (Gwern lo califica de discutido), críticas de Friedman et al. 2006, argumento de Northcraft y Wolf 1984. Wikipedia no pudo consultarse."
+ },
+ {
+  "fecha": "2026-12-06",
+  "id": "cerrajero-ariely",
+  "tipo": "reel",
+  "estado": "pendiente de aprobación",
+  "tema": "La paradoja del cerrajero (Dan Ariely): el esfuerzo visible se valora más que el resultado",
+  "categoria": "psicología / economía conductual",
+  "libro_recomendado": "Payoff — Dan Ariely (Simon & Schuster / TED Books, 2016)",
+  "fuentes": [
+   "https://danariely.com/category/blog/page/45",
+   "https://www.marketplace.org/2011/05/13/price-fairness/",
+   "https://api.crossref.org/works/10.1016/s0022-1031(03)00065-9",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4100728",
+   "https://bigthink.com/neuropsych/effort-bias-overvalue-fraternities-taylor-swift-tickets/",
+   "https://en.wikipedia.org/wiki/Effort_heuristic",
+   "https://econ.duke.edu/books/payoff-hidden-logic-shapes-our-motivations",
+   "https://mitpressbookstore.mit.edu/book/9781501120046"
+  ],
+  "nota": "Verificado 2026-12-06: anécdota del cerrajero (aprendiz lento con propinas; experto rápido con quejas) en el blog de Ariely (2010) y Marketplace (2011); explicación por sentido de justicia ligado al esfuerzo (ambos); Kruger et al. 2004, poema 4 h vs 18 h (Big Think, Wikipedia; Crossref/PMC para el estudio y el concepto). DESCARTADO: cualquier cifra del cerrajero (1 min vs 30 min es ILUSTRATIVO, rotulado en el video; blogs dan cifras contradictorias); que esté en Payoff/TED (no confirmado, el libro se recomienda solo como lectura sobre motivación); 'labor illusion'. Pinturas 4 vs 26 h y armadura (solo Wikipedia)."
+ },
+ {
+  "fecha": "2026-12-06",
+  "id": "monty-hall",
+  "tipo": "reel",
+  "estado": "pendiente de aprobación",
+  "tema": "El problema de Monty Hall (Selvin 1975; Marilyn vos Savant 1990)",
+  "categoria": "matemáticas / probabilidad",
+  "libro_recomendado": "The Monty Hall Problem — Jason Rosenhouse (Oxford University Press, 2009)",
+  "fuentes": [
+   "https://www.montyhallproblem.com/as.html",
+   "https://chance.amstat.org/?p=15899",
+   "https://usu.edu/math/schneit/StatsHistory/ProbabilityPrompts/MontyHall",
+   "https://emis.univie.ac.at/classics/Erdos/textpdf/vazsonyi/bayes.pdf",
+   "https://books.apple.com/us/book/the-monty-hall-problem/id782982273",
+   "https://libcat.library.tamu.edu/Record/in00004723633",
+   "https://blog.oup.com/2010/01/math_rosenhouse/"
+  ],
+  "nota": "Verificado 2026-12-06: Selvin 1975 (American Statistician), vos Savant en Parade 1990, 1/3 vs 2/3, supuestos del presentador, Erdős convencido por simulación (Vázsonyi, CHANCE, USU), miles de cartas (CHANCE, USU). DESCARTADO: número exacto de cartas, CI de vos Savant, que Selvin hablara de cabras."
+ },
+ {
+  "fecha": "2026-12-06",
+  "id": "paradoja-braess",
+  "tipo": "reel",
+  "estado": "pendiente de aprobación",
+  "tema": "La paradoja de Braess (1968): agregar una calle puede empeorar el tráfico",
+  "categoria": "matemáticas / ciudades",
+  "libro_recomendado": "Selfish Routing and the Price of Anarchy — Tim Roughgarden (MIT Press, 2005)",
+  "fuentes": [
+   "https://supernet.isenberg.umass.edu/articles/preface_to_Braess.pdf",
+   "https://pubsonline.informs.org/doi/abs/10.1287/trsc.1050.0126",
+   "https://encyclopediaofmath.org/wiki/Braess_paradox",
+   "https://supernet.isenberg.umass.edu/facts/braess.html",
+   "https://brilliant.org/wiki/braess-paradox/",
+   "https://www.futilitycloset.com/2016/03/08/braess-paradox/",
+   "https://supernet.isenberg.umass.edu/braess/braess-new.html",
+   "https://arxiv.org/pdf/0712.1598",
+   "https://blogs.cornell.edu/info2040/2016/09/14/42nd-street-braess-paradox",
+   "https://penguinrandomhouse.com/books/654881/selfish-routing-and-the-price-of-anarchy-by-tim-roughgarden"
+  ],
+  "nota": "Verificado 2026-12-06: Braess 1968 y la idea (UMass, INFORMS, EoM, Brilliant); ejemplo de manual 4.000 conductores 65 vs 80 min (Futility Closet, Wikipedia, missing-chapters); Nueva York 1990, cierre temporal de la calle 42 (UMass, arXiv, Cornell) como evidencia anecdótica. DESCARTADO: Seúl/Cheonggyecheon (el estudio académico no lo enmarca como Braess), Stuttgart (sin datos), cifras de mejora de tráfico. Libro técnico, de nivel avanzado."
+ },
+ {
+  "fecha": "2026-12-06",
+  "id": "mermeladas-eleccion",
+  "tipo": "reel",
+  "estado": "pendiente de aprobación",
+  "tema": "La paradoja de la elección: el estudio de las mermeladas (Iyengar y Lepper, 2000) y su matiz",
+  "categoria": "psicología",
+  "libro_recomendado": "The Paradox of Choice — Barry Schwartz (Ecco, 2004)",
+  "fuentes": [
+   "https://faculty.washington.edu/jdb/345/345%20Articles/Iyengar%20&%20Lepper%20(2000).pdf",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11111947/",
+   "https://www.apa.org/monitor/jun04/toomany",
+   "https://abcwest.cogs.indiana.edu/pmwiki/pdf/scheibehenne.options.2010.pdf",
+   "https://edoc.unibas.ch/48789",
+   "https://www.kellogg.northwestern.edu/faculty/research/detail/2015/when-product-assortment-leads-to-choice-overload-a-conceptual",
+   "https://works.swarthmore.edu/fac-psychology/198/",
+   "https://www.publishersweekly.com/9780060005689"
+  ],
+  "nota": "Verificado 2026-12-06: 24 vs 6 variedades en Draeger's (Menlo Park), 60% vs 40% se detuvo, 3% vs 30% compró entre quienes se detuvieron, con cupón (artículo original, PMC, APA, Scheibehenne); metaanálisis 2010 (50 experimentos, efecto medio ~0) y 2015 (efecto solo bajo ciertas condiciones). DESCARTADO: Godiva (una fuente), réplica alemana d=0,02 (una fuente), '10 veces más ventas'. Libro: divulgación; su tesis se ha matizado."
+ },
+ {
+  "fecha": "2026-12-06",
+  "id": "simpson-berkeley",
+  "tipo": "reel",
+  "estado": "pendiente de aprobación",
+  "tema": "La paradoja de Simpson con las admisiones de Berkeley (1973)",
+  "categoria": "estadística",
+  "libro_recomendado": "The Book of Why — Judea Pearl y Dana Mackenzie (Basic Books, 2018)",
+  "fuentes": [
+   "https://homepage.stat.uiowa.edu/~mbognar/1030/Bickel-Berkeley.pdf",
+   "https://www.refsmmat.com/posts/2016-05-08-simpsons-paradox-berkeley.html",
+   "https://www2.math.upenn.edu/~kazdan/210/notes-misc/gradadmit.html",
+   "https://plato.stanford.edu/archives/sum2017/entries/paradox-simpson/",
+   "https://paw.princeton.edu/new-books/book-why-new-science-cause-and-effect",
+   "https://penguin.co.uk/books/289825/the-book-of-why"
+  ],
+  "nota": "Verificado 2026-12-06: ~44% hombres vs ~35% mujeres admitidos (otoño 1973), explicación por departamentos más difíciles, sesgo pequeño a favor de ellas (Bickel et al., refsmmat), definición de la paradoja (SEP, artículo). DESCARTADO: '85 departamentos, 4 y 6 con sesgo' (una fuente), año 1951 de Simpson (una fuente), demanda a Berkeley. Cuidado: no mezclar cifras globales con la tabla de 6 departamentos. Libro: solo como obra sobre causalidad (no se confirmó el capítulo)."
+ },
+ {
+  "fecha": "2026-12-06",
+  "id": "abilene",
+  "tipo": "reel",
+  "estado": "pendiente de aprobación",
+  "tema": "La paradoja de Abilene (Jerry Harvey, 1974)",
+  "categoria": "psicología / organizaciones",
+  "libro_recomendado": "The Abilene Paradox and Other Meditations on Management — Jerry B. Harvey (Jossey-Bass, 1996)",
+  "fuentes": [
+   "https://www.sciencedirect.com/science/article/abs/pii/0090261674900059",
+   "https://www.snopes.com/abilene-paradox/",
+   "https://nesslabs.com/abilene-paradox",
+   "https://www.artofmanliness.com/character/leadership/the-abilene-paradox/",
+   "https://www.scienceabc.com/humans/what-is-the-abilene-paradox.html",
+   "https://palousemindfulness.com/docs/Abilene-Paradox.pdf",
+   "https://oreilly.com/library/view/the-abilene-paradox/9780787902773/ch02.html",
+   "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0787902772,descCd-description.html"
+  ],
+  "nota": "Verificado 2026-12-06: Harvey, Organizational Dynamics 1974; idea central; Coleman (Texas), suegro propone Abilene, 53 millas (~85 km), 104 °F (~40 °C), auto sin aire acondicionado (varias fuentes). DESCARTADO: '85 millas', modelo del auto, 'cuatro horas' (una fuente). Es anécdota, no experimento (dicho en el video). Las frases 'lo que pensaba/decía' son una dramatización rotulada."
+ },
+ {
+  "fecha": "2026-12-06",
+  "id": "jevons",
+  "tipo": "reel",
+  "estado": "pendiente de aprobación",
+  "tema": "La paradoja de Jevons (The Coal Question, 1865) y el efecto rebote",
+  "categoria": "economía / energía",
+  "libro_recomendado": "The Jevons Paradox and the Myth of Resource Efficiency Improvements — Polimeni, Mayumi, Giampietro y Alcott (Earthscan, 2008)",
+  "fuentes": [
+   "https://www.econlib.org/library/YPDBooks/Jevons/jvnCQ.html?chapter_num=9",
+   "https://web.unbc.ca/~chenj/review/CoalQuestion.htm",
+   "https://ideas.repec.org/a/eee/ecolec/v82y2012icp97-103.html",
+   "https://ideas.repec.org/a/eee/enepol/v37y2009i4p1456-1469.html",
+   "https://research-information.bris.ac.uk/ws/files/34030107/5_Freeman_Dynamics_of_Jevons_Third_Revision_2.pdf",
+   "https://econpapers.repec.org/RePEc:eee:ecolec:v:68:y:2009:i:5:p:1565-1566",
+   "https://www.routledge.com/The-Jevons-Paradox-and-the-Myth-of-Resource-Efficiency-Improvements/Polimeni-Mayumi-Giampietro-Alcott/p/book/9781844074624"
+  ],
+  "nota": "Verificado 2026-12-06: Jevons 1865, tesis de que el uso más económico del combustible puede aumentar su consumo (econlib, unbc); origen del efecto rebote (Missemer 2012); Sorrell 2009: evidencia de backfire 'lejos de concluyente' (Sorrell; Freeman lo cita). DESCARTADO: cifras de alumbrado (una fuente), cifras de hierro/Escocia (no usadas), que Jevons usara la palabra 'paradoja'. Un PDF de Yale no se pudo abrir."
+ },
+ {
+  "fecha": "2026-12-06",
+  "id": "paradoja-ahorro",
+  "tipo": "reel",
+  "estado": "pendiente de aprobación",
+  "tema": "La paradoja del ahorro (idea asociada a Keynes, Teoría general 1936)",
+  "categoria": "economía / finanzas (educativo)",
+  "libro_recomendado": "Keynes: The Return of the Master — Robert Skidelsky (PublicAffairs, 2009)",
+  "fuentes": [
+   "https://muddywatermacro.wustl.edu/keynesian-basics/interest-rates-aggregate-demand-the-paradox-of-thrift",
+   "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr433.html",
+   "https://britannica.com/money/paradox-of-thrift",
+   "https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch09.htm",
+   "https://corporatefinanceinstitute.com/resources/economics/paradox-of-thrift/",
+   "https://www.cato.org/pubs/journal/cj16n1-7.html",
+   "https://openlibrary.org/books/OL23953860M",
+   "https://www.hachettebookgroup.com/titles/robert-skidelsky/keynes/9781586488970/"
+  ],
+  "nota": "Verificado 2026-12-06: mecanismo y 'falacia de composición' (WUSTL, NY Fed, Britannica); pasaje de Keynes cap. 9 (marxists.org); válida sobre todo en recesión y con críticas (NY Fed, Britannica, CFI, Cato). DESCARTADO: que Keynes acuñara el nombre, cita literal (solo Wikipedia), cifras históricas, Mandeville (no usado). Incluye aviso 'Contenido educativo, no es asesoría financiera'."
+ },
+ {
+  "fecha": "2026-12-06",
+  "id": "diamante-agua",
+  "tipo": "reel",
+  "estado": "pendiente de aprobación",
+  "tema": "La paradoja del diamante y el agua (Adam Smith 1776) y la utilidad marginal",
+  "categoria": "economía",
+  "libro_recomendado": "The Worldly Philosophers — Robert L. Heilbroner (Simon & Schuster, 1953)",
+  "fuentes": [
+   "https://faculty.uml.edu/sgallagher/a-smith_excerpt_wealth_of_nations.pdf",
+   "https://victorianweb.org/economics/smith8.html",
+   "https://oll.libertyfund.org/page/rae-on-the-publication-of-the-wealth-of-nations-1776",
+   "https://competitionandappropriation.econ.ucla.edu/wp-content/uploads/sites/95/2020/12/JaffeJevonsMengerWalras.pdf",
+   "https://ebsco.com/research-starters/earth-and-atmospheric-sciences/paradox-value-diamond-water-paradox",
+   "https://publications.cedarville.edu/books/haymond/no_free_lunch/41/",
+   "https://www.kirkusreviews.com/book-reviews/robert-l-heilbroner/the-worldly-philosophers/",
+   "https://openlibrary.org/books/OL5817521M"
+  ],
+  "nota": "Verificado 2026-12-06: Smith 1776, valor de uso vs valor de cambio (texto original); utilidad marginal por Jevons y Menger (1871) y Walras (1874) de forma independiente (UCLA/Jaffé, EBSCO, Cedarville). DESCARTADO: 'Jevons 1863' (contradice y una fuente), que Smith la formulara como 'paradoja'. Libro: introducción a Smith y economistas; no se confirmó que trate esta paradoja."
  }
 ]

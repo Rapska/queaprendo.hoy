@@ -1,0 +1,68 @@
+{
+ "id": "paradoja-ahorro",
+ "caption": "Si todos ahorran a la vez, ¿el ahorro puede no subir? 💭 Es la paradoja del ahorro, una idea asociada a Keynes: si todos gastan menos, bajan los ingresos de todos. Describe la economía en conjunto, no es un consejo personal. Contenido educativo, no es asesoría financiera.\n\n#economia #keynes #paradojadelahorro #educacionfinanciera #aprenderhoy",
+ "scenes": [
+  {
+   "kind": "hook",
+   "tag": "Economía · Paradoja",
+   "title": "Si todos ahorran a la vez, el ahorro puede {a|no subir}",
+   "text": "La paradoja del ahorro",
+   "dur": 3.8
+  },
+  {
+   "kind": "text",
+   "tag": "La idea",
+   "title": "Asociada a {a|Keynes}",
+   "text": "Aparece en su Teoría general (1936): cuanto más decidida es la comunidad a ahorrar, más se encogen sus ingresos.",
+   "dur": 7
+  },
+  {
+   "kind": "duo",
+   "tag": "La cadena",
+   "title": "Cómo se llega {a|ahí}",
+   "cards": [
+    {
+     "label": "1",
+     "text": "Todos gastan menos para ahorrar más.",
+     "color": "a"
+    },
+    {
+     "label": "2",
+     "text": "Las ventas caen y bajan los ingresos de todos.",
+     "color": "t"
+    },
+    {
+     "label": "3",
+     "text": "Con menos ingresos, el ahorro total puede no aumentar.",
+     "color": "a"
+    }
+   ],
+   "note": "Falacia de composición: lo que le conviene a uno no siempre sirve a todos.",
+   "dur": 10
+  },
+  {
+   "kind": "text",
+   "tag": "Ojo con esto",
+   "title": "Depende del {a|contexto}",
+   "text": "Se aplica sobre todo en recesiones, con demanda insuficiente. Otros economistas la critican.",
+   "dur": 6.5
+  },
+  {
+   "kind": "text",
+   "tag": "Importante",
+   "title": "No es un consejo {a|personal}",
+   "text": "Describe la economía en conjunto. Contenido educativo, no es asesoría financiera.",
+   "dur": 5.5
+  },
+  {
+   "kind": "outro",
+   "tag": "Para seguir aprendiendo",
+   "title": "Keynes: The Return of the Master",
+   "author": "Robert Skidelsky · 2009",
+   "desc": "Un repaso a las ideas de Keynes.",
+   "cta": "Guárdalo y compártelo con alguien curioso.",
+   "sources": "Fuentes: Keynes (1936), Reserva Federal de Nueva York, Britannica, Cato Journal.",
+   "dur": 5.5
+  }
+ ]
+}

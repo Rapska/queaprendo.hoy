@@ -1,6 +1,6 @@
 # @queaprendo.hoy — instrucciones de producción diaria
 
-Cuenta de divulgación para todo público, en español neutro. Cada ejecución produce **2 carruseles (6-8 slides)** y **1 story**, siempre con el mismo diseño, y los programa en Buffer. Pietro eligió publicación automática directa: no hay revisión humana antes de que salgan, así que la verificación de datos de este documento es obligatoria.
+Cuenta de divulgación para todo público, en español neutro. Cada ejecución produce **2 carruseles (6-8 slides)**, **1 story** y **3 reels** (ver sección Reels), siempre con el mismo diseño, y los programa en Buffer. Pietro eligió publicación automática directa: no hay revisión humana antes de que salgan, así que la verificación de datos de este documento es obligatoria.
 
 ## Configuración
 - Buffer: organización `6ab495be80316960c7ff5b25`, canal de Instagram **queaprendo.hoy** = `6b0ba4a08541f09ecbde772a` (NO usar `rapskaapp`). Zona horaria America/Santiago.
@@ -40,6 +40,16 @@ Marcado: `{a|amarillo}` `{t|turquesa}` `{b|negrita}` `{i|cursiva}` (1-2 palabras
 - Carrusel: `create_post` con `assets` = las imágenes en orden (cada una con altText descriptivo), `text` = caption, `metadata.instagram = {type:"post", shouldShareToFeed:true, isAiGenerated:true}`, `schedulingType:"automatic"`, `mode:"customScheduled"`, `dueAt` con offset de Santiago.
 - Story: un `create_post` por imagen, `metadata.instagram = {type:"story", shouldShareToFeed:false, isAiGenerated:true}`, sin texto.
 - Horarios (Santiago): carruseles 09:00 y 20:00; story 13:00 (después del carrusel de las 09:00 al que apunta). Nunca programar en el pasado: si un horario ya pasó, usar el siguiente libre.
-- Cupo diario fijo: 2 carruseles + 1 story. El resto del cupo de Buffer (10 posts programados a la vez, compartido en toda la organización) se reserva para otras cuentas de Pietro: no usar más.
+- Cupo diario fijo: 2 carruseles + 1 story + 3 reels (6 posts). Por ahora no hay otras cuentas en la organización, pero Buffer permite solo 10 posts programados a la vez: programar únicamente lo de hoy (y lo que falte) y no adelantar días.
 - Si `create_post` falla por el límite del plan, no reintentar en bucle: guardar el resto con `saveToDraft:true` y avisarlo en el resumen.
 - Si algo falla (render, verificación, Buffer), publicar menos antes que publicar algo dudoso.
+
+
+## Reels (3 por día)
+Estado y aprobación: leer `reels/ESTADO.md`. Si dice `fase: aprobacion-inicial`, NO generar ni programar reels (los primeros 9 los revisa Pietro antes de publicarse). Solo si dice `fase: activo` se producen 3 reels al día con el flujo de abajo.
+- Contenido: paradojas, sesgos, curiosidades y conceptos que se entiendan en 30-45 s, de categorías distintas a los carruseles del día. Misma verificación obligatoria (≥2 fuentes buscadas en la ejecución, matices dentro del propio video: «ejemplo ilustrativo», «anécdota, no experimento», «ojo con esto»). Si un número es ilustrativo, rotularlo así en pantalla. Temas financieros/salud: 'Contenido educativo, no es asesoría'.
+- Generador: `python3 -I tools/reel.py spec.json salida/` (Playwright + ffmpeg; 1080x1920, 30 fps, mp4 con pista de audio silenciosa; sin música para evitar derechos). Escenas: `hook`, `text`, `stat`, `bars`, `duo`, `split` (dos escenas en paralelo con temporizadores, ideal para contrastes), `outro` (recomendación real + fuentes). Ver el docstring de `tools/reel.py`. Duración objetivo 30-45 s; el renderizador avisa si algún texto no cabe ('AÚN NO CABE': acortar).
+- Revisión: extraer fotogramas con ffmpeg (-ss) a una hoja de contacto y comprobar que no hay texto cortado.
+- Repo: `posts/AAAA-MM-DD/<id>/` con `reel.mp4`, `portada.jpg`, `caption.txt` y `spec.json`; registrar en `historial.json` igual que los carruseles (con fuentes y `nota`).
+- Buffer: `create_post` con `assets=[{video:{url}}]` (URL raw del mp4), `text` = caption, `metadata.instagram={type:"reel", shouldShareToFeed:true, isAiGenerated:true}`, `schedulingType:"automatic"`, `mode:"customScheduled"`.
+- Horarios (Santiago): reels 11:00, 15:00 y 18:00 (los carruseles siguen a las 09:00 y 20:00 y la story a las 13:00).

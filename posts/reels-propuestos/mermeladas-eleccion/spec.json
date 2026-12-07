@@ -1,0 +1,76 @@
+{
+ "id": "mermeladas-eleccion",
+ "caption": "¿Más opciones siempre es mejor? 🍓 Un famoso estudio de 2000 puso 24 mermeladas contra 6 en un supermercado… y compraron mucho más con menos opciones. Pero un metaanálisis posterior matizó el resultado. ¿Te paraliza elegir? Cuéntanos.\n\n#psicologia #paradojadelaeleccion #tomadedecisiones #sesgos #aprenderhoy",
+ "scenes": [
+  {
+   "kind": "hook",
+   "tag": "Psicología · Paradoja",
+   "title": "¿Más opciones, {a|menos} compras?",
+   "text": "La paradoja de la elección",
+   "dur": 3.2
+  },
+  {
+   "kind": "text",
+   "tag": "El experimento",
+   "title": "24 mermeladas contra {a|6}",
+   "text": "En 2000, Iyengar y Lepper armaron una mesa de degustación en un supermercado de California.",
+   "dur": 5.8
+  },
+  {
+   "kind": "bars",
+   "tag": "¿Quién se detuvo?",
+   "title": "Se detuvo a {a|probar}",
+   "rows": [
+    {
+     "label": "24 variedades",
+     "value": 60,
+     "color": "a"
+    },
+    {
+     "label": "6 variedades",
+     "value": 40,
+     "color": "t"
+    }
+   ],
+   "suffix": "%",
+   "dur": 6
+  },
+  {
+   "kind": "bars",
+   "tag": "¿Quién compró?",
+   "title": "Compró un {a|frasco}",
+   "rows": [
+    {
+     "label": "24 variedades",
+     "value": 3,
+     "color": "a"
+    },
+    {
+     "label": "6 variedades",
+     "value": 30,
+     "color": "t"
+    }
+   ],
+   "suffix": "%",
+   "note": "Porcentaje de quienes se detuvieron. Recibían un cupón de descuento.",
+   "dur": 7.5
+  },
+  {
+   "kind": "text",
+   "tag": "Pero ojo",
+   "title": "Después, el efecto casi {a|desapareció}",
+   "text": "Un metaanálisis de 2010 (50 experimentos) halló un efecto medio cercano a cero. Otro, de 2015, vio sobrecarga solo bajo ciertas condiciones.",
+   "dur": 9
+  },
+  {
+   "kind": "outro",
+   "tag": "Para seguir aprendiendo",
+   "title": "The Paradox of Choice",
+   "author": "Barry Schwartz · 2004",
+   "desc": "Divulgación sobre elegir y ser feliz. Su tesis se ha matizado desde entonces.",
+   "cta": "Guárdalo y compártelo con quien nunca sabe qué pedir.",
+   "sources": "Fuentes: Iyengar y Lepper (2000), Scheibehenne et al. (2010), Chernev et al. (2015).",
+   "dur": 5.5
+  }
+ ]
+}

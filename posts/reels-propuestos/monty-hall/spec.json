@@ -1,0 +1,73 @@
+{
+ "id": "monty-hall",
+ "caption": "Tres puertas, un auto y dos cabras. Eliges una, el presentador abre otra con cabra… ¿te quedas o cambias? 🚪 Cambiar gana 2 de cada 3 veces, aunque a muchos matemáticos les costó creerlo. Cuéntanos qué habrías hecho tú. \n\n#probabilidad #montyhall #matematicas #paradojas #aprenderhoy",
+ "scenes": [
+  {
+   "kind": "hook",
+   "tag": "Probabilidad · Paradoja",
+   "title": "¿Te {a|quedas} o cambias de puerta?",
+   "text": "El problema de Monty Hall",
+   "dur": 3.2
+  },
+  {
+   "kind": "text",
+   "tag": "El juego",
+   "title": "Tres puertas: un {a|auto} y dos cabras",
+   "text": "Eliges una. El presentador, que sabe dónde está el auto, abre otra con una cabra. ¿Cambias?",
+   "dur": 6.8
+  },
+  {
+   "kind": "bars",
+   "tag": "La respuesta",
+   "title": "Probabilidad de {a|ganar}",
+   "rows": [
+    {
+     "label": "Quedarte",
+     "value": 33,
+     "color": "a",
+     "text": "1 de 3"
+    },
+    {
+     "label": "Cambiar",
+     "value": 67,
+     "color": "t",
+     "text": "2 de 3"
+    }
+   ],
+   "suffix": "%",
+   "note": "Valores aproximados.",
+   "dur": 6.5
+  },
+  {
+   "kind": "text",
+   "tag": "¿Por qué?",
+   "title": "Tu primera elección acierta {a|1 de 3}",
+   "text": "En las otras 2 veces, la puerta que queda cerrada es la del auto. Por eso cambiar gana 2 de 3.",
+   "dur": 6.8
+  },
+  {
+   "kind": "text",
+   "tag": "La polémica",
+   "title": "Miles de cartas decían que {a|se equivocaba}",
+   "text": "En 1990, Marilyn vos Savant publicó la solución. Muchos lectores, algunos con doctorado, la rechazaron. Incluso Paul Erdős dudó, hasta ver una simulación.",
+   "dur": 9
+  },
+  {
+   "kind": "text",
+   "tag": "Ojo con esto",
+   "title": "Depende de las {a|reglas}",
+   "text": "Solo funciona si el presentador sabe dónde está el auto y siempre abre una puerta con cabra.",
+   "dur": 5.5
+  },
+  {
+   "kind": "outro",
+   "tag": "Para seguir aprendiendo",
+   "title": "The Monty Hall Problem",
+   "author": "Jason Rosenhouse · 2009",
+   "desc": "La historia del acertijo matemático más discutido.",
+   "cta": "Guárdalo y compártelo con alguien que habría cambiado.",
+   "sources": "Fuentes: Selvin (1975), CHANCE / ASA, Utah State University, Vázsonyi.",
+   "dur": 5
+  }
+ ]
+}

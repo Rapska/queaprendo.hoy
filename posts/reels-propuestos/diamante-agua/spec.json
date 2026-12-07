@@ -1,0 +1,56 @@
+{
+ "id": "diamante-agua",
+ "caption": "El agua es vital y el diamante no… ¿por qué cuesta más el diamante? 💎 Adam Smith lo planteó en 1776 y la utilidad marginal, formulada en la década de 1870, lo explicó. Guárdalo y compártelo.\n\n#economia #adamsmith #utilidadmarginal #paradojas #aprenderhoy",
+ "scenes": [
+  {
+   "kind": "hook",
+   "tag": "Economía · Paradoja",
+   "title": "¿Por qué un {a|diamante} vale más que el agua?",
+   "text": "La paradoja del valor",
+   "dur": 3.6
+  },
+  {
+   "kind": "text",
+   "tag": "El planteo",
+   "title": "Adam Smith, {a|1776}",
+   "text": "En La riqueza de las naciones distinguió el valor de uso del valor de cambio: nada es más útil que el agua, pero casi no compra nada.",
+   "dur": 8
+  },
+  {
+   "kind": "duo",
+   "tag": "La solución",
+   "title": "La utilidad {a|marginal}",
+   "cards": [
+    {
+     "label": "Agua",
+     "text": "Es abundante: la última unidad vale poco.",
+     "color": "a"
+    },
+    {
+     "label": "Diamante",
+     "text": "Es escaso: cada unidad adicional vale mucho.",
+     "color": "t"
+    }
+   ],
+   "note": "Jevons y Menger (1871), Walras (1874).",
+   "dur": 8.5
+  },
+  {
+   "kind": "text",
+   "tag": "Ojo con esto",
+   "title": "No fue obra de {a|una sola persona}",
+   "text": "Varios economistas formularon la idea de forma independiente en la década de 1870.",
+   "dur": 5.5
+  },
+  {
+   "kind": "outro",
+   "tag": "Para seguir aprendiendo",
+   "title": "The Worldly Philosophers",
+   "author": "Robert Heilbroner · 1953",
+   "desc": "Una introducción a Adam Smith y a los grandes economistas.",
+   "cta": "Guárdalo y compártelo con alguien curioso.",
+   "sources": "Fuentes: Adam Smith (1776), Jaffé (UCLA), EBSCO.",
+   "dur": 5.5
+  }
+ ]
+}

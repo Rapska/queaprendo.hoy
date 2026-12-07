@@ -1,0 +1,71 @@
+{
+ "id": "simpson-berkeley",
+ "caption": "¿Los números pueden engañar sin mentir? 📊 En 1973, Berkeley admitió a más hombres que mujeres en posgrado… pero departamento por departamento el panorama cambiaba. Es la paradoja de Simpson. Guárdalo y compártelo.\n\n#estadistica #paradojadesimpson #datos #matematicas #aprenderhoy",
+ "scenes": [
+  {
+   "kind": "hook",
+   "tag": "Estadística · Paradoja",
+   "title": "Los números pueden {a|engañar} sin mentir",
+   "text": "La paradoja de Simpson",
+   "dur": 3.4
+  },
+  {
+   "kind": "bars",
+   "tag": "Berkeley, 1973",
+   "title": "Admitidos en {a|posgrado}",
+   "rows": [
+    {
+     "label": "Hombres",
+     "value": 44,
+     "color": "a"
+    },
+    {
+     "label": "Mujeres",
+     "value": 35,
+     "color": "t"
+    }
+   ],
+   "suffix": "%",
+   "note": "¿Discriminación? Cifras globales, otoño de 1973.",
+   "dur": 6.5
+  },
+  {
+   "kind": "text",
+   "tag": "El giro",
+   "title": "Por departamento, el sesgo {a|desaparecía}",
+   "text": "El análisis no halló un sesgo contra las mujeres; incluso encontró uno pequeño a su favor.",
+   "dur": 6.5
+  },
+  {
+   "kind": "text",
+   "tag": "¿Por qué?",
+   "title": "Elegían departamentos más {a|difíciles}",
+   "text": "Las mujeres postulaban más a departamentos con pocas plazas y baja tasa de admisión.",
+   "dur": 6
+  },
+  {
+   "kind": "text",
+   "tag": "La paradoja",
+   "title": "Una tendencia puede {a|invertirse}",
+   "text": "Al juntar o separar los grupos, la relación entre dos variables puede cambiar de sentido.",
+   "dur": 5.5
+  },
+  {
+   "kind": "text",
+   "tag": "Ojo con esto",
+   "title": "Esto no {a|descarta} otras desigualdades",
+   "text": "El estudio analizó la admisión, no lo que ocurre antes, como qué carreras se estudian.",
+   "dur": 5.5
+  },
+  {
+   "kind": "outro",
+   "tag": "Para seguir aprendiendo",
+   "title": "The Book of Why",
+   "author": "Judea Pearl y Dana Mackenzie · 2018",
+   "desc": "Sobre causalidad y cómo no dejarse engañar por los datos.",
+   "cta": "Guárdalo y compártelo con alguien que ama los datos.",
+   "sources": "Fuentes: Bickel, Hammel y O'Connell (Science, 1975), Stanford Encyclopedia of Philosophy.",
+   "dur": 5
+  }
+ ]
+}

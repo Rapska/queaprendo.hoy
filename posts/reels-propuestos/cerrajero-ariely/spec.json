@@ -1,0 +1,78 @@
+{
+ "id": "cerrajero-ariely",
+ "caption": "Cuanto mejor eres en lo que haces, ¿menos te valoran? 🔑 Dan Ariely cuenta la historia de un cerrajero: de aprendiz tardaba y le daban propina; de experto abre en segundos y se quejan del precio. Solemos valorar el esfuerzo que vemos, no solo el resultado. (Los tiempos del video son un ejemplo ilustrativo). ¿Te ha pasado? Cuéntalo en los comentarios.\n\n#psicologia #economiaconductual #danariely #curiosidades #aprenderhoy",
+ "scenes": [
+  {
+   "kind": "hook",
+   "tag": "Psicología · Paradoja",
+   "title": "Cuanto {a|mejor} eres, menos te pagan",
+   "text": "La paradoja del cerrajero",
+   "dur": 3.2
+  },
+  {
+   "kind": "text",
+   "tag": "La historia",
+   "title": "Un cerrajero cuenta su caso a {a|Dan Ariely}",
+   "text": "De aprendiz tardaba mucho y recibía buenas propinas. Ya experto, abre en segundos y los clientes se quejan.",
+   "dur": 5.8
+  },
+  {
+   "kind": "split",
+   "tag": "Ejemplo ilustrativo",
+   "title": "Misma puerta, {a|dos cerrajeros}",
+   "unit": "min",
+   "span": 6.5,
+   "panels": [
+    {
+     "label": "Experto",
+     "sub": "abre en 1 min",
+     "value": 1,
+     "done": "Listo en 1 min",
+     "badge": "Dice que es caro",
+     "color": "a"
+    },
+    {
+     "label": "Novato",
+     "sub": "abre en 30 min",
+     "value": 30,
+     "done": "Listo en 30 min",
+     "badge": "+ Propina",
+     "color": "t"
+    }
+   ],
+   "note": "Tiempos ilustrativos, no datos del caso.",
+   "dur": 10.5
+  },
+  {
+   "kind": "text",
+   "tag": "¿Por qué pasa?",
+   "title": "Pagamos por el {a|esfuerzo} que vemos",
+   "text": "Ariely lo explica por un sentido de justicia ligado al esfuerzo, no solo a la utilidad del servicio.",
+   "dur": 5.8
+  },
+  {
+   "kind": "text",
+   "tag": "Un estudio parecido",
+   "title": "{a|4 horas} contra {t|18 horas}",
+   "text": "En 2004, Kruger y su equipo mostraron que un mismo poema se valoraba más si se decía que costó más horas de trabajo.",
+   "dur": 6.5
+  },
+  {
+   "kind": "text",
+   "tag": "Ojo con esto",
+   "title": "Es una {a|anécdota}, no un experimento",
+   "text": "Ariely la cuenta como un caso; no es un estudio con datos.",
+   "dur": 4
+  },
+  {
+   "kind": "outro",
+   "tag": "Para seguir aprendiendo",
+   "title": "Payoff",
+   "author": "Dan Ariely · 2016",
+   "desc": "Sobre lo que de verdad nos motiva: reconocimiento, sentido y esfuerzo.",
+   "cta": "Guárdalo y compártelo con alguien que trabaja duro.",
+   "sources": "Fuentes: blog de Dan Ariely (2010), Marketplace (2011), Kruger et al. (2004).",
+   "dur": 5
+  }
+ ]
+}

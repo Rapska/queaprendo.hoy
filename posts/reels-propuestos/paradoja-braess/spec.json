@@ -1,0 +1,77 @@
+{
+ "id": "paradoja-braess",
+ "caption": "¿Más calles, menos tráfico? No siempre 🚗 En 1968 Dietrich Braess mostró que agregar un camino puede hacer que todos los conductores tarden más. Guárdalo para cuando te atasques.\n\n#matematicas #trafico #paradojas #teoriadejuegos #aprenderhoy",
+ "scenes": [
+  {
+   "kind": "hook",
+   "tag": "Matemáticas · Paradoja",
+   "title": "Una calle nueva puede {a|empeorar} el tráfico",
+   "text": "La paradoja de Braess",
+   "dur": 3.4
+  },
+  {
+   "kind": "text",
+   "tag": "El origen",
+   "title": "En {a|1968}, Dietrich Braess lo mostró",
+   "text": "Si cada conductor elige su mejor ruta, agregar un camino puede hacer que todos tarden más.",
+   "dur": 6
+  },
+  {
+   "kind": "split",
+   "tag": "Ejemplo de manual",
+   "title": "4.000 conductores, {a|dos rutas}",
+   "unit": "min",
+   "span": 6,
+   "panels": [
+    {
+     "label": "Sin atajo",
+     "sub": "2.000 por ruta",
+     "value": 65,
+     "done": "65 min",
+     "color": "a"
+    },
+    {
+     "label": "Con atajo",
+     "sub": "todos lo usan",
+     "value": 80,
+     "done": "80 min",
+     "badge": "+15 min",
+     "color": "t"
+    }
+   ],
+   "note": "Cifras del ejemplo clásico de los manuales.",
+   "dur": 10
+  },
+  {
+   "kind": "text",
+   "tag": "¿Por qué pasa?",
+   "title": "Cada uno elige lo {a|mejor para sí}",
+   "text": "Y entre todos terminan en un resultado peor para el grupo.",
+   "dur": 5
+  },
+  {
+   "kind": "text",
+   "tag": "Un caso real",
+   "title": "Nueva York, {a|1990}",
+   "text": "Cuando cerraron temporalmente la calle 42, el tráfico no colapsó. Es evidencia anecdótica, no un experimento.",
+   "dur": 6.5
+  },
+  {
+   "kind": "text",
+   "tag": "Ojo con esto",
+   "title": "No significa que más calles {a|siempre} empeoren",
+   "text": "Ocurre en ciertas redes y condiciones.",
+   "dur": 5
+  },
+  {
+   "kind": "outro",
+   "tag": "Para seguir aprendiendo",
+   "title": "Selfish Routing and the Price of Anarchy",
+   "author": "Tim Roughgarden · 2005",
+   "desc": "Nivel avanzado: cómo el comportamiento egoísta en redes, como el tráfico, afecta al conjunto.",
+   "cta": "Guárdalo para tu próximo atasco.",
+   "sources": "Fuentes: Braess (1968), UMass Isenberg, arXiv, Cornell.",
+   "dur": 5
+  }
+ ]
+}

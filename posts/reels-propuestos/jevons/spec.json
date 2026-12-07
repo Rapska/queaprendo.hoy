@@ -1,0 +1,62 @@
+{
+ "id": "jevons",
+ "caption": "¿Ahorrar energía puede hacerte gastar más? ⚡ En 1865, William Stanley Jevons sostuvo que usar el carbón con más eficiencia no reduce su consumo: puede aumentarlo. Hoy lo llamamos efecto rebote y los expertos discuten su tamaño.\n\n#economia #paradojadejevons #energia #efectorebote #aprenderhoy",
+ "scenes": [
+  {
+   "kind": "hook",
+   "tag": "Economía · Paradoja",
+   "title": "Ahorrar energía puede hacerte gastar {a|más}",
+   "text": "La paradoja de Jevons",
+   "dur": 3.6
+  },
+  {
+   "kind": "text",
+   "tag": "El origen",
+   "title": "Carbón, {a|1865}",
+   "text": "William Stanley Jevons escribió que usar el combustible con más eficiencia no reduce su consumo: puede aumentarlo.",
+   "dur": 6.8
+  },
+  {
+   "kind": "duo",
+   "tag": "La lógica",
+   "title": "Más {a|eficiente}, más usado",
+   "cards": [
+    {
+     "label": "Paso 1",
+     "text": "El carbón rinde más, así que sale más barato usarlo.",
+     "color": "a"
+    },
+    {
+     "label": "Paso 2",
+     "text": "Se usa en más cosas y el consumo total puede subir.",
+     "color": "t"
+    }
+   ],
+   "dur": 8
+  },
+  {
+   "kind": "text",
+   "tag": "Hoy",
+   "title": "Se conoce como efecto {a|rebote}",
+   "text": "Parte del ahorro se pierde porque usamos más aquello que ahora cuesta menos.",
+   "dur": 6
+  },
+  {
+   "kind": "text",
+   "tag": "Ojo con esto",
+   "title": "No siempre se cumple {a|del todo}",
+   "text": "Un análisis de 2009 concluyó que la evidencia de un rebote mayor al 100 % está lejos de ser concluyente.",
+   "dur": 7
+  },
+  {
+   "kind": "outro",
+   "tag": "Para seguir aprendiendo",
+   "title": "The Jevons Paradox and the Myth of Resource Efficiency Improvements",
+   "author": "Polimeni, Mayumi, Giampietro y Alcott · 2008",
+   "desc": "Libro académico sobre la paradoja y sus implicancias.",
+   "cta": "Guárdalo y compártelo con alguien curioso.",
+   "sources": "Fuentes: Jevons, The Coal Question (1865), Sorrell (2009), Missemer (2012).",
+   "dur": 5.5
+  }
+ ]
+}

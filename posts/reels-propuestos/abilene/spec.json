@@ -1,0 +1,63 @@
+{
+ "id": "abilene",
+ "caption": "Todos dijeron que sí… y nadie quería ir 🚗☀️ Es la paradoja de Abilene, contada por Jerry Harvey en 1974: un grupo hace algo que nadie quiere porque cada uno cree que los demás sí. ¿Te ha pasado en una reunión o con amigos? Cuéntanos.\n\n#psicologia #paradojadeabilene #comunicacion #trabajoenequipo #aprenderhoy",
+ "scenes": [
+  {
+   "kind": "hook",
+   "tag": "Psicología · Paradoja",
+   "title": "Todos dijeron que sí. Nadie {a|quería} ir.",
+   "text": "La paradoja de Abilene",
+   "dur": 3.6
+  },
+  {
+   "kind": "text",
+   "tag": "La historia",
+   "title": "Un viaje que {a|nadie} quería",
+   "text": "Domingo de julio en Texas: 40 °C y un auto sin aire acondicionado. El suegro propone cenar en Abilene, a 85 km. Todos aceptan.",
+   "dur": 8.5
+  },
+  {
+   "kind": "duo",
+   "tag": "Lo que pasó",
+   "title": "Cada uno {a|calló}",
+   "cards": [
+    {
+     "label": "Lo que pensaba",
+     "text": "«No quiero ir, pero los demás sí».",
+     "color": "a"
+    },
+    {
+     "label": "Lo que decía",
+     "text": "«Por mí, vamos».",
+     "color": "t"
+    }
+   ],
+   "note": "Dramatización de la idea.",
+   "dur": 7.5
+  },
+  {
+   "kind": "text",
+   "tag": "El final",
+   "title": "Al volver, la {a|sorpresa}",
+   "text": "Ya de vuelta y agotados, descubrieron que a nadie le había apetecido ir.",
+   "dur": 6
+  },
+  {
+   "kind": "text",
+   "tag": "La idea",
+   "title": "Un grupo hace lo que {a|nadie} quiere",
+   "text": "Cada persona cree que los demás sí lo quieren y calla para no discrepar. Harvey lo publicó en 1974; es una anécdota, no un experimento.",
+   "dur": 8
+  },
+  {
+   "kind": "outro",
+   "tag": "Para seguir aprendiendo",
+   "title": "The Abilene Paradox and Other Meditations on Management",
+   "author": "Jerry B. Harvey · Jossey-Bass, 1996",
+   "desc": "El autor desarrolla la idea y otras reflexiones sobre la gestión.",
+   "cta": "¿Te ha pasado? Cuéntalo en los comentarios.",
+   "sources": "Fuentes: Harvey, Organizational Dynamics (1974), Snopes, Art of Manliness.",
+   "dur": 5.5
+  }
+ ]
+}
