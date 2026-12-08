@@ -1,0 +1,89 @@
+{
+ "id": "diez-mil-horas",
+ "caption": "¿Practicar 10.000 horas te vuelve experto? 🎻 La cifra viene de un estudio con violinistas, pero su propio autor aclaró que no es una regla mágica: importa cómo practicas, no solo cuánto. Y la ciencia sigue debatiendo cuánto pesa la práctica. Guárdalo y compártelo con alguien que esté aprendiendo algo.\n\n#psicologia #aprendizaje #habitos #desarrollopersonal #aprenderhoy",
+ "carousel": [
+  {
+   "kind": "cover",
+   "tag": "Psicología y aprendizaje",
+   "title": "El mito de las {a|10.000 horas}",
+   "text": "¿Practicar tanto te vuelve experto? Es más complicado."
+  },
+  {
+   "kind": "statement",
+   "tag": "De dónde sale",
+   "title": "Un estudio con {a|violinistas}",
+   "text": "En 1993, Anders Ericsson y colegas estudiaron violinistas de una academia de Berlín. A los 20 años, los mejores estimaban unas 10.000 horas de práctica."
+  },
+  {
+   "kind": "stat",
+   "tag": "La cifra",
+   "number": "10.000",
+   "label": "horas: un {a|promedio}, no una regla",
+   "text": "Gladwell la popularizó como «regla». Ericsson aclaró que el número redondo no tiene nada de mágico."
+  },
+  {
+   "kind": "statement",
+   "tag": "Lo que sí importa",
+   "title": "No vale cualquier {a|práctica}",
+   "text": "La práctica deliberada busca mejorar algo concreto, con máxima concentración y retroalimentación. Repetir sin más no basta."
+  },
+  {
+   "kind": "rows",
+   "tag": "El metaanálisis de 2014",
+   "title": "¿Cuánto explica la {a|práctica}?",
+   "rows": [
+    {
+     "left": "Juegos",
+     "mid": "explica",
+     "right": "26%",
+     "unit": "de las diferencias"
+    },
+    {
+     "left": "Música",
+     "mid": "explica",
+     "right": "21%",
+     "unit": "de las diferencias"
+    },
+    {
+     "left": "Deportes",
+     "mid": "explica",
+     "right": "18%",
+     "unit": "de las diferencias"
+    },
+    {
+     "left": "Educación",
+     "mid": "explica",
+     "right": "4%",
+     "unit": "de las diferencias"
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "tag": "En el trabajo",
+   "number": "<1%",
+   "label": "en profesiones, según ese estudio",
+   "text": "Practicar importa, pero {a|no lo explica todo}. Pesan también la edad de inicio y la memoria de trabajo."
+  },
+  {
+   "kind": "bullets",
+   "tag": "Ojo con esto",
+   "title": "La ciencia sigue {a|debatiendo}",
+   "items": [
+    "{b|La práctica sí importa:} sin muchas horas no se llega al nivel de élite.",
+    "{b|No lo explica todo:} también influyen la edad de inicio y el entorno.",
+    "{b|Los expertos discrepan} sobre cuánto pesa la práctica. El debate sigue abierto."
+   ],
+   "note": "Contenido educativo. Las cifras varían según el dominio estudiado."
+  },
+  {
+   "kind": "book",
+   "tag": "Para seguir aprendiendo",
+   "title": "Peak",
+   "author": "Anders Ericsson y Robert Pool · 2016",
+   "desc": "Qué es la práctica deliberada y cómo aplicarla para mejorar en cualquier habilidad.",
+   "cta": "Guarda este post y compártelo con alguien que esté aprendiendo algo."
+  }
+ ],
+ "stories": []
+}

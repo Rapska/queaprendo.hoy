@@ -483,5 +483,38 @@
    "https://www.npr.org/92067937"
   ],
   "nota": "Verificado 2026-12-07: atribución a Warren y definición 50/30/20 sobre ingreso neto (Kiplinger, SoFi); libro de 2005 con coautora Tyagi, editorial Free Press (Simon & Schuster, NPR); límites y variante 60/30/10 (Kiplinger, SoFi, CNBC). Las páginas de editorial/NPR no mencionan los porcentajes; la atribución del 50/30/20 al libro descansa en Kiplinger y SoFi. Ejemplo de 1.000 es ilustrativo. Incluye aviso 'Contenido educativo'."
+ },
+ {
+  "fecha": "2026-12-08",
+  "id": "robot-capek",
+  "tipo": "carrusel+story",
+  "tema": "El origen de la palabra 'robot' (checo robota; R.U.R. de Karel Čapek, 1920/1921; propuesta por Josef Čapek)",
+  "categoria": "idiomas / historia",
+  "libro_recomendado": "R.U.R. (Rossum's Universal Robots) — Karel Čapek (1920)",
+  "fuentes": [
+   "https://thereader.mitpress.mit.edu/origin-word-robot-rur",
+   "https://mzv.gov.cz/ottawa/en/news_and_events/robot_the_most_famous_czech_word.html",
+   "https://www.lindahall.org/about/news/scientist-of-the-day/karel-capek-2"
+  ],
+  "nota": "Verificado 2026-12-08: robota = trabajo forzado/servidumbre (MIT Press Reader, Linda Hall, Ministerio de RR.EE. checo); la palabra la propuso Josef Čapek, Karel pensaba en 'Labors' (Ministerio de RR.EE. checo, Linda Hall); R.U.R. publicada en 1920 y estrenada en 1921 (MIT Press Reader, Linda Hall); robots orgánicos, no mecánicos (MIT Press Reader, Linda Hall); producción en Nueva York 1922 (Ministerio de RR.EE. checo, Linda Hall). DESCARTADO por fuente única: ciudad exacta y fecha del estreno (Hradec Králové 2-ene-1921 vs Praga), etimología rab='esclavo', primer uso en inglés, la producción de la BBC de 1938."
+ },
+ {
+  "fecha": "2026-12-08",
+  "id": "diez-mil-horas",
+  "tipo": "carrusel",
+  "tema": "El mito de las 10.000 horas: estudio de violinistas de Ericsson (1993), práctica deliberada y metaanálisis de Macnamara et al. (2014)",
+  "categoria": "psicología / aprendizaje (educativo)",
+  "libro_recomendado": "Peak: Secrets from the New Science of Expertise — Anders Ericsson y Robert Pool (Houghton Mifflin Harcourt, 2016)",
+  "fuentes": [
+   "https://pubmed.ncbi.nlm.nih.gov/24986855/",
+   "https://www.princeton.edu/news/2014/07/03/becoming-expert-takes-more-practice",
+   "https://www.salon.com/2016/04/10/malcolm_gladwell_got_us_wrong_our_research_was_key_to_the_10000_hour_rule_but_heres_what_got_oversimplified/",
+   "https://time.com/4396966/practice-talent-outliers/",
+   "https://www.smithsonianmag.com/smart-news/practice-will-make-you-better-maybe-not-best-180972961/",
+   "https://www.educationnext.org/when-practice-does-make-perfect-peak-ericsson-pool-book-review/",
+   "https://www.publishersweekly.com/9780544456235",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6824411"
+  ],
+  "nota": "Verificado 2026-12-08: porcentajes del metaanálisis 2014 (juegos 26%, música 21%, deportes 18%, educación 4%, profesiones <1%) en PubMed y Princeton; estudio de violinistas de Berlín 1993 con ~10.000 horas estimadas a los 20 años en el grupo más destacado (Salon/Ericsson, Time); Ericsson dice que 10.000 no es mágico (Salon, Education Next); práctica deliberada (Time, Salon); factores adicionales y debate (Princeton, Smithsonian, PMC Ericsson & Harwell 2019); Peak, Ericsson y Pool, 2016 (Publishers Weekly, Education Next, Salon). Año de Outliers de Gladwell no se menciona (no verificado en la ejecución). DESCARTADO: que la mitad de los mejores violinistas no llegó a 10.000 h (fuente única), cifras de horas a los 18 años."
  }
 ]

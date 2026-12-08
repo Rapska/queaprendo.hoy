@@ -1,0 +1,66 @@
+{
+ "id": "robot-capek",
+ "caption": "¿Sabías que la palabra «robot» nació en una obra de teatro? 🤖 Viene del checo robota (trabajo forzado) y apareció en R.U.R., de Karel Čapek. Pero quien la propuso fue su hermano Josef. Guárdalo y compártelo con alguien que ame las palabras.\n\n#idiomas #historia #etimologia #robots #aprenderhoy",
+ "carousel": [
+  {
+   "kind": "cover",
+   "tag": "Idiomas e historia",
+   "title": "La palabra {a|robot} nació en un teatro",
+   "text": "Y no la inventó quien escribió la obra."
+  },
+  {
+   "kind": "statement",
+   "tag": "El origen",
+   "title": "Viene del checo {a|robota}",
+   "text": "En checo, robota significa trabajo forzado, el que hacían los siervos. De ahí salió el nombre de los trabajadores artificiales de una obra."
+  },
+  {
+   "kind": "stat",
+   "tag": "La obra",
+   "number": "1920",
+   "label": "se publica {i|R.U.R.}, de Karel Čapek",
+   "text": "Su título completo: {i|Rossum's Universal Robots}. Se estrenó en {a|1921}."
+  },
+  {
+   "kind": "statement",
+   "tag": "Plot twist",
+   "title": "No fue {a|Karel}, fue su hermano",
+   "text": "Karel contó que él pensaba en «Labors» y que su hermano Josef, pintor y escritor, propuso la palabra robot."
+  },
+  {
+   "kind": "bullets",
+   "tag": "Ojo con esto",
+   "title": "No eran lo que {a|imaginas}",
+   "items": [
+    "{b|No eran metálicos.} Los robots de la obra eran seres orgánicos, hechos con una receta secreta.",
+    "{b|Eran trabajadores artificiales,} creados para trabajar, no máquinas de engranajes.",
+    "{b|La palabra viajó rápido:} la obra llegó a Nueva York en 1922."
+   ],
+   "note": "Hoy los llamaríamos más bien androides."
+  },
+  {
+   "kind": "stat",
+   "tag": "Dato curioso",
+   "number": "1922",
+   "label": "el año en que {i|R.U.R.} llegó a Nueva York",
+   "text": "Luego se montó en ciudades como Londres, París y Tokio, y la palabra se hizo {a|internacional}."
+  },
+  {
+   "kind": "book",
+   "tag": "Para seguir aprendiendo",
+   "title": "R.U.R.",
+   "author": "Karel Čapek · 1920",
+   "desc": "La obra de teatro donde apareció la palabra robot por primera vez.",
+   "cta": "Guarda este post y compártelo con alguien que ame las palabras."
+  }
+ ],
+ "stories": [
+  {
+   "kind": "stat",
+   "tag": "Idiomas e historia",
+   "number": "1920",
+   "label": "el año en que se publicó la obra que dio origen a «robot»",
+   "text": "La palabra salió de un teatro. {a|Míralo en el feed.}"
+  }
+ ]
+}
