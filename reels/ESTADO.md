@@ -6,6 +6,7 @@ Programados en Buffer (canal 6b0ba4a08541f09ecbde772a) el 2026-12-07:
 - 2026-12-08: cerrajero-ariely 11:00, monty-hall 15:00, paradoja-braess 18:00
 - 2026-12-09: mermeladas-eleccion 11:00, simpson-berkeley 15:00, abilene 18:00
 
-PENDIENTE (límite de Buffer: 10 posts programados a la vez): la ejecución diaria del 2026-12-09 debe programar los reels del día 3 con el mismo flujo de Buffer de INSTRUCCIONES.md (video = URL raw del reel.mp4, caption = caption.txt, type reel, isAiGenerated true), 2026-12-10: jevons 11:00, paradoja-ahorro 15:00, diamante-agua 18:00. Antes de crear, consultar list_posts para no duplicar.
+Programados el 2026-12-09 (día 3, ya en Buffer): 2026-12-10: jevons 11:00, paradoja-ahorro 15:00, diamante-agua 18:00.
+YA NO HAY REELS PENDIENTES DE PROGRAMAR. La prueba termina el 10-dic; tras la decisión de Pietro, cambiar a `fase: activo`.
 
 Durante la fase `prueba-9-reels` las ejecuciones diarias NO generan reels nuevos (solo programan los de arriba si faltan). Tras la prueba y la decisión de Pietro, cambiar a `fase: activo` para producir 3 reels nuevos al día.
