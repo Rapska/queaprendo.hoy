@@ -1,0 +1,14 @@
+{
+ "id": "efecto-zeigarnik",
+ "caption": "¿Tienes pendientes que te rondan la cabeza? 🧠 Se llama efecto Zeigarnik, y un estudio de 2011 sugiere que anotar un plan concreto puede quitarles peso en tu mente. Ojo: el efecto original tiene resultados mixtos. Guárdalo y compártelo con alguien que tenga la mente llena de pendientes.\n\n#psicologia #productividad #habitos #saludmental #aprenderhoy",
+ "carousel": [
+  {"kind": "cover", "tag": "Psicología", "title": "¿Lo {a|pendiente} te ronda la cabeza?", "text": "Tiene nombre y hay un truco respaldado por un estudio."},
+  {"kind": "statement", "tag": "El origen", "title": "Un experimento de {a|1927}", "text": "Bluma Zeigarnik, que trabajaba con Kurt Lewin, interrumpió a personas en plena tarea. Luego recordaron mejor las tareas a medias."},
+  {"kind": "statement", "tag": "La idea", "title": "Una tarea abierta sigue {a|activa}", "text": "La explicación clásica: una meta sin cerrar mantiene tu mente en tensión hasta que la completas."},
+  {"kind": "statement", "tag": "Un plan ayuda", "title": "No hace falta {a|terminarla}", "text": "En 2011, Masicampo y Baumeister vieron que hacer un plan concreto para una meta pendiente reducía su interferencia mental."},
+  {"kind": "bullets", "tag": "Cómo aplicarlo", "title": "Un plan en {a|3 pasos}", "items": ["{b|Elige} un pendiente que te ronde la cabeza.", "{b|Escribe} qué harás, cuándo y dónde.", "{b|Déjalo anotado} y vuelve a lo que estabas haciendo."], "note": "Aplicación práctica de ese estudio; no es un tratamiento."},
+  {"kind": "bullets", "tag": "Ojo con esto", "title": "Es un efecto {a|discutido}", "items": ["{b|Resultados mixtos:} varios intentos de replicar a Zeigarnik no coincidieron.", "{b|Depende de la persona:} influyen la motivación y cómo vives la tarea.", "{b|Un estudio no cierra el tema} sobre el poder de los planes."], "note": "Contenido educativo, no es asesoría."},
+  {"kind": "book", "tag": "Para seguir aprendiendo", "title": "Getting Things Done", "author": "David Allen · 2001", "desc": "Un método clásico de productividad para sacar los pendientes de tu cabeza y organizarlos.", "cta": "Guarda este post y compártelo con alguien lleno de pendientes."}
+ ],
+ "stories": []
+}
