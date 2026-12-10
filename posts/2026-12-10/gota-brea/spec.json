@@ -1,0 +1,60 @@
+{
+ "id": "gota-brea",
+ "caption": "¿Un experimento que lleva casi 100 años esperando una gota? 🫠 Empezó en 1927 en Australia, y la brea cae una vez cada 7 a 12 años. Guárdalo y compártelo con alguien muy paciente.\n\n#ciencia #curiosidades #fisica #datoscuriosos #aprenderhoy",
+ "carousel": [
+  {
+   "kind": "cover",
+   "tag": "Ciencia y curiosidades",
+   "title": "El experimento más {a|lento} del mundo",
+   "text": "Lleva casi un siglo esperando una gota."
+  },
+  {
+   "kind": "statement",
+   "tag": "El inicio",
+   "title": "Un embudo desde {a|1927}",
+   "text": "El físico Thomas Parnell, en la Universidad de Queensland (Australia), puso brea en un embudo para mostrar que fluye."
+  },
+  {
+   "kind": "statement",
+   "tag": "Paciencia",
+   "title": "Una gota cada {a|7 a 12} años",
+   "text": "Entre 1938 y 2000 cayeron ocho gotas. La novena tocó fondo en abril de 2014."
+  },
+  {
+   "kind": "stat",
+   "tag": "Qué tan espesa",
+   "number": "230 mil",
+   "label": "millones de veces más viscosa que el {a|agua} (estimación)",
+   "text": "Parece sólida, pero la brea fluye: tan despacio que cada gota tarda años en formarse."
+  },
+  {
+   "kind": "statement",
+   "tag": "Mala suerte",
+   "title": "Nadie vio caer {a|ninguna}",
+   "text": "En Queensland, ninguna gota ha sido vista caer en vivo en casi cien años de espera."
+  },
+  {
+   "kind": "statement",
+   "tag": "Un matiz",
+   "title": "Dublín lo grabó en {a|2013}",
+   "text": "Otro experimento, iniciado en 1944 en el Trinity College de Dublín, filmó por primera vez la caída de una gota."
+  },
+  {
+   "kind": "book",
+   "tag": "Para seguir aprendiendo",
+   "title": "Una breve historia de casi todo",
+   "author": "Bill Bryson · 2003",
+   "desc": "Un recorrido ameno por cómo la ciencia llegó a entender el universo, la Tierra y la vida.",
+   "cta": "Guarda este post y compártelo con alguien curioso."
+  }
+ ],
+ "stories": [
+  {
+   "kind": "stat",
+   "tag": "Ciencia y curiosidades",
+   "number": "1927",
+   "label": "el año en que empezó un experimento que sigue en marcha",
+   "text": "Una gota cada 7 a 12 años. {a|Míralo en el feed.}"
+  }
+ ]
+}

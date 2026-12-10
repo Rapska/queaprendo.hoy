@@ -1,0 +1,14 @@
+{
+ "id": "origen-cuarentena",
+ "caption": "¿Sabías que «cuarentena» viene de «cuarenta»? ⏳ La idea nació en el puerto de Ragusa en 1377, con una espera de 30 días que luego se alargó a 40. Nadie sabe con certeza por qué 40. Contenido educativo, no es asesoría. Guárdalo y compártelo con alguien que ame las palabras.\n\n#idiomas #historia #etimologia #curiosidades #aprenderhoy",
+ "carousel": [
+  {"kind": "cover", "tag": "Idiomas e historia", "title": "De dónde viene «{a|cuarentena}»", "text": "Nació en un puerto del Adriático, en 1377."},
+  {"kind": "statement", "tag": "Primero fueron 30", "title": "Ragusa, {a|1377}", "text": "Quienes llegaban a Ragusa (hoy Dubrovnik, Croacia) debían esperar 30 días aparte. Ese plazo se llamó «trentino»."},
+  {"kind": "statement", "tag": "Luego, 40", "title": "De 30 a {a|40} días", "text": "Con el tiempo la espera se alargó a 40 días: en italiano, «quaranta» es cuarenta. De ahí, «cuarentena»."},
+  {"kind": "statement", "tag": "El misterio", "title": "Nadie sabe por qué {a|40}", "text": "Se sospecha que 30 días no bastaban, o que evocaba los 40 días de la Biblia. No está confirmado."},
+  {"kind": "stat", "tag": "El contexto", "number": "≈30 %", "label": "de Europa murió en la {a|peste negra} (estimación)", "text": "Ante ese golpe, los puertos hicieron esperar a barcos y viajeros antes de dejarlos entrar."},
+  {"kind": "bullets", "tag": "En resumen", "title": "La palabra en {a|3 pasos}", "items": ["1377: Ragusa impone 30 días de espera", "Después: la espera pasa a 40 días", "Hoy: «cuarentena» esconde el número 40"], "note": "Contenido educativo, no es asesoría."},
+  {"kind": "book", "tag": "Para seguir aprendiendo", "title": "Un espejo lejano", "author": "Barbara W. Tuchman · 1978", "desc": "Retrato del siglo XIV europeo, con la peste negra como telón de fondo.", "cta": "Guarda este post y compártelo con alguien que ame las palabras."}
+ ],
+ "stories": []
+}

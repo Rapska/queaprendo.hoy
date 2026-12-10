@@ -552,5 +552,35 @@
    "https://biblio.co.uk/9780670899241"
   ],
   "nota": "Verificado 2026-12-09: Zeigarnik 1927 con Lewin y tareas interrumpidas mejor recordadas (SimplyPsychology, Psicología y Mente); resultados de replicación mixtos y dependencia de la motivación (ambas); Masicampo y Baumeister 2011, 'Consider it done!', JPSP (PubMed, Psychology Today, Frontiers 2015; SimplyPsychology sobre la reducción de interferencia); GTD de David Allen 2001 (Google Books, Biblio; editorial no se menciona porque las fuentes difieren: Viking/Penguin). DESCARTADO por fuente única: 'el doble de recuerdo', anécdota de los camareros (probablemente apócrifa), estudio de Syrek 2017. Los 3 pasos del plan son una aplicación práctica, rotulada como tal en la slide."
+ },
+ {
+  "fecha": "2026-12-10",
+  "id": "gota-brea",
+  "tipo": "carrusel+story",
+  "tema": "El experimento de la gota de brea (Universidad de Queensland, 1927) y la caída filmada en Trinity College Dublin (2013)",
+  "categoria": "ciencia / datos curiosos",
+  "libro_recomendado": "Una breve historia de casi todo — Bill Bryson (2003)",
+  "fuentes": [
+   "https://news.uq.edu.au/2014-11-10-explainer-pitch-drop-experiment",
+   "https://www.tcd.ie/news_events/articles/trinity-scientists-capture-pitch-drop-on-camera-for-first-time",
+   "https://en.wikipedia.org/wiki/Pitch_drop_experiment",
+   "https://en.wikipedia.org/wiki/A_Short_History_of_Nearly_Everything"
+  ],
+  "nota": "Verificado el 2026-12-10. Viscosidad ~230.000 millones de veces la del agua (Wikipedia, calculada desde la 8.ª gota; UQ da ~250.000 millones para las 6 primeras) rotulada como estimación. Intervalos 7-12 años deducidos de las fechas 1938-2000. La novena gota 'tocó fondo' en abril de 2014 (UQ/Wikipedia difieren en el día exacto, por eso solo se cita el mes). Libro: existencia confirmada vía Wikipedia/Open Library (edición en español de RBA)."
+ },
+ {
+  "fecha": "2026-12-10",
+  "id": "origen-cuarentena",
+  "tipo": "carrusel",
+  "tema": "Origen de la palabra 'cuarentena': trentino de 30 días en Ragusa (1377), luego 40 días (quarantena)",
+  "categoria": "idiomas / historia (educativo)",
+  "libro_recomendado": "Un espejo lejano (A Distant Mirror) — Barbara W. Tuchman (1978)",
+  "fuentes": [
+   "https://wwwnc.cdc.gov/eid/article/19/2/ET-1902",
+   "https://www.sciencefriday.com/articles/the-origin-of-the-word-quarantine/",
+   "https://en.wikipedia.org/wiki/Quarantine",
+   "https://www.planetadelibros.com/libro-un-espejo-lejano/118818"
+  ],
+  "nota": "Verificado el 2026-12-10. 1377/Ragusa/trentino: CDC EID y Wikipedia. Por qué 40 es incierto (CDC, Science Friday). ~30% de mortalidad de la peste negra: Wikipedia (30%) y Science Friday (un tercio), rotulado como estimación. No se citó el lazareto de Venecia porque las fuentes difieren en la fecha (1403 vs primera mitad del s. XIV). Libro de Tuchman 1978: confirmado por resultados de Planeta/Marcial Pons/WorldCat; año original por conocimiento previo + Wikipedia en búsqueda."
  }
 ]
