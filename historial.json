@@ -582,5 +582,35 @@
    "https://www.planetadelibros.com/libro-un-espejo-lejano/118818"
   ],
   "nota": "Verificado el 2026-12-10. 1377/Ragusa/trentino: CDC EID y Wikipedia. Por qué 40 es incierto (CDC, Science Friday). ~30% de mortalidad de la peste negra: Wikipedia (30%) y Science Friday (un tercio), rotulado como estimación. No se citó el lazareto de Venecia porque las fuentes difieren en la fecha (1403 vs primera mitad del s. XIV). Libro de Tuchman 1978: confirmado por resultados de Planeta/Marcial Pons/WorldCat; año original por conocimiento previo + Wikipedia en búsqueda."
+ },
+ {
+  "fecha": "2026-12-11",
+  "id": "tregua-navidad-1914",
+  "tema": "La tregua de Navidad de 1914 en el frente occidental (espontánea, no general, matiz sobre el fútbol)",
+  "categoria": "historia",
+  "libro_recomendado": "Silent Night: The Story of the World War I Christmas Truce — Stanley Weintraub (Free Press, 2001)",
+  "fuentes": [
+   "https://www.iwm.org.uk/history/the-real-story-of-the-christmas-truce",
+   "https://www.smithsonianmag.com/history/the-story-of-the-wwi-christmas-truce-11972213/",
+   "https://www.nationalgeographic.com/premium/article/christmas-truce-world-war-i",
+   "https://www.simonandschuster.com/books/Silent-Night/Stanley-Weintraub/9781439107133"
+  ],
+  "nota": "Verificado 2026-12-11 con IWM, Smithsonian y National Geographic: villancicos y arbolitos, regalos y fotos en tierra de nadie, espontánea y no oficial, retomaron combates el 26-dic, mandos impidieron repetición, fútbol menos y más pequeño que la leyenda. Dato '2/3 del frente británico en el sur de Bélgica' (Malcolm Brown, IWM, citado por Smithsonian): estimación de una sola fuente citada, rotulada como estimación; el IWM confirma que no fue general. Enterrar a los muertos: IWM."
+ },
+ {
+  "fecha": "2026-12-11",
+  "id": "legado-franklin",
+  "tema": "El legado de Benjamin Franklin (testamento de 1790): ~1.000 libras a Boston y a Filadelfia, 200 años de espera",
+  "categoria": "finanzas / historia (educativo)",
+  "libro_recomendado": "Benjamin Franklin: An American Life — Walter Isaacson (Simon & Schuster, 2003)",
+  "fuentes": [
+   "https://www.historynet.com/ben-franklins-gift-keeps-giving.htm",
+   "https://www.mentalfloss.com/history/government-politics/200-year-old-gift-from-benjamin-franklin-to-boston-and-philadelphia",
+   "https://britannica.com/one-good-fact/which-cities-did-ben-franklin-start-a-savings-account-for",
+   "https://fi.edu/en/support/benjamin-franklins-donor-story",
+   "https://www.snopes.com/fact-check/ben-franklin-2000-dollars/",
+   "https://en.wikipedia.org/wiki/Benjamin_Franklin:_An_American_Life"
+  ],
+  "nota": "Verificado 2026-12-11. Franklin murió el 17-abr-1790 (HistoryNet, Mental Floss); ~1.000 libras a cada ciudad / 2.000 en total (HistoryNet, Britannica); préstamos a artesanos casados <25 años (HistoryNet, Mental Floss); 75% para obras públicas a los 100 años (Mental Floss, Franklin Institute); ~4,5 M USD Boston y ~2 M Filadelfia hacia 1990, ~6,5 M total (HistoryNet, Mental Floss, Britannica, Snopes). Las fuentes difieren en cifras exactas y en la fecha de apertura del Franklin Institute, por eso se omitieron y se rotuló 'cifra aproximada'. Incluye 'Contenido educativo, no es asesoría'."
  }
 ]

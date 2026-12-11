@@ -1,0 +1,63 @@
+{
+ "id": "legado-franklin",
+ "caption": "¿Un regalo que tardó 200 años en terminar de repartirse? ⏳ Benjamin Franklin dejó dinero a Boston y Filadelfia con una condición: esperar. Contenido educativo, no es asesoría. Guárdalo y compártelo con alguien que quiera entender el largo plazo.\n\n#finanzas #historia #interescompuesto #curiosidades #aprenderhoy",
+ "carousel": [
+  {
+   "kind": "cover",
+   "tag": "Finanzas (educativo)",
+   "title": "El regalo de Franklin que tardó {a|200 años}",
+   "text": "Dejó dinero a dos ciudades con una condición: esperar."
+  },
+  {
+   "kind": "statement",
+   "tag": "El testamento",
+   "title": "Franklin murió en {a|1790}",
+   "text": "Dejó unas 1.000 libras a cada ciudad, Boston y Filadelfia, para prestar a jóvenes artesanos."
+  },
+  {
+   "kind": "statement",
+   "tag": "La regla",
+   "title": "Préstamos a jóvenes {a|artesanos}",
+   "text": "Los intereses financiaban préstamos a artesanos casados, menores de 25 años, que habían terminado su aprendizaje."
+  },
+  {
+   "kind": "statement",
+   "tag": "Primer plazo",
+   "title": "Tras {a|100 años}, un primer uso",
+   "text": "Las ciudades podían usar el 75 % para obras públicas. El resto debía esperar otros cien años."
+  },
+  {
+   "kind": "stat",
+   "tag": "Después de 200 años",
+   "number": "≈ 6,5 M",
+   "label": "de dólares en total hacia 1990 (cifra {a|aproximada})",
+   "text": "Unos 4,5 millones en Boston y 2 millones en Filadelfia, según las fuentes."
+  },
+  {
+   "kind": "statement",
+   "tag": "Para qué sirvió",
+   "title": "Escuelas y {a|museo}",
+   "text": "Ayudó a financiar una escuela técnica en Boston y el Franklin Institute, en Filadelfia."
+  },
+  {
+   "kind": "bullets",
+   "tag": "Límites",
+   "title": "Ojo con las {a|conclusiones}",
+   "items": [
+    "Las cifras varían según la fuente",
+    "Es una historia, no una promesa de rentabilidad",
+    "El tiempo ayuda, pero hay riesgos y costos"
+   ],
+   "note": "Contenido educativo, no es asesoría."
+  },
+  {
+   "kind": "book",
+   "tag": "Para seguir aprendiendo",
+   "title": "Benjamin Franklin: An American Life",
+   "author": "Walter Isaacson · 2003",
+   "desc": "Biografía de Franklin: impresor, científico, inventor y diplomático.",
+   "cta": "Guarda este post y compártelo con alguien que quiera aprender de finanzas."
+  }
+ ],
+ "stories": []
+}

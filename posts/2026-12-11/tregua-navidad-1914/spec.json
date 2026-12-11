@@ -1,0 +1,66 @@
+{
+ "id": "tregua-navidad-1914",
+ "caption": "¿Y si en plena guerra, por una noche, nadie disparara? 🎄 En la Navidad de 1914, soldados enemigos dejaron las armas en parte del frente occidental. Guárdalo y compártelo con alguien que ame la historia.\n\n#historia #primeraguerramundial #navidad #curiosidades #aprenderhoy",
+ "carousel": [
+  {
+   "kind": "cover",
+   "tag": "Historia",
+   "title": "La {a|tregua} de Navidad de 1914",
+   "text": "Cuando soldados enemigos dejaron de disparar."
+  },
+  {
+   "kind": "statement",
+   "tag": "Nochebuena",
+   "title": "Cantos entre las {a|trincheras}",
+   "text": "Soldados alemanes pusieron arbolitos y cantaron villancicos. Del otro lado, los británicos respondieron con música."
+  },
+  {
+   "kind": "statement",
+   "tag": "Navidad",
+   "title": "Se encontraron en {a|tierra de nadie}",
+   "text": "El 25 de diciembre salieron de las trincheras, intercambiaron pequeños regalos, se sacaron fotos y enterraron a sus muertos."
+  },
+  {
+   "kind": "statement",
+   "tag": "Sin órdenes",
+   "title": "Nadie lo {a|ordenó}",
+   "text": "Fue espontánea y no oficial: nació entre los propios soldados, sin permiso de ninguno de los dos mandos."
+  },
+  {
+   "kind": "stat",
+   "tag": "Qué tan grande",
+   "number": "2/3",
+   "label": "del frente británico en el sur de {a|Bélgica}, como mínimo (estimación)",
+   "text": "No fue general: en otros sectores se siguió combatiendo, incluso el día de Navidad."
+  },
+  {
+   "kind": "statement",
+   "tag": "Un matiz",
+   "title": "¿Y el {a|fútbol}?",
+   "text": "Hubo partidos informales, pero menos y más pequeños que en la leyenda. Algunos testigos incluso lo negaron."
+  },
+  {
+   "kind": "statement",
+   "tag": "El final",
+   "title": "Los mandos {a|lo impidieron}",
+   "text": "Los combates se retomaron el 26 de diciembre y ambos mandos tomaron medidas para que no se repitiera."
+  },
+  {
+   "kind": "book",
+   "tag": "Para seguir aprendiendo",
+   "title": "Silent Night",
+   "author": "Stanley Weintraub · 2001",
+   "desc": "Un relato de la tregua de Navidad de 1914 en el frente occidental.",
+   "cta": "Guarda este post y compártelo con alguien que ame la historia."
+  }
+ ],
+ "stories": [
+  {
+   "kind": "stat",
+   "tag": "Historia",
+   "number": "1914",
+   "label": "Navidad en plena guerra: soldados enemigos dejaron de disparar",
+   "text": "{a|Míralo en el feed.}"
+  }
+ ]
+}
