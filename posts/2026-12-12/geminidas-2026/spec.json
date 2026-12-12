@@ -1,0 +1,70 @@
+{
+ "id": "geminidas-2026",
+ "caption": "¿Cuándo fue la última vez que viste una estrella fugaz? 🌠 Las Gemínidas llegan a su máximo la noche del 13 al 14 de diciembre de 2026. Guárdalo y compártelo con quien te acompañaría a mirar el cielo.\n\n#astronomia #geminidas #ciencia #curiosidades #aprenderhoy",
+ "carousel": [
+  {
+   "kind": "cover",
+   "tag": "Ciencia · El cielo",
+   "title": "Llegan las {a|Gemínidas}",
+   "text": "Una de las mejores lluvias de meteoros del año. Máximo: noche del 13 al 14 de diciembre de 2026."
+  },
+  {
+   "kind": "stat",
+   "tag": "Cuántas",
+   "number": "100+",
+   "label": "meteoros por hora en {a|condiciones ideales}",
+   "text": "En la práctica verás menos: esa cifra exige un cielo muy oscuro y despejado."
+  },
+  {
+   "kind": "statement",
+   "tag": "El origen",
+   "title": "No vienen de un {a|cometa}",
+   "text": "Casi todas las lluvias nacen de cometas. Esta viene de Faetón, considerado un {t|asteroide} y descubierto en 1983."
+  },
+  {
+   "kind": "statement",
+   "tag": "Un enigma",
+   "title": "Aún no está {a|del todo claro}",
+   "text": "No se sabe bien cómo un cuerpo rocoso dejó tanto material. Quizá fue más activo antes o se fragmentó."
+  },
+  {
+   "kind": "bullets",
+   "tag": "Cómo verlas",
+   "title": "Sin {a|telescopio}",
+   "items": [
+    "Aléjate de las luces de la ciudad.",
+    "Recuéstate y mira una zona amplia del cielo.",
+    "Dale 20 a 30 minutos a tus ojos, sin mirar el teléfono."
+   ],
+   "note": "Abrígate y ten paciencia: aparecen de forma irregular."
+  },
+  {
+   "kind": "statement",
+   "tag": "Cuándo",
+   "title": "Mejor, {a|de madrugada}",
+   "text": "El mejor tramo suele ser pasada la medianoche. La Luna, apenas creciente, molestará poco."
+  },
+  {
+   "kind": "statement",
+   "tag": "Ojo con esto",
+   "title": "Desde el sur se ven {a|menos}",
+   "text": "En el hemisferio sur, como en Chile o Argentina, su punto de origen queda más bajo y aparecen menos."
+  },
+  {
+   "kind": "book",
+   "tag": "Para seguir aprendiendo",
+   "title": "Cosmos",
+   "author": "Carl Sagan · 1980",
+   "desc": "Un clásico de divulgación para mirar el cielo y entender nuestro lugar en él.",
+   "cta": "Guarda este post y compártelo con quien te acompañaría a mirar el cielo."
+  }
+ ],
+ "stories": [
+  {
+   "kind": "story_fact",
+   "tag": "Este fin de semana",
+   "title": "¿Listo para ver {a|estrellas fugaces}?",
+   "text": "Las Gemínidas llegan a su máximo la noche del 13 al 14 de diciembre. {a|Míralo en el feed.}"
+  }
+ ]
+}

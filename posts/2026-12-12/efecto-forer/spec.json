@@ -1,0 +1,66 @@
+{
+ "id": "efecto-forer",
+ "caption": "¿Por qué un horóscopo puede parecer escrito para ti? 🔮 En 1948, el psicólogo Bertram Forer hizo una prueba con sus estudiantes que ayuda a entenderlo. Guárdalo y compártelo con alguien que siempre lee su signo.\n\n#psicologia #sesgos #pensamientocritico #curiosidades #aprenderhoy",
+ "carousel": [
+  {
+   "kind": "cover",
+   "tag": "Psicología",
+   "title": "¿Por qué tu horóscopo {a|acierta}?",
+   "text": "El efecto Forer, o Barnum, lo explica."
+  },
+  {
+   "kind": "statement",
+   "tag": "1948",
+   "title": "Un test de {a|personalidad}",
+   "text": "Bertram Forer aplicó un test a 39 estudiantes y les entregó a cada uno un perfil supuestamente individual."
+  },
+  {
+   "kind": "stat",
+   "tag": "El resultado",
+   "number": "4,3",
+   "label": "de 5: la {a|precisión} promedio que le dieron a su perfil",
+   "text": "En general, sintieron que los describía muy bien."
+  },
+  {
+   "kind": "statement",
+   "tag": "El truco",
+   "title": "Todos recibieron el {a|mismo texto}",
+   "text": "Forer lo había armado con frases sacadas de astrología de quiosco. Daba igual lo que respondieran."
+  },
+  {
+   "kind": "bullets",
+   "tag": "Juzga tú",
+   "title": "¿Te {a|suenan}?",
+   "items": [
+    "Necesitas que otras personas te aprecien y admiren.",
+    "Por fuera te controlas; por dentro a veces dudas.",
+    "Tienes capacidades que aún no has aprovechado."
+   ],
+   "note": "Ideas del texto original, resumidas y traducidas."
+  },
+  {
+   "kind": "bullets",
+   "tag": "Cuándo pega más",
+   "title": "Creemos más si…",
+   "items": [
+    "Pensamos que fue hecho solo para nosotros.",
+    "Confiamos en quien nos lo dice.",
+    "Predominan los rasgos positivos."
+   ]
+  },
+  {
+   "kind": "statement",
+   "tag": "Ojo con esto",
+   "title": "Que te suene {a|no lo prueba}",
+   "text": "Pregúntate si serviría para casi cualquiera. Esto no descarta toda evaluación psicológica: las serias se ponen a prueba."
+  },
+  {
+   "kind": "book",
+   "tag": "Para seguir aprendiendo",
+   "title": "Por qué creemos en cosas raras",
+   "author": "Michael Shermer · 1997",
+   "desc": "Sobre pseudociencias, supersticiones y por qué también convencen a personas inteligentes.",
+   "cta": "Guarda este post y compártelo con alguien que siempre lee su signo."
+  }
+ ]
+}

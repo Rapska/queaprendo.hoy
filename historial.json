@@ -614,5 +614,42 @@
   ],
   "nota": "Verificado 2026-12-11. Franklin murió el 17-abr-1790 (HistoryNet, Mental Floss); ~1.000 libras a cada ciudad / 2.000 en total (HistoryNet, Britannica); préstamos a artesanos casados <25 años (HistoryNet, Mental Floss); 75% para obras públicas a los 100 años (Mental Floss, Franklin Institute); ~4,5 M USD Boston y ~2 M Filadelfia hacia 1990, ~6,5 M total (HistoryNet, Mental Floss, Britannica, Snopes). Las fuentes difieren en cifras exactas y en la fecha de apertura del Franklin Institute, por eso se omitieron y se rotuló 'cifra aproximada'. Incluye 'Contenido educativo, no es asesoría'.",
   "estado": "NO programado en Buffer (2026-12-11): el conector de Buffer no tiene permiso para upload_asset. Imágenes ya subidas al repo; programar cuando se reconecte (carrusel 1 tregua-navidad-1914 09:00, story 13:00, carrusel 2 legado-franklin 20:00 hora de Santiago)."
+ },
+ {
+  "fecha": "2026-12-12",
+  "id": "geminidas-2026",
+  "tipo": "carrusel+story",
+  "tema": "La lluvia de meteoros Gemínidas (máximo 13-14 de diciembre de 2026) y su origen en el asteroide 3200 Faetón",
+  "categoria": "ciencia / astronomía",
+  "libro_recomendado": "Cosmos — Carl Sagan (1980)",
+  "fuentes": [
+   "https://science.nasa.gov/solar-system/meteors-meteorites/geminids",
+   "https://www.amsmeteors.org/calendar/",
+   "https://earthsky.org/astronomy-essentials/earthskys-meteor-shower-guide/",
+   "https://en.wikipedia.org/wiki/Geminids",
+   "https://www.accuweather.com/en/space-news/geminid-meteor-shower-one-of-the-best-astronomy-events-of-2026-is-about-to-peak/1970161",
+   "https://www.nationalgeographic.com/science/article/geminids-meteor-shower-phaethon-asteroid",
+   "https://www.planetadelibros.com/libro-cosmos/9508",
+   "https://www.kirkusreviews.com/book-reviews/a/carl-sagan-4/cosmos-5/"
+  ],
+  "nota": "Verificado 2026-12-12. Máximo 13-14 dic (NASA, AMS, EarthSky, AccuWeather). Tasa ideal: NASA 150, EarthSky/Wikipedia 120, por eso 'más de 100'. Faetón descubierto en 1983 (NASA, Wikipedia). Origen del material sin resolver (NASA, National Geographic). Adaptación de ojos 20-30 min (National Geographic, AccuWeather). Luna creciente y menos meteoros en el hemisferio sur (AMS, EarthSky). Cosmos 1980: Kirkus (reseña de oct-1980) y ficha de Planeta."
+ },
+ {
+  "fecha": "2026-12-12",
+  "id": "efecto-forer",
+  "tipo": "carrusel",
+  "tema": "El efecto Forer o Barnum: el experimento de 1948 en que todos recibieron el mismo perfil de personalidad",
+  "categoria": "psicología",
+  "libro_recomendado": "Por qué creemos en cosas raras — Michael Shermer (1997; Alba, 2011)",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Barnum_effect",
+   "https://psyciencia.com/?p=11048",
+   "https://extension.uned.es/archivos_publicos/webex_actividades/4467/efectoforer.pdf",
+   "https://skepdic.com/forer.html",
+   "https://psicologiaymente.com/psicologia/efecto-forer-adivinacion-fraude",
+   "https://en.wikipedia.org/wiki/Why_People_Believe_Weird_Things",
+   "https://www.lecturalia.com/libro/73816/por-que-creemos-en-cosas-raras"
+  ],
+  "nota": "Verificado 2026-12-12. 39 estudiantes (Wikipedia, Psyciencia). Promedio 4,26 (UNED, skepdic, Psyciencia; Wikipedia redondea a 4,30), mostrado como 4,3. Frases del texto original resumidas y traducidas (Psyciencia, UNED, Psicología y Mente; la segunda parafraseada). Factores que aumentan la aceptación (Wikipedia, skepdic). La frase 'las pruebas serias se ponen a prueba' es matiz general, de conocimiento previo."
  }
 ]
