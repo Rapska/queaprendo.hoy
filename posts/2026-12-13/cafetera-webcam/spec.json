@@ -1,0 +1,14 @@
+{
+ "id": "cafetera-webcam",
+ "caption": "Todo empezó por café ☕ En un laboratorio de Cambridge apuntaron una cámara a la cafetera para no caminar en vano, y terminó siendo la primera webcam. ¿Qué inventarías tú para ahorrarte un viaje? Envíaselo a quien no funciona sin café.\n\n#tecnologia #historia #internet #cafe",
+ "carousel": [
+  {"kind":"cover","tag":"Informática e historia","title":"La primera webcam vigilaba una {a|cafetera}","text":"Una historia nacida en la Universidad de Cambridge."},
+  {"kind":"statement","tag":"El problema","title":"Ir por café y no {a|encontrarlo}","text":"En un laboratorio compartían una cafetera. Quienes estaban lejos caminaban y a veces la hallaban vacía."},
+  {"kind":"statement","tag":"1991","title":"Una cámara apuntando al {a|café}","text":"La conectaron a la red interna: así miraban la jarra desde sus computadoras antes de levantarse."},
+  {"kind":"stat","tag":"La imagen","number":"≈3","label":"veces por {a|minuto} se actualizaba en sus pantallas","text":"Pequeña, en blanco y negro y suficiente para saber si había café."},
+  {"kind":"statement","tag":"Noviembre de 1993","title":"La cafetera llega a la {a|Web}","text":"Daniel Gordon y Martyn Johnson adaptaron el sistema. Desde entonces, cualquiera podía mirarla por internet."},
+  {"kind":"statement","tag":"2001","title":"Se apaga la {a|cámara}","text":"El 22 de agosto de 2001 dejó de transmitir: el laboratorio se mudaba a otro edificio."},
+  {"kind":"statement","tag":"Epílogo","title":"La cafetera se {a|subastó}","text":"No era la primera: a lo largo de los años hubo varias máquinas.","big":"£3.350","small":"pagó Spiegel Online en eBay"},
+  {"kind":"book","tag":"Para seguir aprendiendo","title":"Los innovadores","author":"Walter Isaacson · 2014","desc":"La historia de quienes crearon la revolución digital, de Ada Lovelace a internet.","cta":"Guarda este post para tu próxima pausa de café."}
+ ]
+}

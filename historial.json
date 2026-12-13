@@ -653,5 +653,41 @@
   ],
   "nota": "Verificado 2026-12-12. 39 estudiantes (Wikipedia, Psyciencia). Promedio 4,26 (UNED, skepdic, Psyciencia; Wikipedia redondea a 4,30), mostrado como 4,3. Frases del texto original resumidas y traducidas (Psyciencia, UNED, Psicología y Mente; la segunda parafraseada). Factores que aumentan la aceptación (Wikipedia, skepdic). La frase 'las pruebas serias se ponen a prueba' es matiz general, de conocimiento previo.",
   "estado": "Programado en Buffer el 2026-12-12: carrusel 20:00 (Santiago). upload_asset sigue sin permiso; se pasó la URL pública directamente en create_post (assets: image.url) y Buffer la aceptó."
+ },
+ {
+  "fecha": "2026-12-13",
+  "id": "fresa-no-es-baya",
+  "tipo": "carrusel+story",
+  "tema": "Botánica de las bayas: la fresa no lo es y el plátano sí",
+  "categoria": "ciencia / datos curiosos",
+  "libro_recomendado": "The Botany of Desire — Michael Pollan (Random House, 2001)",
+  "fuentes": [
+   "https://ucanr.edu/blog/napa-master-gardener-column/article/what-makes-berry-berry",
+   "https://open.lib.umn.edu/horticulture/chapter/8-1-fruit-morphology/",
+   "https://www.livescience.com/57477-why-are-bananas-considered-berries.html",
+   "https://www.livescience.com/planet-earth/plants/why-do-strawberries-have-seeds-on-the-outside",
+   "https://en.wikipedia.org/wiki/The_Botany_of_Desire",
+   "https://publishersweekly.com/9780375501296"
+  ],
+  "nota": "Verificado 2026-12-13. Plátano, tomate, kiwi, sandía como bayas (UC ANR, Live Science; tomate también UMN; uva UMN y Live Science). Fresa: receptáculo y aquenios (UMN, Live Science, UC ANR). Frambuesa/zarzamora agregadas, cereza drupa (UC ANR, Live Science). Manzana accesoria (UMN, UC ANR). No se usó el número de aquenios por fuente única. Libro: Wikipedia y Publishers Weekly; se cita en inglés porque no se confirmó edición en español."
+ },
+ {
+  "fecha": "2026-12-13",
+  "id": "cafetera-webcam",
+  "tipo": "carrusel",
+  "tema": "La cafetera de la sala Troyana de Cambridge: la primera webcam (1991-2001)",
+  "categoria": "informática / historia",
+  "libro_recomendado": "Los innovadores — Walter Isaacson (2014)",
+  "fuentes": [
+   "https://www.cl.cam.ac.uk/coffee/qsf/timeline.html",
+   "https://www.cl.cam.ac.uk/coffee/qsf/cacm200107.html",
+   "https://en.wikipedia.org/wiki/Trojan_Room_coffee_pot",
+   "https://www.tomshardware.com/peripherals/webcams/the-worlds-first-webcam-was-switched-off-25-years-ago-today-128x128-grayscale-feed-predated-the-world-wide-web-to-monitor-a-cambridge-coffee-pot",
+   "https://maketecheasier.com/cambridge-trojan-room-coffee-pot-first-webcam/",
+   "https://en.wikipedia.org/wiki/The_Innovators_(book)",
+   "https://www.penguinrandomhouse.com/books/617365/los-innovadores--the-innovators-by-walter-isaacson/9786073160643/",
+   "https://www.marcialpons.es/libros/los-innovadores/9788466359917/"
+  ],
+  "nota": "Verificado 2026-12-13. 1991, motivo, web en noviembre de 1993 (Gordon y Johnson), apagado el 22-ago-2001 (Cambridge, Wikipedia). ~3 actualizaciones por minuto (Tom's Hardware, Make Tech Easier). Subasta £3.350 a Spiegel Online (Cambridge, Wikipedia). Varias cafeteras a lo largo de los años (Stafford-Fraser en CACM, Wikipedia)."
  }
 ]

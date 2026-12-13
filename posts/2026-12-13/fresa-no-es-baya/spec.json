@@ -1,0 +1,26 @@
+{
+ "id": "fresa-no-es-baya",
+ "caption": "¿La fresa es una baya? 🍓 Para la botánica, no; el plátano, en cambio, sí. Desliza para ver qué marca la diferencia y cuéntame cuál te sorprendió más.\n\n#botanica #ciencia #datoscuriosos #frutas",
+ "carousel": [
+  {"kind":"cover","tag":"Ciencia","title":"La fresa {a|no} es una baya","text":"El plátano, en cambio, sí. La botánica tiene sus razones."},
+  {"kind":"statement","tag":"La regla","title":"¿Qué es una {a|baya}?","text":"Para la botánica: un fruto carnoso que nace de {b|un solo ovario}, de una sola flor."},
+  {"kind":"statement","tag":"El plátano","title":"Cumple el {a|requisito}","text":"Nace de un solo ovario y es carnoso. Hasta la cáscara es parte del fruto."},
+  {"kind":"statement","tag":"La fresa","title":"La parte roja {a|engaña}","text":"Es sobre todo la base hinchada de la flor. Los «puntitos» de fuera son los verdaderos frutos: {t|aquenios}."},
+  {"kind":"rows","tag":"También son bayas","title":"Sorpresas de la {a|cocina}","rows":[
+    {"left":"Tomate","mid":"es","right":"baya"},
+    {"left":"Uva","mid":"es","right":"baya"},
+    {"left":"Kiwi","mid":"es","right":"baya"},
+    {"left":"Sandía","mid":"es","right":"baya","unit":"especial"}
+  ]},
+  {"kind":"bullets","tag":"Y no son bayas","title":"Nombres que {a|confunden}","items":[
+    "Frambuesa y zarzamora: muchos frutitos juntos, de una sola flor.",
+    "Cereza: es una drupa, con un hueso en el centro.",
+    "Manzana: mucho de lo que comes no viene del ovario."
+  ]},
+  {"kind":"statement","tag":"Ojo con esto","title":"En la cocina, {a|nada cambia}","text":"A diario, «baya» es cualquier frutita jugosa. La definición botánica es otra, y ambas conviven."},
+  {"kind":"book","tag":"Para seguir aprendiendo","title":"The Botany of Desire","author":"Michael Pollan · 2001","desc":"Manzanas, tulipanes, papas y más: cómo plantas y personas se han moldeado entre sí. En inglés.","cta":"Guarda este post para la próxima discusión sobre frutas."}
+ ],
+ "stories": [
+  {"kind":"story_fact","tag":"Ciencia","title":"La fresa {a|no} es una baya","text":"Y el plátano sí lo es.","big":"Míralo en el feed","small":"La razón botánica, explicada"}
+ ]
+}
