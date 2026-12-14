@@ -709,7 +709,8 @@
    "http://antarcticaffairs.org/wp-content/uploads/2023/11/Tahan.pdf",
    "https://www.gutenberg.org/files/4229/4229-h/4229-h.htm"
   ],
-  "nota": "Verificado 2026-12-14. Llegada el 14-dic-1911 (Fram, Live Science, SciAm, NatGeo). Cambio secreto de destino (NatGeo, PBS, Sea Museum). Aprendizaje con los netsilik (NatGeo, Sea Museum). Cinco hombres (Fram, SciAm). 52 perros en 4 trineos (Fram, Live Science, PBS, Tahan); volvieron 11 (Fram, Tahan, libro de Amundsen); perros sacrificados para comida (NatGeo, Tahan). Tienda y carta al rey (Fram, PBS). Scott el 17-ene-1912 (Fram, PBS) y muerte de su grupo al regresar (Fram, Live Science)."
+  "nota": "Verificado 2026-12-14. Llegada el 14-dic-1911 (Fram, Live Science, SciAm, NatGeo). Cambio secreto de destino (NatGeo, PBS, Sea Museum). Aprendizaje con los netsilik (NatGeo, Sea Museum). Cinco hombres (Fram, SciAm). 52 perros en 4 trineos (Fram, Live Science, PBS, Tahan); volvieron 11 (Fram, Tahan, libro de Amundsen); perros sacrificados para comida (NatGeo, Tahan). Tienda y carta al rey (Fram, PBS). Scott el 17-ene-1912 (Fram, PBS) y muerte de su grupo al regresar (Fram, Live Science).",
+  "estado": "Programado en Buffer el 2026-12-14: carrusel 09:00 y story 13:00 (Santiago), con URL pública en create_post."
  },
  {
   "fecha": "2026-12-14",
@@ -729,6 +730,7 @@
    "https://www.news.cornell.edu/stories/2015/12/new-book-puts-readers-path-wisdom",
    "https://www.simonandschuster.com/books/The-Wisest-One-in-the-Room/Thomas-Gilovich/9781451677553"
   ],
-  "nota": "Verificado 2026-12-14. Camiseta de Barry Manilow: se calculó cerca de la mitad y fue cerca de una cuarta parte (Psychology Today ~50/25; Conyso 46/23; Wikipedia ~mitad/~20), por eso se rotula 'aprox.'. Grupos de discusión y explicación por anclaje y ajuste (Psychology Today 2013, ResearchGate, Conyso). Menos sobrestimación tras habituarse (Psychology Today 2013, Wikipedia, Conyso). Libro: Cornell Chronicle, Simon & Schuster, Wikipedia; se cita en inglés porque no se confirmó edición en español."
+  "nota": "Verificado 2026-12-14. Camiseta de Barry Manilow: se calculó cerca de la mitad y fue cerca de una cuarta parte (Psychology Today ~50/25; Conyso 46/23; Wikipedia ~mitad/~20), por eso se rotula 'aprox.'. Grupos de discusión y explicación por anclaje y ajuste (Psychology Today 2013, ResearchGate, Conyso). Menos sobrestimación tras habituarse (Psychology Today 2013, Wikipedia, Conyso). Libro: Cornell Chronicle, Simon & Schuster, Wikipedia; se cita en inglés porque no se confirmó edición en español.",
+  "estado": "Programado en Buffer el 2026-12-14: carrusel 20:00 (Santiago), con URL pública en create_post. Nota: desde el 5-dic Buffer marca los carruseles como error 'Instagram flagged this post as potential spam', pero cada uno aparece igual como publicado (registro 'network' en list_posts) 1-9 min después: NO reintentar sin comprobarlo, se duplicaría."
  }
 ]
