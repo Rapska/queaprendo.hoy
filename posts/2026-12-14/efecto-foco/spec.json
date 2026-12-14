@@ -1,0 +1,14 @@
+{
+ "id": "efecto-foco",
+ "caption": "¿Sigues pensando en ese tropiezo delante de todos? 🔦 Un experimento sugiere que se fijaron bastante menos de lo que imaginas. Guárdalo para la próxima vez.\n\n#psicologia #efectofoco #comportamiento #aprenderhoy",
+ "carousel": [
+  {"kind":"cover","tag":"Psicología","title":"¿De verdad todos notaron tu {a|error}?","text":"Probablemente menos gente de la que imaginas."},
+  {"kind":"statement","tag":"El efecto foco","title":"Sentimos un {a|reflector} encima","text":"Solemos creer que los demás se fijan en lo que hacemos y en cómo nos vemos más de lo que ocurre."},
+  {"kind":"statement","tag":"El experimento","title":"Una camiseta que daba {a|vergüenza}","text":"En la Universidad de Cornell, algunos estudiantes entraron a una sala con la cara del cantante Barry Manilow en el pecho."},
+  {"kind":"statement","tag":"El resultado","title":"Calcularon cerca del {a|doble}","text":"Creían que la mitad de la sala reconocería la cara. Lo hizo alrededor de una cuarta parte.","big":"{a|50%} vs. {t|25%}","small":"lo que esperaban y lo que pasó (aprox.)"},
+  {"kind":"statement","tag":"También al hablar","title":"No solo pasa con la {a|ropa}","text":"En debates de grupo, también sobrestimaron cuánto notaban los demás sus aciertos y sus tropiezos."},
+  {"kind":"statement","tag":"Por qué ocurre","title":"Tú lo vives en {a|primera fila}","text":"Partimos de lo intenso que se siente para nosotros y no corregimos lo suficiente al imaginar lo que ven otros."},
+  {"kind":"bullets","tag":"Para aplicarlo","title":"Tras una {a|metida de pata}","items":["{b|Pregúntate:} ¿recuerdas el último tropiezo de otra persona?","{b|Dale tiempo:} al habituarse a la camiseta, calculaban menos miradas.","{b|Ojo:} no eres invisible; solo sueles calcular de más."],"note":"Estudios hechos con universitarios de Estados Unidos."},
+  {"kind":"book","tag":"Para seguir aprendiendo","title":"The Wisest One in the Room","author":"Thomas Gilovich y Lee Ross · 2015","desc":"Ideas de la psicología social para entender mejor a los demás y a uno mismo. Gilovich coescribió el estudio. En inglés.","cta":"Envíaselo a quien todavía recuerda aquella vez."}
+ ]
+}

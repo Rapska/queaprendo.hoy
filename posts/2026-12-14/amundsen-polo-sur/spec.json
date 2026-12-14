@@ -1,0 +1,17 @@
+{
+ "id": "amundsen-polo-sur",
+ "caption": "Un 14 de diciembre, hace 115 años, cinco noruegos llegaron al Polo Sur 🧭 Su líder había ocultado adónde iba. Desliza y cuéntame: ¿te habrías sumado a la expedición?\n\n#historia #exploracion #antartida #datoscuriosos",
+ "carousel": [
+  {"kind":"cover","tag":"Historia · 14 de diciembre","title":"La carrera al {a|Polo Sur}","text":"La ganó un noruego que empezó ocultando su destino."},
+  {"kind":"statement","tag":"El secreto","title":"Anunció que iba al {a|norte}","text":"Preparaba un viaje al Ártico. Cuando otros anunciaron haber llegado al Polo Norte, giró en secreto hacia el sur."},
+  {"kind":"statement","tag":"La preparación","title":"Aprendió de los {a|inuit}","text":"En una expedición anterior, los inuit netsilik le enseñaron a abrigarse con pieles holgadas y a usar trineos con perros."},
+  {"kind":"statement","tag":"La marcha","title":"Salieron {a|cinco}, con esquís","text":"Amundsen, Bjaaland, Hanssen, Hassel y Wisting partieron en octubre de 1911.","big":"{a|52} perros","small":"repartidos en cuatro trineos"},
+  {"kind":"stat","tag":"La llegada","number":"1911","label":"El 14 de diciembre alcanzan el Polo Sur","text":"Dejaron una tienda con una nota: pedían a su rival que hiciera llegar una carta al rey de Noruega."},
+  {"kind":"statement","tag":"El rival","title":"Scott llegó {a|cinco semanas después}","text":"El británico alcanzó el Polo el 17 de enero de 1912. Él y sus cuatro compañeros murieron al regresar."},
+  {"kind":"statement","tag":"Ojo con esto","title":"El éxito tuvo un {a|costo}","text":"Muchos perros fueron sacrificados para alimentar a hombres y a otros perros. De los 52 que partieron, volvieron {b|11}."},
+  {"kind":"book","tag":"Para seguir aprendiendo","title":"The South Pole","author":"Roald Amundsen · 1912","desc":"La expedición contada por su propio líder. Está gratis en Project Gutenberg, en inglés.","cta":"Guárdalo y compártelo con quien ame las grandes aventuras."}
+ ],
+ "stories": [
+  {"kind":"story_fact","tag":"Un 14 de diciembre","title":"Los primeros en llegar al {a|Polo Sur}","text":"Fue en 1911, y su líder había ocultado adónde iba.","big":"Míralo en el feed","small":"La carrera, explicada"}
+ ]
+}

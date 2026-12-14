@@ -691,5 +691,44 @@
   ],
   "nota": "Verificado 2026-12-13. 1991, motivo, web en noviembre de 1993 (Gordon y Johnson), apagado el 22-ago-2001 (Cambridge, Wikipedia). ~3 actualizaciones por minuto (Tom's Hardware, Make Tech Easier). Subasta £3.350 a Spiegel Online (Cambridge, Wikipedia). Varias cafeteras a lo largo de los años (Stafford-Fraser en CACM, Wikipedia).",
   "estado": "Programado en Buffer el 2026-12-13: carrusel 20:00 (Santiago), con URL pública en create_post."
+ },
+ {
+  "fecha": "2026-12-14",
+  "id": "amundsen-polo-sur",
+  "tipo": "carrusel+story",
+  "tema": "Amundsen y la llegada al Polo Sur (14 de diciembre de 1911), la carrera contra Scott",
+  "categoria": "historia",
+  "libro_recomendado": "The South Pole — Roald Amundsen (1912; gratis en Project Gutenberg, en inglés)",
+  "fuentes": [
+   "https://frammuseum.no/?p=51",
+   "https://www.nationalgeographic.com/magazine/article/amundsen",
+   "https://sea.museum/2017/03/21/lessons-from-the-arctic-how-roald-amundsen-won-the-race-to-the-south-pole",
+   "https://www.pbs.org/wnet/secrets/tragedy-at-the-pole-background/7101",
+   "https://www.livescience.com/human-behavior/science-history-norwegian-explorer-wins-the-treacherous-race-to-the-south-pole-while-british-rival-perishes-along-with-his-crew-dec-14-1911",
+   "https://www.scientificamerican.com/article/south-pole-discovered-december-14-1911/",
+   "http://antarcticaffairs.org/wp-content/uploads/2023/11/Tahan.pdf",
+   "https://www.gutenberg.org/files/4229/4229-h/4229-h.htm"
+  ],
+  "nota": "Verificado 2026-12-14. Llegada el 14-dic-1911 (Fram, Live Science, SciAm, NatGeo). Cambio secreto de destino (NatGeo, PBS, Sea Museum). Aprendizaje con los netsilik (NatGeo, Sea Museum). Cinco hombres (Fram, SciAm). 52 perros en 4 trineos (Fram, Live Science, PBS, Tahan); volvieron 11 (Fram, Tahan, libro de Amundsen); perros sacrificados para comida (NatGeo, Tahan). Tienda y carta al rey (Fram, PBS). Scott el 17-ene-1912 (Fram, PBS) y muerte de su grupo al regresar (Fram, Live Science)."
+ },
+ {
+  "fecha": "2026-12-14",
+  "id": "efecto-foco",
+  "tipo": "carrusel",
+  "tema": "El efecto foco (spotlight effect): sobrestimamos cuánto nos miran (Gilovich, Medvec y Savitsky, 2000)",
+  "categoria": "psicología",
+  "libro_recomendado": "The Wisest One in the Room — Thomas Gilovich y Lee Ross (Free Press, 2015)",
+  "fuentes": [
+   "https://www.kellogg.northwestern.edu/academics-research/research/detail/2000/the-spotlight-effect-in-social-judgment-an-egocentric-bias/?p=1",
+   "https://www.psychologytoday.com/us/blog/are-we-born-racist/201206/the-spotlight-effect",
+   "https://www.psychologytoday.com/us/blog/between-you-and-me/201311/have-you-fallen-prey-to-the-spotlight-effect",
+   "https://en.wikipedia.org/wiki/Thomas_Gilovich",
+   "https://en.wikipedia.org/wiki/Spotlight_effect",
+   "https://conyso.com/biases/bias/spotlight-effect/",
+   "https://www.researchgate.net/publication/12609065_The_Spotlight_Effect_in_Social_Judgment_An_Egocentric_Bias_in_Estimates_of_the_Salience_of_One's_Own_Actions_and_Appearance",
+   "https://www.news.cornell.edu/stories/2015/12/new-book-puts-readers-path-wisdom",
+   "https://www.simonandschuster.com/books/The-Wisest-One-in-the-Room/Thomas-Gilovich/9781451677553"
+  ],
+  "nota": "Verificado 2026-12-14. Camiseta de Barry Manilow: se calculó cerca de la mitad y fue cerca de una cuarta parte (Psychology Today ~50/25; Conyso 46/23; Wikipedia ~mitad/~20), por eso se rotula 'aprox.'. Grupos de discusión y explicación por anclaje y ajuste (Psychology Today 2013, ResearchGate, Conyso). Menos sobrestimación tras habituarse (Psychology Today 2013, Wikipedia, Conyso). Libro: Cornell Chronicle, Simon & Schuster, Wikipedia; se cita en inglés porque no se confirmó edición en español."
  }
 ]
