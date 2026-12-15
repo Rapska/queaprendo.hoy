@@ -750,7 +750,8 @@
    "https://www.penguinrandomhouse.com/books/isbn/9780812980899"
   ],
   "nota": "Verificado 2026-12-15. Nacimiento 15-dic-1859 (Wikipedia y Enciclopèdia Catalana; 3-dic en calendario juliano). Oftalmólogo (ambas). Unua Libro 1887 (Wikipedia; The Conversation: 26-jul-1887). Pseudónimo Doktoro Esperanto (Wikipedia, Enciclopèdia). Białystok con polacos, rusos, alemanes y judíos (ONB, The Conversation). Congreso 1905 en Boulogne-sur-Mer (UCSD, The Conversation). Hablantes: 'cientos de miles' (Wikipedia) a 'hasta 2 millones' (The Conversation), por eso se rotula como estimación debatida. Hablantes nativos (Wikipedia). Libro de Okrent 2009, Spiegel & Grau (Wikipedia, PRH).",
-  "ruta": "posts/2026-12-15/esperanto-zamenhof"
+  "ruta": "posts/2026-12-15/esperanto-zamenhof",
+  "estado": "Programado en Buffer el 2026-12-15: carrusel 09:00 (id Buffer 6b2104e8e8a49a7f8b8640fd) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  },
  {
   "fecha": "2026-12-15",
@@ -774,7 +775,8 @@
    "https://www.publishersweekly.com/9780684812014"
   ],
   "nota": "Verificado 2026-12-15. Mensaje 'lo' el 29-oct-1969, Kline (UCLA) a SRI, se cayó al teclear la G; a la hora ya funcionaba (UCLA/Kleinrock, NPR, LiveScience, SRI). La hora exacta difiere entre fuentes (22:30 en la mayoría; CHM dice ~21:00), por eso no se da hora en el carrusel y se avisa en el slide 'Ojo con esto'. Cuatro nodos al 5-dic-1969 (historyofinformation, Scientific American; ISOC: 'a fines de 1969'). ARPANET no diseñada para sobrevivir a guerra nuclear (ISOC; hilo de historiadores de internet: la mayoría lo niega). Libro: S&S, ago-1996, Hafner y Lyon (Kirkus, Publishers Weekly).",
-  "ruta": "posts/2026-12-15/primer-mensaje-arpanet"
+  "ruta": "posts/2026-12-15/primer-mensaje-arpanet",
+  "estado": "Programado en Buffer el 2026-12-15: carrusel 20:00 (id Buffer 6b2104f258b62afa442db339) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  },
  {
   "fecha": "2026-12-15",
@@ -782,6 +784,7 @@
   "tipo": "story",
   "tema": "Story que apunta al carrusel del esperanto (Zamenhof)",
   "categoria": "idiomas / historia",
-  "ruta": "posts/2026-12-15/esperanto-zamenhof/story-1.jpg"
+  "ruta": "posts/2026-12-15/esperanto-zamenhof/story-1.jpg",
+  "estado": "Programado en Buffer el 2026-12-15: story 13:00 (id Buffer 6b2104f28c694ca812715251) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  }
 ]
