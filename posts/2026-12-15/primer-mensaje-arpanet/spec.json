@@ -1,0 +1,14 @@
+{
+ "id": "primer-mensaje-arpanet",
+ "caption": "El primer mensaje entre dos computadoras de ARPANET, la red que antecedió a internet, no fue un saludo: fue un «login» que se cortó a la mitad 💻 Desliza para ver qué pasó esa noche de 1969. ¿Qué te sorprendió más? Guárdalo y compártelo con alguien que ame la tecnología.\n\n#informatica #historiadelatecnologia #internet #arpanet #datoscuriosos",
+ "carousel": [
+  {"kind":"cover","tag":"Informática · Historia","title":"El primer mensaje de {a|ARPANET} fue «lo»","text":"Quería ser «login», pero el sistema se cayó a mitad de camino."},
+  {"kind":"statement","tag":"29 de octubre de 1969","title":"Dos computadoras, {a|una palabra}","text":"Charley Kline, programador de UCLA, intentó conectarse a un computador del Stanford Research Institute, en Menlo Park, California."},
+  {"kind":"stat","tag":"Lo que pasó","number":"2 de 5","label":"letras llegaron antes de la caída","text":"Tecleó la {a|L} y la {a|O}. Al escribir la G, el sistema se cayó. «LOGIN» tiene cinco letras."},
+  {"kind":"statement","tag":"El final feliz","title":"Una hora después, {a|funcionó}","text":"Tras resolver el fallo, las dos máquinas ya se comunicaban. Era el primer enlace entre computadoras de esa red."},
+  {"kind":"statement","tag":"Y después","title":"A fin de año eran {a|cuatro} nodos","text":"El 5 de diciembre de 1969, ARPANET conectaba UCLA, el SRI, la Universidad de California en Santa Bárbara y la Universidad de Utah."},
+  {"kind":"bullets","tag":"Ojo con esto","title":"ARPANET aún no era {a|internet}","items":["{b|Fue su antecesora:} una red pionera de conmutación de paquetes.","{b|No se diseñó para sobrevivir a una guerra nuclear:} su motivo principal era compartir recursos entre investigadores.","{b|Las fuentes difieren} en la hora exacta de ese primer intento."],"note":"Detalles de la anécdota pueden variar según la fuente."},
+  {"kind":"book","tag":"Para seguir aprendiendo","title":"Where Wizards Stay Up Late","author":"Katie Hafner y Matthew Lyon · 1996","desc":"Cómo un grupo de ingenieros construyó ARPANET, el origen de internet. En inglés.","cta":"Guárdalo y compártelo con quien ame la tecnología."}
+ ],
+ "stories": []
+}

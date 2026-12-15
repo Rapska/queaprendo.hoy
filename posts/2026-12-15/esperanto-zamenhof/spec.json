@@ -1,0 +1,16 @@
+{
+ "id": "esperanto-zamenhof",
+ "caption": "Hoy se cumplen 167 años del nacimiento de un oftalmólogo que soñó con un idioma para que todos pudieran entenderse 🌍 Desliza para conocer la historia del esperanto y cuéntame: ¿lo habrías aprendido? Guárdalo y compártelo con quien ame los idiomas.\n\n#idiomas #esperanto #historia #lenguas #datoscuriosos",
+ "carousel": [
+  {"kind":"cover","tag":"Idiomas · 15 de diciembre","title":"El médico que inventó un {a|idioma}","text":"Nació un día como hoy, en 1859, y quiso que todos pudieran entenderse."},
+  {"kind":"statement","tag":"El origen","title":"Creció entre {a|cuatro} pueblos","text":"En su ciudad natal, Białystok, hoy en Polonia, convivían polacos, rusos, alemanes y judíos. Los conflictos entre ellos eran cotidianos."},
+  {"kind":"statement","tag":"La idea","title":"Faltaba una {a|lengua común}","text":"Ludwik Zamenhof, oftalmólogo de profesión, creía que muchas peleas nacían de no entenderse. Propuso un idioma neutral que todos pudieran aprender."},
+  {"kind":"stat","tag":"El libro","number":"1887","label":"Publica el {i|Unua Libro}","text":"Lo firmó como «Doktoro Esperanto», algo así como «el doctor que tiene esperanza». Con el tiempo, el idioma tomó ese nombre."},
+  {"kind":"statement","tag":"El primer congreso","title":"Se reunieron en {a|1905}","text":"En Boulogne-sur-Mer, Francia, los esperantistas declararon un idioma neutral que no buscaba reemplazar a ningún idioma nacional."},
+  {"kind":"bullets","tag":"Ojo con esto","title":"Gran sueño, {a|alcance incierto}","items":["{b|No llegó a ser la lengua común del mundo,} como soñaba su creador.","{b|Nadie sabe cuántos lo hablan:} las estimaciones van de cientos de miles a unos 2 millones.","{b|Sí tiene hablantes nativos:} hay familias que lo transmiten desde la cuna."],"note":"Cifras aproximadas y debatidas."},
+  {"kind":"book","tag":"Para seguir aprendiendo","title":"In the Land of Invented Languages","author":"Arika Okrent · 2009","desc":"Un recorrido ameno por los idiomas inventados, con el esperanto incluido. En inglés.","cta":"Guárdalo y compártelo con quien ame las lenguas."}
+ ],
+ "stories": [
+  {"kind":"story_fact","tag":"Un 15 de diciembre","title":"Nació el creador del {a|esperanto}","text":"Un oftalmólogo que soñó con un idioma para todos.","big":"Míralo en el feed","small":"La historia, en el último post"}
+ ]
+}

@@ -732,5 +732,56 @@
   ],
   "nota": "Verificado 2026-12-14. Camiseta de Barry Manilow: se calculó cerca de la mitad y fue cerca de una cuarta parte (Psychology Today ~50/25; Conyso 46/23; Wikipedia ~mitad/~20), por eso se rotula 'aprox.'. Grupos de discusión y explicación por anclaje y ajuste (Psychology Today 2013, ResearchGate, Conyso). Menos sobrestimación tras habituarse (Psychology Today 2013, Wikipedia, Conyso). Libro: Cornell Chronicle, Simon & Schuster, Wikipedia; se cita en inglés porque no se confirmó edición en español.",
   "estado": "Programado en Buffer el 2026-12-14: carrusel 20:00 (Santiago), con URL pública en create_post. Nota: desde el 5-dic Buffer marca los carruseles como error 'Instagram flagged this post as potential spam', pero cada uno aparece igual como publicado (registro 'network' en list_posts) 1-9 min después: NO reintentar sin comprobarlo, se duplicaría."
+ },
+ {
+  "fecha": "2026-12-15",
+  "id": "esperanto-zamenhof",
+  "tipo": "carrusel",
+  "tema": "El esperanto y su creador L. L. Zamenhof (nació el 15 de diciembre de 1859 en Białystok; Unua Libro, 1887; primer congreso, Boulogne-sur-Mer, 1905)",
+  "categoria": "idiomas / historia",
+  "libro_recomendado": "In the Land of Invented Languages — Arika Okrent (Spiegel & Grau, 2009)",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/L._L._Zamenhof",
+   "https://www.enciclopedia.cat/gran-enciclopedia-catalana/ludwik-lejzer-zamenhof",
+   "https://webarchiv.onb.ac.at/web/20150903193415/https://www.onb.ac.at/ev/collections/esperanto/Planned_languages_Ludwig_Lazar_Zamenhof.htm",
+   "https://theconversation.com:443/a-brief-history-of-esperanto-the-135-year-old-language-of-peace-hated-by-hitler-and-stalin-alike-186025",
+   "https://pages.ucsd.edu/~dkjordan/eo/BulonjaDeklaracio.html",
+   "https://en.wikipedia.org/wiki/In_the_Land_of_Invented_Languages",
+   "https://www.penguinrandomhouse.com/books/isbn/9780812980899"
+  ],
+  "nota": "Verificado 2026-12-15. Nacimiento 15-dic-1859 (Wikipedia y Enciclopèdia Catalana; 3-dic en calendario juliano). Oftalmólogo (ambas). Unua Libro 1887 (Wikipedia; The Conversation: 26-jul-1887). Pseudónimo Doktoro Esperanto (Wikipedia, Enciclopèdia). Białystok con polacos, rusos, alemanes y judíos (ONB, The Conversation). Congreso 1905 en Boulogne-sur-Mer (UCSD, The Conversation). Hablantes: 'cientos de miles' (Wikipedia) a 'hasta 2 millones' (The Conversation), por eso se rotula como estimación debatida. Hablantes nativos (Wikipedia). Libro de Okrent 2009, Spiegel & Grau (Wikipedia, PRH).",
+  "ruta": "posts/2026-12-15/esperanto-zamenhof"
+ },
+ {
+  "fecha": "2026-12-15",
+  "id": "primer-mensaje-arpanet",
+  "tipo": "carrusel",
+  "tema": "El primer mensaje de ARPANET, «lo» (UCLA a SRI, 29 de octubre de 1969, Charley Kline) y los cuatro primeros nodos (5 de diciembre de 1969)",
+  "categoria": "informática / historia",
+  "libro_recomendado": "Where Wizards Stay Up Late — Katie Hafner y Matthew Lyon (Simon & Schuster, 1996)",
+  "fuentes": [
+   "https://www.lk.cs.ucla.edu/internet_first_words.html",
+   "https://www.npr.org/2009/10/29/114280698/lo-and-behold-a-communication-revolution",
+   "https://www.livescience.com/technology/communications/science-history-first-computer-to-computer-message-lays-the-foundation-for-the-internet-but-it-crashes-halfway-through-oct-29-1969",
+   "https://sri.com/hoi/arpanet/",
+   "https://computerhistory.org/?p=950",
+   "https://www.historyofinformation.com/detail.php?id=3368",
+   "https://www.scientificamerican.com/gallery/early-sketch-of-arpanets-first-four-nodes/",
+   "https://www.darpa.mil/news/features/arpanet",
+   "https://www.internetsociety.org/internet/history/",
+   "https://elists.isoc.org/pipermail/internet-history/2019-February/004971.html",
+   "https://kirkusreviews.com/book-reviews/katie-hafner/where-wizards-stay-up-late/print",
+   "https://www.publishersweekly.com/9780684812014"
+  ],
+  "nota": "Verificado 2026-12-15. Mensaje 'lo' el 29-oct-1969, Kline (UCLA) a SRI, se cayó al teclear la G; a la hora ya funcionaba (UCLA/Kleinrock, NPR, LiveScience, SRI). La hora exacta difiere entre fuentes (22:30 en la mayoría; CHM dice ~21:00), por eso no se da hora en el carrusel y se avisa en el slide 'Ojo con esto'. Cuatro nodos al 5-dic-1969 (historyofinformation, Scientific American; ISOC: 'a fines de 1969'). ARPANET no diseñada para sobrevivir a guerra nuclear (ISOC; hilo de historiadores de internet: la mayoría lo niega). Libro: S&S, ago-1996, Hafner y Lyon (Kirkus, Publishers Weekly).",
+  "ruta": "posts/2026-12-15/primer-mensaje-arpanet"
+ },
+ {
+  "fecha": "2026-12-15",
+  "id": "story-esperanto-zamenhof",
+  "tipo": "story",
+  "tema": "Story que apunta al carrusel del esperanto (Zamenhof)",
+  "categoria": "idiomas / historia",
+  "ruta": "posts/2026-12-15/esperanto-zamenhof/story-1.jpg"
  }
 ]
