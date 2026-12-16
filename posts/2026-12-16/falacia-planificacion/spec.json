@@ -1,0 +1,15 @@
+{
+ "id": "falacia-planificacion",
+ "caption": "¿«Lo termino en un rato» y tres horas después sigues ahí? ⏳ Tiene nombre: falacia de planificación. Desliza para ver qué encontró la ciencia y qué probar antes de tu próximo plazo. Guárdalo y envíaselo a quien siempre dice «cinco minutos».\n\n#psicologia #productividad #sesgoscognitivos #gestiondeltiempo #aprenderhoy",
+ "carousel": [
+  {"kind":"cover","tag":"Psicología · Productividad","title":"¿Por qué todo te toma {a|más tiempo}?","text":"No siempre es flojera. Hay un sesgo con nombre."},
+  {"kind":"statement","tag":"El nombre","title":"La {a|falacia de planificación}","text":"Daniel Kahneman y Amos Tversky la propusieron en 1979: tendemos a subestimar cuánto tardarán nuestras tareas."},
+  {"kind":"stat","tag":"El experimento","number":"33,9","label":"días creían que tardarían","text":"Estudiantes que hacían su tesis, en un estudio de 1994. En promedio tardaron {a|55,5 días}."},
+  {"kind":"stat","tag":"Lo más llamativo","number":"30%","label":"cumplió su propio plazo","text":"Y el plazo que dieron para el peor de los casos lo cumplió menos de la mitad."},
+  {"kind":"statement","tag":"Un caso famoso","title":"La Ópera de {a|Sídney}","text":"Debía estar lista en 1963 y abrió en 1973. Su costo pasó de 7 a 102 millones de dólares australianos."},
+  {"kind":"bullets","tag":"Pruébalo","title":"Antes de prometer un {a|plazo}","items":["{b|Mira atrás:} ¿cuánto tardaste en algo parecido? Úsalo para estimar esto.","{b|Divide la tarea} en pasos y calcula cada uno.","{b|Pregunta a alguien de fuera:} suele ser menos optimista, aunque no siempre acierta."]},
+  {"kind":"bullets","tag":"Ojo con esto","title":"No es una {a|receta mágica}","items":["{b|La muestra era pequeña:} unas decenas de estudiantes de psicología.","{b|Dividir en pasos no siempre ayuda:} los resultados son mixtos.","{b|En la Ópera} también pesaron rediseños y conflictos políticos."]},
+  {"kind":"book","tag":"Para seguir aprendiendo","title":"Cómo hacer grandes cosas","author":"Bent Flyvbjerg y Dan Gardner · 2023","desc":"Por qué tantos proyectos se atrasan y cuestan más, y qué hacen distinto los que salen bien.","cta":"Guárdalo para tu próximo plazo."}
+ ],
+ "stories": []
+}

@@ -1,0 +1,17 @@
+{
+ "id": "transistor-1947",
+ "caption": "Hace 79 años, un 16 de diciembre, dos físicos lograron que un trocito de germanio amplificara una señal. Había nacido el transistor ⚡ Desliza para ver la historia y cuéntame: ¿sabías dónde empezó la electrónica de hoy? Guárdalo y compártelo con alguien curioso.\n\n#tecnologia #historia #transistor #ciencia #datoscuriosos",
+ "carousel": [
+  {"kind":"cover","tag":"Tecnología · 16 de diciembre","title":"El día que nació el {a|transistor}","text":"En 1947, una pieza pequeña empezó a cambiar la electrónica para siempre."},
+  {"kind":"statement","tag":"El laboratorio","title":"Dos físicos y un {a|cristal}","text":"En los Laboratorios Bell, John Bardeen y Walter Brattain presionaron dos contactos de oro contra un trozo de germanio."},
+  {"kind":"stat","tag":"El resultado","number":"×100","label":"Hasta unas 100 veces más señal","text":"Era un amplificador pequeño y sin tubos de vacío. Una semana después lo mostraron a los jefes del laboratorio."},
+  {"kind":"statement","tag":"El anuncio","title":"Un gran diario casi {a|ni lo notó}","text":"Se presentó en junio de 1948. The New York Times le dio unos párrafos en la página 46, en una columna sobre radio."},
+  {"kind":"rows","tag":"Lo que vino después","title":"Del laboratorio a tu {a|bolsillo}","rows":[{"left":"1952","right":"Audífonos"},{"left":"1954","right":"Radio","unit":"portátil"},{"left":"1956","right":"Nobel","unit":"de Física"}]},
+  {"kind":"stat","tag":"Dato curioso","number":"2","label":"Nobel de Física para Bardeen","text":"En 1956 por el transistor y en 1972 por la superconductividad. Nadie más ha ganado dos en Física."},
+  {"kind":"bullets","tag":"Ojo con esto","title":"No hubo un {a|momento mágico}","items":["{b|El premio fue de tres:} Bardeen, Brattain y William Shockley, jefe del grupo.","{b|El prototipo era delicado} y difícil de fabricar. Pronto llegaron diseños mejores.","{b|En Europa,} Mataré y Welker lograron uno parecido en 1948, por su cuenta."]},
+  {"kind":"book","tag":"Para seguir aprendiendo","title":"Crystal Fire","author":"Michael Riordan y Lillian Hoddeson · 1997","desc":"La historia del transistor y sus protagonistas, hasta llegar al circuito integrado. En inglés.","cta":"Guárdalo y compártelo con quien ame la tecnología."}
+ ],
+ "stories": [
+  {"kind":"story_fact","tag":"Un 16 de diciembre","title":"Nació el {a|transistor}","text":"La pieza pequeña que cambió la electrónica.","big":"Míralo en el feed","small":"La historia, en el último post"}
+ ]
+}
