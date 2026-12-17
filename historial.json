@@ -776,7 +776,7 @@
   ],
   "nota": "Verificado 2026-12-15. Mensaje 'lo' el 29-oct-1969, Kline (UCLA) a SRI, se cayó al teclear la G; a la hora ya funcionaba (UCLA/Kleinrock, NPR, LiveScience, SRI). La hora exacta difiere entre fuentes (22:30 en la mayoría; CHM dice ~21:00), por eso no se da hora en el carrusel y se avisa en el slide 'Ojo con esto'. Cuatro nodos al 5-dic-1969 (historyofinformation, Scientific American; ISOC: 'a fines de 1969'). ARPANET no diseñada para sobrevivir a guerra nuclear (ISOC; hilo de historiadores de internet: la mayoría lo niega). Libro: S&S, ago-1996, Hafner y Lyon (Kirkus, Publishers Weekly).",
   "ruta": "posts/2026-12-15/primer-mensaje-arpanet",
-  "estado": "Programado en Buffer el 2026-12-15: carrusel 20:00 (id Buffer 6b2104f258b62afa442db339) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels). Revisión 2026-12-16: el post de Buffer sigue en 'error' (posible spam) y, a diferencia de otros días, list_posts no muestra un registro 'network' de la publicación: probablemente no salió. No se reintentó; revisar el perfil antes de republicar."
+  "estado": "Programado en Buffer el 2026-12-15: carrusel 20:00 (id Buffer 6b2104f258b62afa442db339) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels). Revisión 2026-12-16: el post de Buffer sigue en 'error' (posible spam) y, a diferencia de otros días, list_posts no muestra un registro 'network' de la publicación: probablemente no salió. No se reintentó; revisar el perfil antes de republicar. Revisión 2026-12-17: Buffer muestra este post con error «Instagram flagged this post as potential spam», pero también una copia «sent» con origen Instagram (id 6b22c281a8fee210b2082636), es decir, sí se publicó. No reintentar."
  },
  {
   "fecha": "2026-12-15",
@@ -812,7 +812,7 @@
   ],
   "nota": "Verificado 2026-12-16. Amplificación el 16-dic-1947, hasta ~100 veces (Computer History Museum); demostración a la dirección el 23-dic (CHM, ETHW). Anuncio 30-jun-1948 y New York Times 1-jul-1948, columna 'The News of Radio', pág. 46 (ETHW, Linda Hall, CHM). Audífono 1952 y radio Regency TR-1 1954 (CHM, Linda Hall). Nobel 1956 a Shockley, Bardeen y Brattain (nobelprize.org); Bardeen única persona con dos Nobel de Física (Wikipedia, Linda Hall). Mataré y Welker 1948 (CHM, IEEE Spectrum). Diseño de contacto de puntas difícil de fabricar (CHM). Libro en inglés.",
   "ruta": "posts/2026-12-16/transistor-1947",
-  "estado": "Programado en Buffer el 2026-12-16: carrusel 09:00 (id Buffer 6b2256ab745a6a9f9f6a1af2) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
+  "estado": "Programado en Buffer el 2026-12-16: carrusel 09:00 (id Buffer 6b2256ab745a6a9f9f6a1af2) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels). Revisión 2026-12-17: Buffer muestra error «Instagram flagged this post as potential spam», pero también una copia «sent» con origen Instagram (id 6b22c281a8fee210b2082635), es decir, sí se publicó. No reintentar."
  },
  {
   "fecha": "2026-12-16",
@@ -833,7 +833,7 @@
   ],
   "nota": "Verificado 2026-12-16. Estudio 1 de Buehler et al.: estimación media 33,9 días, real 55,5; 29,7% en plazo (se muestra '30%'); 48,7% cumplió el plazo del peor caso (artículo original, Wikipedia, Time). Comparar con experiencias pasadas solo sirve si se conecta con la tarea actual (artículo original, Time). Dividir la tarea (Kruger y Evans, 2004) con resultados mixtos (Judgment and Decision Making 16/1). Observadores externos, pesimistas y no más exactos (artículo original, Wikipedia). Ópera de Sídney 1963 a 1973 y 7 a 102 millones (sydneyoperahouse.com, National Museum of Australia).",
   "ruta": "posts/2026-12-16/falacia-planificacion",
-  "estado": "Programado en Buffer el 2026-12-16: carrusel 20:00 (id Buffer 6b2256ad745a6a9f9f6a1aff) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
+  "estado": "Programado en Buffer el 2026-12-16: carrusel 20:00 (id Buffer 6b2256ad745a6a9f9f6a1aff) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels). Revisión 2026-12-17: Buffer muestra error «Instagram flagged this post as potential spam» y no hay (todavía) copia publicada con origen Instagram: comprobar en el perfil antes de reintentar. No se reintentó."
  },
  {
   "fecha": "2026-12-16",
@@ -867,7 +867,7 @@
   ],
   "nota": "Verificado 2026-12-17. Moneda del 14-dic y entrada en pérdida (NPS, Wikipedia). Cuatro vuelos: 120/175/200/852 pies en 12/12/15/59 s (NPS, Wikipedia; 1.º y 4.º también NASA y NASM), convertidos a metros. 6,8 mph sobre el suelo = unos 11 km/h (NPS, NASA). Ráfaga y no volvió a volar (NPS, NASA, Wikipedia). Londres (enviado en 1928) y llegada al Smithsonian en 1948 (NASM, NASA, Wikipedia). Primera demostración pública en 1908 (History.com, WYSO: Le Mans, 8-ago-1908). Santos-Dumont 1906 (History.com, Wikipedia).",
   "ruta": "posts/2026-12-17/hermanos-wright-1903",
-  "estado": "Pendiente de programar en Buffer."
+  "estado": "Programado en Buffer el 2026-12-17: carrusel 09:00 (id Buffer 6b23a86d39e4a5cb3fde6be0) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  },
  {
   "fecha": "2026-12-17",
@@ -887,7 +887,7 @@
   ],
   "nota": "Verificado 2026-12-17. Cajas: 0,78 vs 0,48 dólares, +63% (artículo original, Wikipedia). Origami: 23 vs 5 centavos (artículo original; TED y Wikipedia confirman unas cinco veces). Desarmar o no terminar reduce el efecto (artículo original, Wikipedia; la réplica de 2017 no halló reducción significativa por dejar incompleto, según Wikipedia). Solo artículos baratos (límite declarado por los autores). Réplica de Sarstedt, Neubert y Barth 2017 (RePEc, Wikipedia). Capítulo 3 del libro (SuperSummary, The 7 Circles). Consejos de 'Úsalo a tu favor' son aplicación editorial, no resultados probados.",
   "ruta": "posts/2026-12-17/efecto-ikea",
-  "estado": "Pendiente de programar en Buffer."
+  "estado": "Programado en Buffer el 2026-12-17: carrusel 20:00 (id Buffer 6b23a877ab6e7f6c76b81d00) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  },
  {
   "fecha": "2026-12-17",
@@ -896,6 +896,6 @@
   "tema": "Story que apunta al carrusel de los hermanos Wright",
   "categoria": "historia / tecnología",
   "ruta": "posts/2026-12-17/hermanos-wright-1903/story-1.jpg",
-  "estado": "Pendiente de programar en Buffer."
+  "estado": "Programado en Buffer el 2026-12-17: story 13:00 (id Buffer 6b23a87639c237793f9f4f5f) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  }
 ]
