@@ -1,0 +1,17 @@
+{
+ "id": "hermanos-wright-1903",
+ "caption": "El primer vuelo de los hermanos Wright duró menos que leer este texto ✈️ Ocurrió un 17 de diciembre de 1903, en una playa. Al final hay un matiz que en Brasil discuten hasta hoy. ¿Tú de qué lado estás?\n\n#historia #aviacion #hermanoswright #ciencia #aprenderhoy",
+ "carousel": [
+  {"kind":"cover","tag":"Historia · 17 de diciembre","title":"El vuelo que duró {a|12 segundos}","text":"En 1903, en una playa de Carolina del Norte, los hermanos Wright despegaron con motor."},
+  {"kind":"statement","tag":"Tres días antes","title":"Lo decidieron a {a|cara o cruz}","text":"El 14 de diciembre lanzaron una moneda. Ganó Wilbur, pero subió demasiado, perdió sustentación y cayó."},
+  {"kind":"stat","tag":"17 de diciembre","number":"37 m","label":"El primer vuelo, con Orville","text":"Duró 12 segundos. Contra un viento fuerte, avanzó sobre el suelo a unos 11 km/h."},
+  {"kind":"rows","tag":"La misma mañana","title":"Hubo {a|cuatro vuelos}","rows":[{"left":"1.º","right":"37 m","unit":"· 12 s"},{"left":"2.º","right":"53 m","unit":"· 12 s"},{"left":"3.º","right":"61 m","unit":"· 15 s"},{"left":"4.º","right":"260 m","unit":"· 59 s"}]},
+  {"kind":"statement","tag":"El final del Flyer","title":"No volvió a {a|volar}","text":"Tras el cuarto vuelo, una ráfaga lo volcó y lo dañó. Años después viajó a un museo de Londres."},
+  {"kind":"stat","tag":"Regreso a casa","number":"1948","label":"El año en que llegó al Smithsonian","text":"Estuvo en Londres por una larga disputa sobre quién había logrado volar primero."},
+  {"kind":"bullets","tag":"Ojo con esto","title":"¿Quién voló {a|primero}?","items":["{b|Casi nadie lo vio:} su primera demostración pública llegó en 1908.","{b|Despegaban desde un riel} y ese día el viento les ayudaba a elevarse.","{b|Brasil reivindica a Santos-Dumont,} que voló en París ante el público en 1906."]},
+  {"kind":"book","tag":"Para seguir aprendiendo","title":"The Wright Brothers","author":"David McCullough · 2015","desc":"La vida de Wilbur y Orville, contada a partir de sus diarios y cartas. Título original en inglés.","cta":"Guarda este post y envíaselo a quien ame los aviones."}
+ ],
+ "stories": [
+  {"kind":"story_fact","tag":"Un 17 de diciembre","title":"El vuelo de {a|12 segundos}","text":"Un hito en la historia de la aviación.","big":"Míralo en el feed","small":"Los hermanos Wright, 1903"}
+ ]
+}

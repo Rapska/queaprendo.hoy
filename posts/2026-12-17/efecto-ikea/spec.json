@@ -1,0 +1,14 @@
+{
+ "id": "efecto-ikea",
+ "caption": "Ese mueble que armaste quedó un poco torcido… y aun así no lo cambiarías 🛠️ La psicología le puso nombre: efecto IKEA. Cuéntame en los comentarios qué cosa hecha por ti te cuesta soltar.\n\n#psicologia #efectoikea #sesgoscognitivos #comportamiento #curiosidades",
+ "carousel": [
+  {"kind":"cover","tag":"Psicología","title":"¿Por qué quieres tanto lo que {a|tú armaste}?","text":"Aunque haya quedado torcido, puede que lo valores más que uno igual ya hecho."},
+  {"kind":"statement","tag":"Tiene nombre","title":"El {a|efecto IKEA}","text":"Solemos valorar más lo que ayudamos a crear. Lo describieron Michael Norton, Daniel Mochon y Dan Ariely."},
+  {"kind":"stat","tag":"El experimento","number":"+63%","label":"Lo que ofrecieron quienes armaban","text":"Por una caja de IKEA: 0,78 dólares si la armaban y 0,48 si la recibían lista."},
+  {"kind":"rows","tag":"Con papel pasó igual","title":"¿Cuánto vale tu {a|ranita}?","rows":[{"left":"23","right":"centavos","unit":"· quien la dobló"},{"left":"5","right":"centavos","unit":"· otra persona"}]},
+  {"kind":"statement","tag":"El detalle clave","title":"Hay que {a|terminarlo}","text":"Si desarmaban lo hecho o lo dejaban a medias, ese cariño extra se debilitaba o desaparecía."},
+  {"kind":"bullets","tag":"Para tu día a día","title":"Úsalo a tu {a|favor}","items":["{b|Antes de vender algo tuyo,} pide a otra persona que estime el precio.","{b|Con tus ideas,} busca la opinión de alguien que no participó.","{b|Para disfrutar más,} elige proyectos que puedas terminar."]},
+  {"kind":"bullets","tag":"Ojo con esto","title":"Lo que {a|no} sabemos","items":["{b|Probaron cosas baratas:} no está claro si pasa igual con artículos caros.","{b|Fueron grupos pequeños,} en gran parte de estudiantes.","{b|Una réplica de 2017} respaldó el efecto, pero no cubre todos los casos."]},
+  {"kind":"book","tag":"Para seguir aprendiendo","title":"The Upside of Irrationality","author":"Dan Ariely · 2010","desc":"El capítulo 3 explica por qué sobrevaloramos lo que hacemos. Título original en inglés.","cta":"Guárdalo para tu próximo proyecto casero."}
+ ]
+}

@@ -843,5 +843,59 @@
   "categoria": "informática / historia",
   "ruta": "posts/2026-12-16/transistor-1947/story-1.jpg",
   "estado": "Programado en Buffer el 2026-12-16: story 13:00 (id Buffer 6b2256ac5fb06e4363d74116) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
+ },
+ {
+  "fecha": "2026-12-17",
+  "id": "hermanos-wright-1903",
+  "tipo": "carrusel",
+  "tema": "Los hermanos Wright y los cuatro vuelos del 17 de diciembre de 1903; la historia posterior del Flyer y la reivindicación de Santos-Dumont",
+  "categoria": "historia / tecnología",
+  "libro_recomendado": "The Wright Brothers — David McCullough (Simon & Schuster, 2015)",
+  "fuentes": [
+   "https://www.nps.gov/articles/firstflight.htm",
+   "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+   "https://www.nps.gov/places/3-four-powered-flights.htm",
+   "https://www.nasa.gov/history/120-years-ago-the-first-powered-flight-at-kitty-hawk/",
+   "https://en.wikipedia.org/wiki/Wright_Flyer",
+   "https://airandspace.si.edu/collection-objects/x/nasm_A20050452000",
+   "https://airandspace.si.edu/stories/editorial/how-wright-flyer-got-smithsonian",
+   "https://www.history.com/articles/history-faceoff-who-was-first-in-flight",
+   "https://en.wikipedia.org/wiki/Santos-Dumont_14-bis",
+   "https://www.wyso.org/commentary/2012-08-08/wilbur-wrights-first-public-demonstration-flight",
+   "https://www.simonandschuster.com/books/The-Wright-Brothers/David-McCullough/9781476728742",
+   "https://search.worldcat.org/title/The-Wright-brothers/oclc/897424190"
+  ],
+  "nota": "Verificado 2026-12-17. Moneda del 14-dic y entrada en pérdida (NPS, Wikipedia). Cuatro vuelos: 120/175/200/852 pies en 12/12/15/59 s (NPS, Wikipedia; 1.º y 4.º también NASA y NASM), convertidos a metros. 6,8 mph sobre el suelo = unos 11 km/h (NPS, NASA). Ráfaga y no volvió a volar (NPS, NASA, Wikipedia). Londres (enviado en 1928) y llegada al Smithsonian en 1948 (NASM, NASA, Wikipedia). Primera demostración pública en 1908 (History.com, WYSO: Le Mans, 8-ago-1908). Santos-Dumont 1906 (History.com, Wikipedia).",
+  "ruta": "posts/2026-12-17/hermanos-wright-1903",
+  "estado": "Pendiente de programar en Buffer."
+ },
+ {
+  "fecha": "2026-12-17",
+  "id": "efecto-ikea",
+  "tipo": "carrusel",
+  "tema": "El efecto IKEA (Norton, Mochon y Ariely, 2012): valoramos más lo que ayudamos a crear",
+  "categoria": "psicología",
+  "libro_recomendado": "The Upside of Irrationality — Dan Ariely (Harper, 2010)",
+  "fuentes": [
+   "https://dash.harvard.edu/bitstream/handle/1/12136084/norton%20mochon%20ariely%20third%20round[1].pdf",
+   "https://en.wikipedia.org/wiki/IKEA_effect",
+   "https://www.ted.com/ideas/why-were-so-attached-to-our-own-creations-even-when-theyre-ugly/",
+   "https://ideas.repec.org/a/now/jnljmb/107.00000039.html",
+   "https://en.wikipedia.org/wiki/The_Upside_of_Irrationality",
+   "https://www.supersummary.com/the-upside-of-irrationality/summary",
+   "https://the7circles.uk/?p=29928"
+  ],
+  "nota": "Verificado 2026-12-17. Cajas: 0,78 vs 0,48 dólares, +63% (artículo original, Wikipedia). Origami: 23 vs 5 centavos (artículo original; TED y Wikipedia confirman unas cinco veces). Desarmar o no terminar reduce el efecto (artículo original, Wikipedia; la réplica de 2017 no halló reducción significativa por dejar incompleto, según Wikipedia). Solo artículos baratos (límite declarado por los autores). Réplica de Sarstedt, Neubert y Barth 2017 (RePEc, Wikipedia). Capítulo 3 del libro (SuperSummary, The 7 Circles). Consejos de 'Úsalo a tu favor' son aplicación editorial, no resultados probados.",
+  "ruta": "posts/2026-12-17/efecto-ikea",
+  "estado": "Pendiente de programar en Buffer."
+ },
+ {
+  "fecha": "2026-12-17",
+  "id": "story-hermanos-wright-1903",
+  "tipo": "story",
+  "tema": "Story que apunta al carrusel de los hermanos Wright",
+  "categoria": "historia / tecnología",
+  "ruta": "posts/2026-12-17/hermanos-wright-1903/story-1.jpg",
+  "estado": "Pendiente de programar en Buffer."
  }
 ]
