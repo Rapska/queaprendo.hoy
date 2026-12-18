@@ -1,0 +1,15 @@
+{"id":"arabismos-espanol",
+"caption":"Usas palabras de origen árabe todos los días y quizá no lo sabías 🗣️ Hoy, 18 de diciembre, es el Día del idioma árabe en la ONU. Desliza para ver de dónde vienen aceite, azúcar, cifra y ojalá, y cuéntame: ¿qué palabra te sorprendió más? Guárdalo y compártelo con alguien que ame las palabras.\n\n#idiomas #arabe #etimologia #espanol #curiosidades",
+"carousel":[
+{"kind":"cover","tag":"Idiomas","title":"Tu español habla {a|árabe} sin que lo notes","text":"Hoy, 18 de diciembre, es el día de este idioma en la ONU."},
+{"kind":"statement","tag":"18 de diciembre","title":"Día del {a|idioma árabe}","text":"Se celebra porque en 1973 la Asamblea General de la ONU aprobó el árabe como idioma oficial."},
+{"kind":"stat","tag":"¿Cuántas son?","number":"Miles","label":"de palabras del español vienen del árabe","text":"Las estimaciones van de unas 2.000 a 4.000, según qué se cuente como arabismo."},
+{"kind":"rows","tag":"Tres ejemplos","title":"De dónde {a|vienen}","rows":[{"left":"aceite","mid":"del árabe","right":"azzáyt","unit":""},{"left":"azúcar","mid":"del árabe","right":"assúkkar","unit":""},{"left":"cifra","mid":"del árabe","right":"sifr","unit":"(vacío)"}]},
+{"kind":"statement","tag":"Una pista","title":"Algunas empiezan con {a|al-}","text":"En árabe, al- es el artículo «el». Varias palabras lo conservaron: alcalde, almohada, alacena."},
+{"kind":"statement","tag":"Un caso curioso","title":"{a|Ojalá} también","text":"Viene de una expresión árabe que invocaba a Dios, algo como «que Dios quiera». Su forma exacta aún se discute."},
+{"kind":"bullets","tag":"Ojo con esto","title":"Lo que {a|no} es tan simple","items":["{b|No hay una cifra única:} depende de qué se cuente como arabismo.","{b|Muchas llegaron por el árabe hispánico,} la variedad que se hablaba en la península.","{b|Algunos orígenes se discuten,} como el de «ojalá»."]},
+{"kind":"book","tag":"Para seguir aprendiendo","title":"Diccionario de arabismos","author":"Federico Corriente · 1999","desc":"Reúne palabras de origen árabe del español y otras lenguas ibéricas. Es técnico: para consultar.","cta":"Guárdalo y compártelo con quien ame las palabras."}
+],
+"stories":[
+{"kind":"story_fact","tag":"Un 18 de diciembre","title":"El árabe, idioma {a|oficial} de la ONU","text":"Y tu español usa muchas de sus palabras.","big":"Míralo en el feed","small":"Día del idioma árabe"}
+]}

@@ -897,5 +897,59 @@
   "categoria": "historia / tecnología",
   "ruta": "posts/2026-12-17/hermanos-wright-1903/story-1.jpg",
   "estado": "Programado en Buffer el 2026-12-17: story 13:00 (id Buffer 6b23a87639c237793f9f4f5f) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
+ },
+ {
+  "fecha": "2026-12-18",
+  "id": "arabismos-espanol",
+  "tipo": "carrusel",
+  "tema": "Día del idioma árabe (18 de diciembre; ONU, 1973) y las palabras españolas de origen árabe: aceite, azúcar, cifra, ojalá",
+  "categoria": "idiomas / historia",
+  "libro_recomendado": "Diccionario de arabismos (y voces afines en iberorromance) — Federico Corriente (Gredos, 1999)",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/UN_Arabic_Language_Day",
+   "https://www.un.org/en/node/139271",
+   "https://www.lanacion.com.ar/el-mundo/las-palabras-en-espanol-que-provienen-del-arabe-y-que-usas-a-diario-quiza-sin-saberlo-nid28012023/",
+   "https://www.columbia.edu/cu/spanish/courses/spanish3349/02alandalus/arabismos.html",
+   "https://www.escritores.org/recursos-para-escritores/recursos-2/articulos-de-interes/20980-prestamos-lingueisticos-3-arabismos",
+   "https://dle.rae.es/aceite",
+   "https://dle.rae.es/az%C3%BAcar",
+   "https://dle.rae.es/?w=ojal%C3%A1",
+   "https://www.udep.edu.pe/castellanoactual/ojala/",
+   "https://en.wiktionary.org/wiki/cifra",
+   "https://digitum.um.es/digitum/bitstream/10201/35792/1/Estudio%20anal%c3%adtico%20de%20las%20palabras%20de%20origen%20%c3%a1rabe.pdf",
+   "https://openlibrary.org/isbn/8424922433"
+  ],
+  "nota": "Verificado 2026-12-18. 18-dic: en 1973 la Asamblea General aprobó el árabe como idioma oficial (ONU, Wikipedia). Cifra de arabismos: sin consenso, 2.000-4.000 (La Nación), más de 3.000 (Columbia), unos 4.000 (escritores.org); por eso se dice «miles». Aceite ← árabe hispánico azzáyt (DLE; La Nación zayt). Azúcar ← assúkkar (DLE; La Nación). Cifra ← ṣifr «vacío» (Wiktionary; La Nación sifr; tabla de um.es), escrito «sifr». Ojalá: DLE da wa šá lláh «y Dios ha querido»; otras propuestas (law šá lláh, Coromines, etc.) según udep.edu.pe; Columbia lo da como arabismo: se dice «aún se discute». al- = artículo árabe, alcalde/almohada/alacena «con el artículo» (escritores.org, um.es). El libro de Corriente (Gredos, 1999) confirmado en Open Library y catálogos (CiNii, Zenon); su descripción es editorial/genérica. No se verificó la fecha exacta del 1973 ni el n.º de resolución (no se usan).",
+  "ruta": "posts/2026-12-18/arabismos-espanol",
+  "estado": "Pendiente de programar en Buffer (carrusel 09:00 Santiago)."
+ },
+ {
+  "fecha": "2026-12-18",
+  "id": "test-malvavisco",
+  "tipo": "carrusel",
+  "tema": "El test del malvavisco (Mischel, Stanford) y la réplica de Watts, Duncan y Quan (2018): el efecto se debilita al controlar familia y entorno",
+  "categoria": "psicología",
+  "libro_recomendado": "The Marshmallow Test: Mastering Self-Control — Walter Mischel (Little, Brown Spark, 2014)",
+  "fuentes": [
+   "https://bingschool.stanford.edu/news/nearly-40-years-later-bing-study-still-going",
+   "https://www.simplypsychology.org/marshmallow-test.html",
+   "https://www.psychologicalscience.org/publications/observer/obsonline/a-new-approach-to-the-marshmallow-test-yields-complex-findings.html",
+   "https://journals.sagepub.com/doi/abs/10.1177/0956797618761661",
+   "https://psychologytoday.com/sg/blog/experimentations/201805/does-the-marshmallow-test-really-predict-success",
+   "https://www.hachettebookgroup.com/titles/walter-mischel/the-marshmallow-test/9780316230858/",
+   "https://www.publishersweekly.com/9780316230872"
+  ],
+  "nota": "Verificado 2026-12-18. Escuela infantil Bing, Stanford (Bing y SimplyPsychology). Distracción/pensar en cosas entretenidas ayudaba a esperar (SimplyPsychology; Bing habla de estrategias espontáneas). Seguimientos: mejor desempeño escolar y otras ventajas (Bing, SimplyPsychology; los propios autores piden cautela por muestras pequeñas). Réplica 2018: 918 niños (SimplyPsychology), más de 900 (APS), espera de 7 minutos, resultados a los 15 años (APS, SimplyPsychology, Psychology Today); con controles la asociación se redujo unos dos tercios (resumen Sage) o desapareció (APS, SimplyPsychology): se dice «se redujo drásticamente». Los primeros estudios, con familias ligadas a Stanford (SimplyPsychology); réplica más diversa (APS). Watts: enseñar solo a esperar probablemente tenga efectos muy pequeños (APS). Libro de Mischel 2014 (Hachette, Publishers Weekly). No se usan cifras de tiempo de espera del original (fuentes difieren: 15-20 min). Las consecuencias para la vida diaria son interpretación editorial.",
+  "ruta": "posts/2026-12-18/test-malvavisco",
+  "estado": "Pendiente de programar en Buffer (carrusel 20:00 Santiago)."
+ },
+ {
+  "fecha": "2026-12-18",
+  "id": "story-arabismos-espanol",
+  "tipo": "story",
+  "tema": "Story que apunta al carrusel del idioma árabe y los arabismos",
+  "categoria": "idiomas / historia",
+  "ruta": "posts/2026-12-18/arabismos-espanol/story-1.jpg",
+  "estado": "Pendiente de programar en Buffer (story 13:00 Santiago)."
  }
 ]
