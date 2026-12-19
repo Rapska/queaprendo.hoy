@@ -973,7 +973,7 @@
   ],
   "nota": "Verificado 2026-12-19. Despegue 7-dic-1972 00:33 EST, 'primer lanzamiento nocturno del programa espacial tripulado de EE. UU.' (NASA; Planetary Society dice 'único Saturn V nocturno': se usó la formulación de la NASA); cuenta regresiva retrasada 2 h 40 min (NASA). Alunizaje 11-dic, Taurus-Littrow (SP-4029, Planetary, Navy). 74 h 59 min 40 s en superficie, 3 EVAs 22 h 3 m 57 s (SP-4029); Planetary: récord de 75 h, mayor distancia 7,4 km. Muestras 110,52 kg (SP-4029). Troctolita 76535 ≥4.200 M años (Planetary). Schmitt 'primer geólogo entrenado' (NASA splashdown). Blue Marble 7-dic-1972, tripulación del Apollo 17, rumbo a la Luna, del Mediterráneo a la Antártida (NASA); no se afirma distancia ni autor individual. Cernan subió al LM el 14-dic-1972 y nadie ha caminado en la Luna desde entonces (Planetary; NASA Artemis II: Artemis IV sería el primer alunizaje desde la era Apollo). Artemis II: sobrevuelo 6-abr-2026 sin alunizar (NASA, Planetary). Aterrizaje tripulado apuntado a 2028 (NASA, Planetary). Libro confirmado en Publishers Weekly y Open Library. Aniversario: 54 años (1972→2026).",
   "ruta": "posts/2026-12-19/apollo-17",
-  "estado": "Imágenes subidas a main el 2026-12-19; programación en Buffer pendiente de actualizar. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
+  "estado": "Programado en Buffer el 2026-12-19: carrusel 09:00 (id Buffer 6b264c494d1fecd24a9c6d4e) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  },
  {
   "fecha": "2026-12-19",
@@ -994,7 +994,7 @@
   ],
   "nota": "Verificado 2026-12-19. Estudio original: estudiantes de Cornell, pruebas de humor, lógica y gramática; abstract: 'percentil 12' real vs 'percentil 62' estimado (texto original; Psychology Today). Los de mejor puntaje subestimaron su lugar relativo pero fueron bastante exactos en su puntaje bruto, por efecto de falso consenso (artículo original). Explicación de habilidades compartidas (artículo original; Psychology Today 'dual burden'). Crítica estadística: McIntosh y Della Sala, Nuhfer et al. (McGill OSS, BPS) y Magnus y Peresetsky 2022 (Frontiers in Psychology 13:840180), que acepta la sobreestimación pero la atribuye a la estadística. Nombres de pila de los autores no usados. Libro confirmado en Penguin Random House y Wikipedia (Portfolio, 13-abr-2021).",
   "ruta": "posts/2026-12-19/dunning-kruger",
-  "estado": "Imágenes subidas a main el 2026-12-19; programación en Buffer pendiente de actualizar. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
+  "estado": "Programado en Buffer el 2026-12-19: carrusel 20:00 (id Buffer 6b264c4aa35e6e409db32ebe) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  },
  {
   "fecha": "2026-12-19",
@@ -1003,6 +1003,6 @@
   "tema": "Story que apunta al carrusel de Apollo 17",
   "categoria": "historia / ciencia",
   "ruta": "posts/2026-12-19/apollo-17/story-1.jpg",
-  "estado": "Imágenes subidas a main el 2026-12-19; programación en Buffer pendiente de actualizar. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
+  "estado": "Programado en Buffer el 2026-12-19: story 13:00 (id Buffer 6b264c4a26775268ff3e5ad6) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  }
 ]
