@@ -1,0 +1,62 @@
+{
+"id": "dunning-kruger",
+"caption": "¿Quienes menos saben de algo son los más seguros de saber? 🧠 Eso dice el famoso efecto Dunning-Kruger, pero hoy también se discute. Desliza para ver qué midió el estudio original, qué dicen sus críticos y qué se sostiene. Cuéntame: ¿en qué tema te cuesta saber cuánto sabes? Guárdalo y compártelo con alguien curioso.\n\n#psicologia #dunningkruger #sesgoscognitivos #metacognicion #curiosidades",
+"carousel": [
+{
+"kind": "cover",
+"tag": "Psicología",
+"title": "¿Quien sabe menos se cree {a|experto}?",
+"text": "El efecto Dunning-Kruger: lo que midió el estudio y lo que hoy se discute."
+},
+{
+"kind": "statement",
+"tag": "El estudio, 1999",
+"title": "Pruebas de {a|humor} y lógica",
+"text": "Kruger y Dunning pidieron a estudiantes de Cornell resolver pruebas de humor, lógica y gramática, y estimar su propio desempeño."
+},
+{
+"kind": "stat",
+"tag": "El hallazgo",
+"number": "62",
+"label": "percentil que se atribuyeron los de peor puntaje",
+"text": "Su desempeño real los ubicaba en el percentil 12. Se vieron muy por encima de donde estaban."
+},
+{
+"kind": "statement",
+"tag": "La explicación",
+"title": "Para notar el error, hay que {a|saber}",
+"text": "Según los autores, las habilidades para hacer bien una tarea son las mismas que se necesitan para evaluar si se hizo bien."
+},
+{
+"kind": "statement",
+"tag": "Del otro lado",
+"title": "Los mejores se {a|subestimaron}",
+"text": "Fueron bastante exactos con su puntaje, pero subestimaron su lugar frente a otros: suponían que a los demás también les iba bien."
+},
+{
+"kind": "statement",
+"tag": "La crítica",
+"title": "Quizá parte es {a|estadística}",
+"text": "Otros investigadores sostienen que el patrón puede surgir en parte por cómo se miden y agrupan los datos, no solo por un déficit psicológico."
+},
+{
+"kind": "bullets",
+"tag": "Ojo con esto",
+"title": "Lo que se {a|discute}",
+"items": [
+"{b|Se midió en tareas concretas:} humor, lógica y gramática, no la inteligencia en general.",
+"{b|Los participantes eran universitarios} de Cornell: conviene no generalizar a todas las personas.",
+"{b|El debate sigue abierto:} un análisis de 2022 acepta que quien rinde poco se sobreestima, pero lo atribuye a la estadística."
+]
+},
+{
+"kind": "book",
+"tag": "Para seguir aprendiendo",
+"title": "The Scout Mindset",
+"author": "Julia Galef · 2021",
+"desc": "Propone pensar como un explorador: buscar ver las cosas como son, en vez de defender lo que ya creemos. Título original en inglés.",
+"cta": "Guárdalo y compártelo con alguien curioso."
+}
+],
+"stories": []
+}

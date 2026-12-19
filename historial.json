@@ -951,5 +951,58 @@
   "categoria": "idiomas / historia",
   "ruta": "posts/2026-12-18/arabismos-espanol/story-1.jpg",
   "estado": "Programado en Buffer el 2026-12-18: story 13:00 (id Buffer 6b24faec4242b7afb63f7f84) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
+ },
+ {
+  "fecha": "2026-12-19",
+  "id": "apollo-17",
+  "tipo": "carrusel",
+  "tema": "Apollo 17: despegue nocturno (7-dic-1972), alunizaje en Taurus-Littrow (11-dic), amerizaje el 19-dic-1972; la última misión con alunizaje; la foto Blue Marble; Artemis II (abril 2026) como sobrevuelo sin alunizaje",
+  "categoria": "historia / ciencia",
+  "libro_recomendado": "The Last Man on the Moon — Eugene Cernan con Don Davis (St. Martin's Press, 1999)",
+  "fuentes": [
+   "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_17a_Summary.htm",
+   "https://www.nasa.gov/history/50-years-ago-apollo-17-splash-down-ends-the-beginning-of-lunar-exploration/",
+   "https://www.planetary.org/space-missions/apollo-17",
+   "https://www.history.navy.mil/content/history/nhhc/browse-by-topic/exploration-and-innovation/navy-and-space-exploration/Apollo_17_NASA.html",
+   "https://www.nasa.gov/feature/50-years-ago-apollo-17-lights-up-the-night-sky-on-its-way-to-the-moon",
+   "https://science.nasa.gov/resource/the-blue-marble/",
+   "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/",
+   "https://www.planetary.org/artemis",
+   "https://publishersweekly.com/9780312199067",
+   "https://openlibrary.org/works/OL1991954W"
+  ],
+  "nota": "Verificado 2026-12-19. Despegue 7-dic-1972 00:33 EST, 'primer lanzamiento nocturno del programa espacial tripulado de EE. UU.' (NASA; Planetary Society dice 'único Saturn V nocturno': se usó la formulación de la NASA); cuenta regresiva retrasada 2 h 40 min (NASA). Alunizaje 11-dic, Taurus-Littrow (SP-4029, Planetary, Navy). 74 h 59 min 40 s en superficie, 3 EVAs 22 h 3 m 57 s (SP-4029); Planetary: récord de 75 h, mayor distancia 7,4 km. Muestras 110,52 kg (SP-4029). Troctolita 76535 ≥4.200 M años (Planetary). Schmitt 'primer geólogo entrenado' (NASA splashdown). Blue Marble 7-dic-1972, tripulación del Apollo 17, rumbo a la Luna, del Mediterráneo a la Antártida (NASA); no se afirma distancia ni autor individual. Cernan subió al LM el 14-dic-1972 y nadie ha caminado en la Luna desde entonces (Planetary; NASA Artemis II: Artemis IV sería el primer alunizaje desde la era Apollo). Artemis II: sobrevuelo 6-abr-2026 sin alunizar (NASA, Planetary). Aterrizaje tripulado apuntado a 2028 (NASA, Planetary). Libro confirmado en Publishers Weekly y Open Library. Aniversario: 54 años (1972→2026).",
+  "ruta": "posts/2026-12-19/apollo-17",
+  "estado": "Imágenes subidas a main el 2026-12-19; programación en Buffer pendiente de actualizar. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
+ },
+ {
+  "fecha": "2026-12-19",
+  "id": "dunning-kruger",
+  "tipo": "carrusel",
+  "tema": "El efecto Dunning-Kruger (Kruger y Dunning, 1999, Cornell): percentil 12 real vs 62 estimado en el cuarto inferior, subestimación de los mejores, y la crítica estadística",
+  "categoria": "psicología",
+  "libro_recomendado": "The Scout Mindset — Julia Galef (Portfolio, 2021)",
+  "fuentes": [
+   "https://www.gwern.net/doc/psychology/1999-kruger.pdf",
+   "https://pubmed.ncbi.nlm.nih.gov/10626367/",
+   "https://www.psychologytoday.com/ca/basics/dunning-kruger-effect",
+   "https://bps.org.uk/psychologist/dunning-kruger-effect-and-its-discontents",
+   "https://www.mcgill.ca/oss/article/critical-thinking/dunning-kruger-effect-probably-not-real",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8992690",
+   "https://penguinrandomhouse.com/books/555240/the-scout-mindset-by-julia-galef/",
+   "https://en.wikipedia.org/wiki/The_Scout_Mindset"
+  ],
+  "nota": "Verificado 2026-12-19. Estudio original: estudiantes de Cornell, pruebas de humor, lógica y gramática; abstract: 'percentil 12' real vs 'percentil 62' estimado (texto original; Psychology Today). Los de mejor puntaje subestimaron su lugar relativo pero fueron bastante exactos en su puntaje bruto, por efecto de falso consenso (artículo original). Explicación de habilidades compartidas (artículo original; Psychology Today 'dual burden'). Crítica estadística: McIntosh y Della Sala, Nuhfer et al. (McGill OSS, BPS) y Magnus y Peresetsky 2022 (Frontiers in Psychology 13:840180), que acepta la sobreestimación pero la atribuye a la estadística. Nombres de pila de los autores no usados. Libro confirmado en Penguin Random House y Wikipedia (Portfolio, 13-abr-2021).",
+  "ruta": "posts/2026-12-19/dunning-kruger",
+  "estado": "Imágenes subidas a main el 2026-12-19; programación en Buffer pendiente de actualizar. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
+ },
+ {
+  "fecha": "2026-12-19",
+  "id": "story-apollo-17",
+  "tipo": "story",
+  "tema": "Story que apunta al carrusel de Apollo 17",
+  "categoria": "historia / ciencia",
+  "ruta": "posts/2026-12-19/apollo-17/story-1.jpg",
+  "estado": "Imágenes subidas a main el 2026-12-19; programación en Buffer pendiente de actualizar. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  }
 ]

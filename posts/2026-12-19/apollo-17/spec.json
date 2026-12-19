@@ -1,0 +1,72 @@
+{
+"id": "apollo-17",
+"caption": "Hace 54 años, un 19 de diciembre, terminó la última misión Apollo con alunizaje 🌕 Desliza para ver cómo despegó, qué trajeron de la Luna y por qué «última» no significa lo que parece. Cuéntame: ¿te gustaría ver a alguien caminar allí otra vez? Guárdalo y compártelo con alguien que mire el cielo.\n\n#apollo17 #historia #espacio #luna #curiosidades",
+"carousel": [
+{
+"kind": "cover",
+"tag": "Historia",
+"title": "La última vez que {a|pisamos} la Luna",
+"text": "Hoy, hace 54 años, terminó la última misión Apollo con alunizaje."
+},
+{
+"kind": "statement",
+"tag": "7 de diciembre de 1972",
+"title": "Despegó de {a|noche}",
+"text": "Fue el primer lanzamiento nocturno del programa espacial tripulado de EE. UU. La cuenta regresiva se retrasó 2 horas y 40 minutos."
+},
+{
+"kind": "statement",
+"tag": "Un geólogo en la Luna",
+"title": "Alunizaron en {a|Taurus-Littrow}",
+"text": "Cernan y Schmitt alunizaron el 11 de diciembre. La NASA describe a Schmitt como el primer geólogo entrenado en viajar a la Luna."
+},
+{
+"kind": "stat",
+"tag": "En la superficie",
+"number": "75 h",
+"label": "en la Luna, un récord de la época",
+"text": "Con tres caminatas lunares que sumaron algo más de 22 horas. Se alejaron hasta 7,4 km del módulo lunar."
+},
+{
+"kind": "stat",
+"tag": "Lo que trajeron",
+"number": "110",
+"label": "kg de rocas y suelo lunar",
+"text": "Entre ellas, la troctolita 76535, de al menos 4.200 millones de años."
+},
+{
+"kind": "statement",
+"tag": "La foto",
+"title": "La {a|Canica Azul}",
+"text": "El 7 de diciembre, rumbo a la Luna, la tripulación fotografió la Tierra, desde el Mediterráneo hasta la Antártida."
+},
+{
+"kind": "bullets",
+"tag": "Ojo con esto",
+"title": "Lo que {a|no} dice «última»",
+"items": [
+"{b|No fue el último viaje a la Luna:} en abril de 2026, Artemis II la rodeó, sin alunizar.",
+"{b|Cernan subió al módulo el 14 de diciembre de 1972;} nadie ha caminado allí desde entonces.",
+"{b|El próximo alunizaje} con personas se apunta a 2028, según la NASA."
+]
+},
+{
+"kind": "book",
+"tag": "Para seguir aprendiendo",
+"title": "The Last Man on the Moon",
+"author": "Eugene Cernan y Don Davis · 1999",
+"desc": "Memorias del comandante de Apollo 17, que termina con esa misión. Título original en inglés.",
+"cta": "Guárdalo y compártelo con alguien que mire la Luna."
+}
+],
+"stories": [
+{
+"kind": "story_fact",
+"tag": "Un 19 de diciembre",
+"title": "La última misión Apollo {a|volvió} a casa",
+"text": "Hace 54 años amerizó Apollo 17. Nadie ha vuelto a caminar en la Luna.",
+"big": "Míralo en el feed",
+"small": "Apollo 17 · 1972"
+}
+]
+}
