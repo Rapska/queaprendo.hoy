@@ -1023,7 +1023,7 @@
   ],
   "nota": "Verificado 2026-12-20. Fecha 20-dic-1951 y 'cuatro bombillas' (INL, Smithsonian, ANS, DOE); 200 W cada una (Smithsonian, ANS, DOE). 21-dic: alimentó el edificio (INL, Smithsonian, ANS). Las cifras de potencia de EBR-I NO coinciden entre fuentes (INL 400 kW; Smithsonian y ANS 100 kW el 21-dic): no se usa ninguna en el post y se avisa en la nota de la slide 7. 'Primera planta del mundo en generar electricidad con energía atómica' atribuido al INL (DOE: primera en producir electricidad utilizable de fisión). Obninsk: conectada a la red el 27-jun-1954, 5 MWe (ANS; DOE menciona 5 MW en 1954). BORAX-III: 17-jul-1955, unos 1.200 habitantes de Arco, más de una hora (ANL; DOE confirma que abasteció a Arco). Monumento histórico nacional 1966 (INL, DOE); hoy museo (INL). Libro: Kirkus + Publishers Weekly (ISBN 978-1-60598-040-9), 22-jul-2009, Pegasus; no se afirma que cubra EBR-I. Aniversario: 75 años (1951→2026).",
   "ruta": "posts/2026-12-20/reactor-ebr1",
-  "estado": "Subido al repo; pendiente de programar en Buffer"
+  "estado": "Programado en Buffer el 2026-12-20: carrusel 09:00 (id Buffer 6b279f05ba690c34a13477f6) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels). AVISO: los 9 carruseles de los días 15 al 19 de dic quedaron en estado error en Buffer (Instagram: 'flagged this post as potential spam'); este puede correr la misma suerte."
  },
  {
   "fecha": "2026-12-20",
@@ -1041,7 +1041,7 @@
   ],
   "nota": "Verificado 2026-12-20. Wald en el SRG de Columbia durante la guerra (Wikipedia, AMS). Versión popular (blindar donde no hay agujeros) en el extracto de Ellenberg y descrita como leyenda en la AMS (Casselman, 'The Legend of Abraham Wald'). Documentado: ~8 memorandos hacia 1943, 5 sobre la probabilidad de sobrevivir tras impactos; no hay evidencia de que Wald hiciera dibujos y las imágenes virales no son suyas; la AMS llama a la anécdota 'plausible reconstruction' (AMS). No se afirma año de publicación de los memorandos (AMS da 1980 y 1981). Libro: PW (Penguin Press, reseña 2014) + extracto oficial; título/autor confirmados. Descartado el mismo día: Matriz de Eisenhower (cita de 1954 en Evanston: Quote Investigator y Rework coinciden, pero un resumen del discurso no la recoge y no se halló el texto primario; 1989 Covey solo en una fuente).",
   "ruta": "posts/2026-12-20/sesgo-supervivencia",
-  "estado": "Subido al repo; pendiente de programar en Buffer"
+  "estado": "Programado en Buffer el 2026-12-20: carrusel 20:00 (id Buffer 6b279f10544619e160f883c9) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  },
  {
   "fecha": "2026-12-20",
@@ -1050,6 +1050,6 @@
   "tema": "Story que apunta al carrusel de EBR-I",
   "categoria": "historia / ciencia",
   "ruta": "posts/2026-12-20/reactor-ebr1/story-1.jpg",
-  "estado": "Subido al repo; pendiente de programar en Buffer. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
+  "estado": "Programado en Buffer el 2026-12-20: story 13:00 (id Buffer 6b279f10425e7504c494b093) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  }
 ]
