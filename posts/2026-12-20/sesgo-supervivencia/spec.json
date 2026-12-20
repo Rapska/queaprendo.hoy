@@ -1,0 +1,15 @@
+{
+"id": "sesgo-supervivencia",
+"caption": "Un avión vuelve de la guerra lleno de agujeros de bala… ¿dónde falta blindaje? ✈️ Desliza para ver la historia de Abraham Wald, el sesgo de supervivencia y qué parte de la leyenda se sostiene. Cuéntame: ¿dónde ves este error en tu día a día? Guárdalo y compártelo con alguien curioso.\n\n#sesgodesupervivencia #estadistica #historia #psicologia #curiosidades",
+"carousel": [
+{"kind": "cover", "tag": "Estadística", "title": "El dato que {a|no} ves", "text": "Una famosa historia de aviones, balas y un matemático."},
+{"kind": "statement", "tag": "Segunda Guerra Mundial", "title": "Aviones llenos de {a|agujeros}", "text": "Según la versión popular, se estudiaron los daños de los aviones que volvían, para decidir dónde reforzarlos."},
+{"kind": "statement", "tag": "Abraham Wald", "title": "Un matemático en {a|Columbia}", "text": "Wald trabajó en el Statistical Research Group de la Universidad de Columbia durante la guerra."},
+{"kind": "statement", "tag": "La idea", "title": "Faltaban los que {a|no volvieron}", "text": "Los aviones derribados no estaban en la muestra. Wald propuso blindar donde los que volvían no tenían agujeros."},
+{"kind": "statement", "tag": "Sesgo de supervivencia", "title": "Mirar solo a los {a|sobrevivientes}", "text": "Si analizas solo lo que sobrevivió, sacas conclusiones torcidas: lo que falta también es información."},
+{"kind": "statement", "tag": "En la vida real", "title": "Los casos de éxito {a|no cuentan} todo", "text": "Un consejo de «gente exitosa» ignora a quienes hicieron lo mismo y no llegaron. Pregunta siempre: ¿qué no estoy viendo?"},
+{"kind": "bullets", "tag": "Ojo con esto", "title": "Historia real, {a|detalles} dudosos", "items": ["{b|Sí existen memorandos de Wald} (hacia 1943) sobre la probabilidad de que un avión sobreviva tras recibir impactos.", "{b|Son muy técnicos:} las imágenes virales con aviones no son de Wald.", "{b|La anécdota popular} es en gran parte una «reconstrucción plausible», según la AMS."], "note": "AMS: Sociedad Matemática Americana."},
+{"kind": "book", "tag": "Para seguir aprendiendo", "title": "How Not to Be Wrong", "author": "Jordan Ellenberg · 2014", "desc": "Cómo el pensamiento matemático ayuda a razonar en la vida diaria; incluye la historia de Wald y los agujeros que faltan. Título original en inglés.", "cta": "Guárdalo y compártelo con alguien curioso."}
+],
+"stories": []
+}

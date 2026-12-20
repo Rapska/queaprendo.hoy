@@ -1,0 +1,17 @@
+{
+"id": "reactor-ebr1",
+"caption": "Hace 75 años, en el desierto de Idaho, unas bombillas se encendieron con energía nuclear 💡 Desliza para ver qué pasó ese 20 de diciembre de 1951, qué vino después y por qué «el primero» tiene matices. Cuéntame: ¿conocías esta historia? Guárdalo y compártelo con alguien curioso.\n\n#energianuclear #historia #ciencia #idaho #curiosidades",
+"carousel": [
+{"kind": "cover", "tag": "Historia", "title": "Cuatro {a|bombillas} y un reactor", "text": "Hoy, hace 75 años, se encendieron con energía nuclear."},
+{"kind": "statement", "tag": "20 de diciembre de 1951", "title": "En pleno {a|desierto} de Idaho", "text": "Según el Laboratorio Nacional de Idaho, el reactor EBR-I fue la primera planta del mundo en generar electricidad con energía atómica."},
+{"kind": "stat", "tag": "La demostración", "number": "4", "label": "bombillas de 200 vatios", "text": "Una prueba sencilla: poca potencia, pero la primera vez que la fisión nuclear alumbraba algo."},
+{"kind": "statement", "tag": "Al día siguiente", "title": "Ahora, {a|todo el edificio}", "text": "El 21 de diciembre, el reactor generó electricidad suficiente para alimentar el edificio donde estaba."},
+{"kind": "statement", "tag": "27 de junio de 1954", "title": "La URSS la {a|conectó} a la red", "text": "La central soviética de Obninsk entregó electricidad a una red eléctrica, con una potencia de 5 megavatios."},
+{"kind": "statement", "tag": "17 de julio de 1955", "title": "Un pueblo con luz {a|nuclear}", "text": "El reactor BORAX-III abasteció a Arco, Idaho: unos 1.200 habitantes, durante algo más de una hora."},
+{"kind": "bullets", "tag": "Ojo con esto", "title": "Lo que {a|no} dice «primero»", "items": ["{b|EBR-I fue un experimento,} no una central comercial: encendió bombillas, no ciudades.", "{b|«Primero» depende de qué cuentes:} la primera planta en una red comercial fue Obninsk, en 1954.", "{b|Hoy es museo} y monumento histórico nacional desde 1966."], "note": "Las fuentes difieren en la potencia exacta de EBR-I."},
+{"kind": "book", "tag": "Para seguir aprendiendo", "title": "Atomic Awakening", "author": "James Mahaffey · 2009", "desc": "Un recorrido por la historia de la energía nuclear, de los primeros descubrimientos a la era de las centrales. Título original en inglés.", "cta": "Guárdalo y compártelo con alguien curioso."}
+],
+"stories": [
+{"kind": "story_fact", "tag": "Hace 75 años", "title": "Cuatro {a|bombillas} con energía nuclear", "text": "El 20 de diciembre de 1951, un reactor en Idaho generó electricidad.", "big": "Míralo en el feed", "small": "EBR-I · 1951"}
+]
+}
