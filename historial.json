@@ -1075,7 +1075,7 @@
   ],
   "nota": "Verificado 2026-12-21. Hora 20:50 UTC (EarthSky, Star Walk) y 17:50 Chile (BioBio, Meganoticias). Inclinación ~23,5° (EarthSky, Star Walk). Perihelio a inicios de enero y ~147 millones de km (conversión de 91,4 millones de millas; NASA Space Place, timeanddate). Etimología (Wikipedia, Merriam-Webster). El atardecer más tardío en el sur cae después del solsticio: se deduce del mecanismo general descrito por timeanddate y USNO (sus ejemplos son del solsticio de invierno). Libro: Science News y Penguin Random House; no se afirma que trate el solsticio.",
   "ruta": "posts/2026-12-21/solsticio-diciembre-2026",
-  "estado": "Archivos subidos; pendiente de programar en Buffer."
+  "estado": "Programado en Buffer el 2026-12-21: carrusel 09:00 (id Buffer 6b28ef395553792e30148583) (Santiago), con URL pública en create_post (upload_asset rechazado: el conector pide permisos adicionales). Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  },
  {
   "fecha": "2026-12-21",
@@ -1100,7 +1100,7 @@
   ],
   "nota": "Verificado 2026-12-21. Fecha, diario y 'Word-Cross' (Library of Congress, Wikipedia, CBS, Smithsonian). Liverpool 1871 (Wikipedia, Biography). Rombo con centro hueco y FUN (Wikipedia, CBS). Cambio a 'Cross-Word' semanas después (Wikipedia, Biography, Time) por errata; Smithsonian lo sitúa una década después: se avisa en la slide 7. Libro de 1924 (Smithsonian, Guinness, CBS). NYT 15-feb-1942 (Time, Dictionary.com). Antecedentes (EBSCO, Paris Review).",
   "ruta": "posts/2026-12-21/primer-crucigrama-1913",
-  "estado": "Archivos subidos; pendiente de programar en Buffer."
+  "estado": "Programado en Buffer el 2026-12-21: carrusel 20:00 (id Buffer 6b28ef46540cbc61c8df8ba7) (Santiago), con URL pública en create_post (upload_asset rechazado: el conector pide permisos adicionales). Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  },
  {
   "fecha": "2026-12-21",
@@ -1109,6 +1109,6 @@
   "tema": "Story que apunta al carrusel del solsticio",
   "categoria": "ciencia / astronomía",
   "ruta": "posts/2026-12-21/solsticio-diciembre-2026/story-1.jpg",
-  "estado": "Archivos subidos; pendiente de programar en Buffer."
+  "estado": "Programado en Buffer el 2026-12-21: story 13:00 (id Buffer 6b28ef4530e66d73ec835e2c) (Santiago), con URL pública en create_post (upload_asset rechazado: el conector pide permisos adicionales). Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  }
 ]
