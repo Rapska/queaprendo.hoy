@@ -1,0 +1,17 @@
+{
+"id": "solsticio-diciembre-2026",
+"caption": "Hoy el Sol «se detiene»… al menos así suena su nombre ☀️ El 21 de diciembre llega el solsticio: desliza para ver a qué hora es, por qué existen las estaciones y el dato de la distancia al Sol que suele sorprender. Cuéntame: ¿en qué hemisferio te pilla? Guárdalo y compártelo con alguien que mire el cielo.\n\n#solsticio #astronomia #ciencia #verano #curiosidades",
+"carousel": [
+{"kind": "cover", "tag": "Astronomía", "title": "Hoy el {a|Sol} «se detiene»", "text": "El 21 de diciembre llega el solsticio. Qué significa y qué no."},
+{"kind": "stat", "tag": "Solsticio 2026", "number": "17:50", "label": "hora de Chile continental", "text": "El instante exacto de este lunes 21 de diciembre: las 20:50 en tiempo universal (UTC)."},
+{"kind": "statement", "tag": "El mismo instante", "title": "Dos estaciones {a|a la vez}", "text": "En el hemisferio sur empieza el verano, con el día más largo. En el norte, el invierno, con el más corto."},
+{"kind": "statement", "tag": "La causa", "title": "Una Tierra {a|inclinada}", "text": "El eje está inclinado unos 23,5°. En diciembre, el polo sur queda inclinado hacia el Sol."},
+{"kind": "statement", "tag": "Dato que sorprende", "title": "No es por la {a|distancia}", "text": "La Tierra pasa más cerca del Sol a inicios de enero, en pleno invierno del hemisferio norte.", "big": "147 millones", "small": "de km, aprox., en su punto más cercano"},
+{"kind": "statement", "tag": "El nombre", "title": "¿Por qué {a|«solsticio»}?", "text": "Viene del latín: «sol» y «estar quieto». El Sol parece frenar su recorrido antes de volver."},
+{"kind": "bullets", "tag": "Ojo con esto", "title": "Matices que {a|importan}", "items": ["{b|El solsticio es un instante,} no un día completo.", "{b|El atardecer más tardío} no cae ese día: en el sur llega después.", "{b|La hora local cambia} según dónde estés; el instante es el mismo en todo el planeta."]},
+{"kind": "book", "tag": "Para seguir aprendiendo", "title": "Chasing the Sun", "author": "Richard Cohen · 2010", "desc": "Cómo la humanidad ha intentado entender el Sol, desde los mitos egipcios hasta un observatorio en la Antártida. Título original en inglés.", "cta": "Guárdalo y compártelo con alguien que mire el cielo."}
+],
+"stories": [
+{"kind": "story_fact", "tag": "Hoy, 21 de diciembre", "title": "Llega el {a|solsticio}", "text": "Verano en el sur, invierno en el norte. En Chile, a las 17:50.", "big": "Míralo en el feed", "small": "Solsticio 2026"}
+]
+}

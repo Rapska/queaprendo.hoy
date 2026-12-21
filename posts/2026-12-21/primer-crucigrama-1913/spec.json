@@ -1,0 +1,15 @@
+{
+"id": "primer-crucigrama-1913",
+"caption": "Un 21 de diciembre nació un pasatiempo que quizá hiciste esta semana ✏️ Desliza para ver cómo era el primer crucigrama, por qué cambió de nombre y el libro que desató la fiebre. Cuéntame: ¿lo haces con lápiz o con bolígrafo? Guárdalo y compártelo con quien no suelta los crucigramas.\n\n#crucigrama #historia #palabras #pasatiempos #curiosidades",
+"carousel": [
+{"kind": "cover", "tag": "Historia", "title": "Así nació el {a|crucigrama}", "text": "Un 21 de diciembre, en un diario de Nueva York."},
+{"kind": "statement", "tag": "21 de diciembre de 1913", "title": "En la página de {a|pasatiempos}", "text": "Arthur Wynne publicó su juego en la sección «Fun» del diario New York World."},
+{"kind": "statement", "tag": "El autor", "title": "Un periodista de {a|Liverpool}", "text": "Wynne nació en Inglaterra en 1871, emigró a Estados Unidos y terminó inventando pasatiempos para la prensa."},
+{"kind": "statement", "tag": "El diseño", "title": "Tenía forma de {a|rombo}", "text": "Con el centro hueco y una palabra ya escrita para empezar: «FUN», es decir, diversión."},
+{"kind": "statement", "tag": "El nombre", "title": "Primero fue {a|«Word-Cross»}", "text": "Semanas después pasó a llamarse «Cross-Word», según se cuenta, por un error tipográfico. Y así quedó."},
+{"kind": "statement", "tag": "1924", "title": "El libro que desató la {a|fiebre}", "text": "Simon & Schuster, una editorial recién nacida, publicó el primer libro de crucigramas. Fue un éxito de ventas."},
+{"kind": "bullets", "tag": "Ojo con esto", "title": "Lo que conviene {a|matizar}", "items": ["{b|No salió de la nada:} antes existían acrósticos y cuadrados de palabras.", "{b|El cambio de nombre} tiene versiones distintas: las fuentes no coinciden en cuándo ocurrió.", "{b|The New York Times tardó:} publicó su primer crucigrama recién en 1942."]},
+{"kind": "book", "tag": "Para seguir aprendiendo", "title": "Thinking Inside the Box", "author": "Adrienne Raphel · 2020", "desc": "Un recorrido por la historia de los crucigramas y las personas que no pueden vivir sin ellos. Título original en inglés.", "cta": "Guárdalo y compártelo con quien ama las palabras."}
+],
+"stories": []
+}
