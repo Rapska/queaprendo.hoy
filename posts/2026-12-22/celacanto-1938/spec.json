@@ -1,0 +1,62 @@
+{
+ "id": "celacanto-1938",
+ "caption": "Lo daban por desaparecido hace decenas de millones de años… y apareció en una red 🐟 Un 22 de diciembre de 1938 una curadora de museo en Sudáfrica vio un pez que no reconoció. Desliza para ver cómo se descubrió el celacanto. Cuéntame: ¿qué otro animal te gustaría que reapareciera? Guárdalo y compártelo con alguien curioso.\n\n#ciencia #biologia #celacanto #historia #curiosidades",
+ "carousel": [
+  {
+   "kind": "cover",
+   "tag": "Ciencia · Biología",
+   "title": "El pez que se creía {a|extinto}",
+   "text": "Y apareció en una red de pesca."
+  },
+  {
+   "kind": "statement",
+   "tag": "22 de diciembre de 1938",
+   "title": "Una llamada al {a|museo}",
+   "text": "En East London, Sudáfrica, la curadora Marjorie Courtenay-Latimer revisó la pesca de un barco. Vio un pez azul de 1,5 metros que no reconoció."
+  },
+  {
+   "kind": "statement",
+   "tag": "Contra el reloj",
+   "title": "Un {a|dibujo} y un taxidermista",
+   "text": "Pidió conservarlo y mandó un dibujo al experto J. L. B. Smith, de la Universidad Rhodes. Con el tiempo, el pez fue disecado."
+  },
+  {
+   "kind": "statement",
+   "tag": "El veredicto",
+   "title": "Era un {a|celacanto}",
+   "text": "Smith lo confirmó el 16 de febrero. Lo bautizó {i|Latimeria chalumnae}, por ella y por el río Chalumna, cerca de donde se pescó."
+  },
+  {
+   "kind": "statement",
+   "tag": "Por qué asombró",
+   "title": "Extinto desde los {a|dinosaurios}",
+   "text": "Solo se conocía por fósiles. Se creía desaparecido desde hacía unos 65 a 70 millones de años."
+  },
+  {
+   "kind": "stat",
+   "tag": "Segundo ejemplar",
+   "number": "1952",
+   "label": "catorce años después",
+   "text": "Otro celacanto vivo, pescado en las islas {a|Comoras}, en el océano Índico."
+  },
+  {
+   "kind": "bullets",
+   "tag": "Ojo con esto",
+   "title": "Matices que {a|importan}",
+   "items": [
+    "{b|No volvió de la extinción:} el grupo seguía vivo, solo que nadie lo había registrado.",
+    "{b|Fue casi un accidente:} ella llevaba desde 1931 en el museo, sin formación formal.",
+    "{b|Las cifras varían:} según la fuente, son 65 o 70 millones de años."
+   ]
+  },
+  {
+   "kind": "book",
+   "tag": "Para seguir aprendiendo",
+   "title": "A Fish Caught in Time",
+   "author": "Samantha Weinberg · 1999",
+   "desc": "La búsqueda del celacanto y las rivalidades científicas que la rodearon. Título original en inglés.",
+   "cta": "Guárdalo y compártelo con alguien curioso."
+  }
+ ],
+ "stories": []
+}

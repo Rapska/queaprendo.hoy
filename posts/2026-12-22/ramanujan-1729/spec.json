@@ -1,0 +1,84 @@
+{
+ "id": "ramanujan-1729",
+ "caption": "Un taxi, un amigo enfermo y un número «aburrido» 🚕 Hoy, 22 de diciembre, nació Srinivasa Ramanujan. Desliza para ver su historia y por qué 1729 se hizo famoso entre matemáticos. Cuéntame: ¿qué número te parece especial a ti? Guárdalo y compártelo con alguien que ame los números.\n\n#matematicas #ramanujan #historiadelaciencia #curiosidades #numeros",
+ "carousel": [
+  {
+   "kind": "cover",
+   "tag": "Matemáticas · Historia",
+   "title": "El número «aburrido» que no lo era",
+   "text": "Un taxi, un amigo enfermo y {a|1729}."
+  },
+  {
+   "kind": "statement",
+   "tag": "Hoy, 22 de diciembre",
+   "title": "Nace {a|Ramanujan}, 1887",
+   "text": "Srinivasa Ramanujan nace en Erode, en el sur de la India. Hoy su cumpleaños es el Día Nacional de las Matemáticas en su país."
+  },
+  {
+   "kind": "statement",
+   "tag": "Enero de 1913",
+   "title": "Una {a|carta} a Cambridge",
+   "text": "Escribe al matemático G. H. Hardy y le envía hojas de resultados, sin demostraciones. Hardy responde y lo invita a Cambridge."
+  },
+  {
+   "kind": "stat",
+   "tag": "Cambridge",
+   "number": "1914",
+   "label": "llega a Inglaterra",
+   "text": "Zarpa en marzo y llega el 14 de abril. En 1918 lo eligen miembro de la {a|Royal Society}."
+  },
+  {
+   "kind": "statement",
+   "tag": "La anécdota",
+   "title": "El taxi número {a|1729}",
+   "text": "Hardy contó que llegó a verlo en un taxi con ese número y le pareció «bastante aburrido». Ramanujan respondió que era muy interesante."
+  },
+  {
+   "kind": "rows",
+   "tag": "Por qué es especial",
+   "title": "Dos formas de sumar {a|cubos}",
+   "rows": [
+    {
+     "left": "1³ + 12³",
+     "mid": "1 + 1728 =",
+     "right": "1729",
+     "unit": ""
+    },
+    {
+     "left": "9³ + 10³",
+     "mid": "729 + 1000 =",
+     "right": "1729",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "kind": "bullets",
+   "tag": "Ojo con esto",
+   "title": "Matices que {a|importan}",
+   "items": [
+    "{b|Es el relato de Hardy,} publicado en 1940; las palabras exactas cambian según quien lo cuente.",
+    "{b|Ramanujan murió joven:} el 26 de abril de 1920, a los 32 años.",
+    "{b|1729 es solo un ejemplo} entre los muchos resultados que dejó."
+   ]
+  },
+  {
+   "kind": "book",
+   "tag": "Para seguir aprendiendo",
+   "title": "The Man Who Knew Infinity",
+   "author": "Robert Kanigel · 1991",
+   "desc": "La biografía del genio de Ramanujan y su vínculo con Hardy. Título original en inglés.",
+   "cta": "Guárdalo y compártelo con alguien que ame los números."
+  }
+ ],
+ "stories": [
+  {
+   "kind": "story_fact",
+   "tag": "Hoy, 22 de diciembre",
+   "title": "¿Por qué {a|1729} es tan famoso?",
+   "text": "Un taxi, un matemático y un número «aburrido».",
+   "big": "Míralo en el feed",
+   "small": "Ramanujan"
+  }
+ ]
+}
