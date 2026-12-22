@@ -1130,7 +1130,7 @@
   ],
   "nota": "Verificado 2026-12-22. Nacimiento (MacTutor, Linda Hall, SciAm, Business Today). Carta a Hardy enero 1913 (MacTutor, Linda Hall, SciAm). Zarpa 17-mar y llega 14-abr-1914 (MacTutor, Linda Hall, SciAm). FRS 1918 (MacTutor, Linda Hall). Muerte 26-abr-1920 a los 32 años (MacTutor, Linda Hall, SciAm, Business Today). Día Nacional de las Matemáticas el 22-dic (Business Today, SciAm); no se afirma el año de la declaración (fuentes difieren: 2011/2012). Causa y lugar de la muerte omitidos por discrepancias entre fuentes. Anécdota 1729: relato de Hardy en su libro de 1940 (Wikipedia 1729, plus.maths, Business Today); las dos sumas de cubos comprobadas aritméticamente (1+1728; 729+1000). Libro: Kanigel 1991 (Wikipedia, Kirkus).",
   "ruta": "posts/2026-12-22/ramanujan-1729",
-  "estado": "Pendiente de programar en Buffer (2026-12-22)."
+  "estado": "Programado en Buffer el 2026-12-22: carrusel 09:00 (id Buffer 6b2a4096d4200784d2d73206) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  },
  {
   "fecha": "2026-12-22",
@@ -1150,7 +1150,7 @@
   ],
   "nota": "Verificado 2026-12-22. Fecha 22-dic-1938 y curadora (SciAm, NHM, Linda Hall, History Today, Wikipedia). Longitud 1,5 m (SciAm, NHM, Linda Hall ~5 pies). Smith confirma el 16-feb (History Today, Wikipedia); nombre Latimeria chalumnae por ella y el río Chalumna (SciAm, Linda Hall, History Today, Wikipedia). Se creía extinto desde hace 65-70 millones de años: las fuentes difieren (SciAm 65; NHM, History Today, Publishers Weekly 70) y se avisa en la slide 7. Segundo ejemplar 1952, Comoras (NHM; SciAm y Wikipedia: 14 años después). Courtenay-Latimer en el museo desde 1931 sin formación formal (Linda Hall, Wikipedia). Libro: Weinberg, Fourth Estate 1999 (Nature); edición de EE. UU. con otro título, HarperCollins 2000 (Publishers Weekly).",
   "ruta": "posts/2026-12-22/celacanto-1938",
-  "estado": "Pendiente de programar en Buffer (2026-12-22)."
+  "estado": "Programado en Buffer el 2026-12-22: carrusel 20:00 (id Buffer 6b2a40aaab866dbb53eeae0c) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  },
  {
   "fecha": "2026-12-22",
@@ -1159,6 +1159,6 @@
   "tema": "Story que apunta al carrusel de Ramanujan y el 1729",
   "categoria": "matemáticas / historia",
   "ruta": "posts/2026-12-22/ramanujan-1729/story-1.jpg",
-  "estado": "Pendiente de programar en Buffer (2026-12-22)."
+  "estado": "Programado en Buffer el 2026-12-22: story 13:00 (id Buffer 6b2a40abdaea0103b524e0aa) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  }
 ]
