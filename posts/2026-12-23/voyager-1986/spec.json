@@ -1,0 +1,17 @@
+{
+ "id": "voyager-1986",
+ "caption": "Nueve días en el aire, sin una sola escala ✈️ Un día como hoy, 23 de diciembre de 1986, el Voyager aterrizó en California tras dar la vuelta al mundo sin repostar. Desliza para ver cómo lo lograron. Cuéntame: ¿te habrías subido a ese avión? Guárdalo y compártelo con alguien que ame la aviación.\n\n#historia #aviacion #voyager #ingenieria #curiosidades",
+ "carousel": [
+  {"kind": "cover", "tag": "Historia · Aviación", "title": "Nueve días en el aire {a|sin escalas}", "text": "La vuelta al mundo sin repostar."},
+  {"kind": "statement", "tag": "14 de diciembre de 1986", "title": "Despega desde {a|Edwards}", "text": "Dick Rutan y Jeana Yeager parten de la base Edwards, en California, rumbo al oeste. La meta: dar la vuelta al mundo sin escalas."},
+  {"kind": "stat", "tag": "El diseño", "number": "72 %", "label": "del peso era combustible", "text": "Al despegar pesaba unos 4.400 kg, y más de 3.000 eran {a|combustible}. Lo diseñó Burt Rutan, hermano de Dick."},
+  {"kind": "statement", "tag": "Truco de ingeniería", "title": "Un motor {a|descansaba}", "text": "Tenía dos motores, uno delante y otro atrás. Con el avión más liviano, apagaron el delantero para gastar menos combustible."},
+  {"kind": "stat", "tag": "23 de diciembre de 1986", "number": "9 días", "label": "en el aire", "text": "Aterrizó en Edwards tras más de {a|40.000 km} hacia el oeste, sin repostar en vuelo."},
+  {"kind": "statement", "tag": "Al límite", "title": "Llegó con la {a|reserva} justa", "text": "Al aterrizar le quedaban unos 48 kg de combustible: cerca del 1,5 % de lo que cargó al despegar."},
+  {"kind": "bullets", "tag": "Ojo con esto", "title": "Matices que {a|importan}", "items": ["{b|No fue el primer viaje alrededor del mundo,} sino el primero sin escalas ni reabastecimiento en vuelo.", "{b|Las cifras varían:} el registro oficial da 40.212 km; otras fuentes cuentan más.", "{b|Tardó años en prepararse:} diseño y pruebas fueron mucho antes del vuelo."]},
+  {"kind": "book", "tag": "Para seguir aprendiendo", "title": "Voyager", "author": "Jeana Yeager y Dick Rutan, con Phil Patton · 1987", "desc": "El relato en primera persona de los dos pilotos, del diseño del avión al vuelo. Título original en inglés.", "cta": "Guárdalo y compártelo con alguien que ame la aviación."}
+ ],
+ "stories": [
+  {"kind": "story_fact", "tag": "Hoy, 23 de diciembre", "title": "Nueve días en el {a|aire}", "text": "La vuelta al mundo sin repostar, en 1986.", "big": "Míralo en el feed", "small": "Voyager"}
+ ]
+}

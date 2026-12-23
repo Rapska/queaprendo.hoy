@@ -1,0 +1,74 @@
+{
+ "id": "efecto-dotacion",
+ "caption": "¿Por qué pedimos más por nuestras cosas de lo que pagaríamos por ellas? 🤔 Con una simple taza, tres economistas lo midieron en 1990. Desliza para ver qué pasó y por qué no todos los expertos están de acuerdo. Cuéntame: ¿qué cosa tuya te cuesta soltar? Guárdalo y compártelo con alguien que nunca vende nada.\n\nContenido educativo, no es asesoría.\n\n#psicologia #economiaconductual #sesgos #curiosidades #aprender",
+ "carousel": [
+  {
+   "kind": "cover",
+   "tag": "Psicología · Economía conductual",
+   "title": "Lo mío vale {a|más}",
+   "text": "Una taza, dos grupos y precios muy distintos."
+  },
+  {
+   "kind": "statement",
+   "tag": "El experimento, 1990",
+   "title": "Una taza para {a|vender}",
+   "text": "Kahneman, Knetsch y Thaler repartieron tazas al azar entre estudiantes. Unos podían vender la suya; otros, sin taza, podían comprar una."
+  },
+  {
+   "kind": "rows",
+   "tag": "Precios medianos",
+   "title": "El mismo objeto, {a|otro precio}",
+   "rows": [
+    {
+     "left": "Dueños",
+     "mid": "pedían",
+     "right": "$7,12",
+     "unit": ""
+    },
+    {
+     "left": "Sin taza",
+     "mid": "ofrecían",
+     "right": "$2,87",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "kind": "statement",
+   "tag": "El resultado",
+   "title": "Casi nadie {a|intercambió}",
+   "text": "Se esperaban unos 12,5 intercambios y hubo solo 3. Quien recibía la taza se resistía a soltarla."
+  },
+  {
+   "kind": "statement",
+   "tag": "El nombre",
+   "title": "Efecto de {a|dotación}",
+   "text": "Richard Thaler lo bautizó en 1980. Tener algo nos hace valorarlo más, y soltarlo se siente como una pérdida."
+  },
+  {
+   "kind": "statement",
+   "tag": "En la vida real",
+   "title": "Cuesta soltar lo {a|propio}",
+   "text": "Puede aparecer al vender tus cosas: pides más de lo que pagarías. Un truco: pregúntate si lo comprarías hoy a ese precio."
+  },
+  {
+   "kind": "bullets",
+   "tag": "Ojo con esto",
+   "title": "Matices que {a|importan}",
+   "items": [
+    "{b|No es universal:} entre los hadza de Tanzania, los más aislados no mostraron el efecto (2014).",
+    "{b|Se discute:} algunos investigadores atribuyen parte de la brecha al diseño de los experimentos.",
+    "{b|Contenido educativo, no es asesoría.}"
+   ]
+  },
+  {
+   "kind": "book",
+   "tag": "Para seguir aprendiendo",
+   "title": "Misbehaving",
+   "author": "Richard H. Thaler · 2015",
+   "desc": "Thaler cuenta cómo nació la economía conductual y por qué decidimos distinto de lo «racional». Título original en inglés.",
+   "cta": "Guárdalo y compártelo con alguien curioso."
+  }
+ ],
+ "stories": []
+}
