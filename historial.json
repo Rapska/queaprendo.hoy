@@ -1178,7 +1178,7 @@
   ],
   "nota": "Verificado 2026-12-23. Fechas 14-23 dic 1986, pilotos y diseñador Burt Rutan (Guinness, History, Wikipedia, Smithsonian Magazine). Combustible >3.000 kg de ~4.400 kg al despegar = 72% (Smithsonian Magazine: 7.011 lb de 9.700+ lb; Guinness 3.180 kg; Wikipedia 4.397 kg; HistoryNet 7.011,5 lb de 9.694,5 lb). Motor delantero apagado para ahorrar (Smithsonian Magazine, HistoryNet). 'Más de 40.000 km': Guinness/FAI 40.212 km, History 25.012 mi, Wikipedia 42.432 km (cifras varían, avisado en slide 7). Quedaron unos 48 kg (106 lb) al aterrizar, ~1,5% (Wikipedia, Smithsonian Magazine). Se evitaron horas exactas de despegue/aterrizaje porque las fuentes difieren por minutos. Libro: Publishers Weekly (Knopf, 1987).",
   "ruta": "posts/2026-12-23/voyager-1986",
-  "estado": "Pendiente de programar en Buffer (carrusel 09:00 Santiago)."
+  "estado": "Programado en Buffer el 2026-12-23: carrusel 09:00 (id Buffer 6b2b921617fd51e0afca2c3a) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  },
  {
   "fecha": "2026-12-23",
@@ -1198,7 +1198,7 @@
   ],
   "nota": "Verificado 2026-12-23. Medianas del experimento 6 (J. Political Economy 98(6), 1990): vendedores $7,12, compradores $2,87, 77 estudiantes; 3 intercambios vs 12,5 esperados (paper original; Nobel y Real Academia sueca confirman que muy pocas tazas cambiaron de dueño y que WTA ≈ 2x WTP). Moneda no especificada en el paper (no se indica en la slide). Término acuñado por Thaler en 1980 (kva.se Nobel scientific background, Wikipedia). Hadza: Apicella et al., AER 2014 (aislados ~53% intercambió, expuestos ~25%; causa no aislada). Críticas de diseño (Plott y Zeiler): Wikipedia; no se entra en detalle. Libro: BLS book review + Wikipedia (Norton, 2015). Incluye 'Contenido educativo, no es asesoría'.",
   "ruta": "posts/2026-12-23/efecto-dotacion",
-  "estado": "Pendiente de programar en Buffer (carrusel 20:00 Santiago)."
+  "estado": "Programado en Buffer el 2026-12-23: carrusel 20:00 (id Buffer 6b2b922317fd51e0afca3348) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  },
  {
   "fecha": "2026-12-23",
@@ -1207,6 +1207,6 @@
   "tema": "Story que apunta al carrusel del Voyager",
   "categoria": "historia / aviación",
   "ruta": "posts/2026-12-23/voyager-1986/story-1.jpg",
-  "estado": "Pendiente de programar en Buffer (story 13:00 Santiago)."
+  "estado": "Programado en Buffer el 2026-12-23: story 13:00 (id Buffer 6b2b9222b205fc5c2e3110c3) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  }
 ]
