@@ -1,0 +1,13 @@
+{"id":"matriz-eisenhower",
+"caption":"¿Tu día se va apagando incendios? 🔥 En 1954, Eisenhower dijo una frase sobre lo urgente y lo importante que hoy conocemos como la «matriz de Eisenhower»… aunque la cuadrícula llegó mucho después. Desliza para ver la historia real y cómo usarla. Cuéntame: ¿cuál es tu tarea «urgente» de hoy? Guárdalo y compártelo con alguien que viva apurado.\n\n#productividad #eisenhower #habitos #organizacion #aprender",
+"carousel":[
+{"kind":"cover","tag":"Productividad","title":"¿Lo {a|urgente} es importante?","text":"Una frase de 1954 y una cuadrícula que no era suya."},
+{"kind":"statement","tag":"Evanston, 1954","title":"Una frase ante {a|las iglesias}","text":"El 19 de agosto de 1954, Eisenhower habló en el Consejo Mundial de Iglesias (Illinois) y dijo citar a un exrector universitario."},
+{"kind":"statement","tag":"La cita, según la transcripción","title":"Dos tipos de {a|problemas}","text":"«Los urgentes no son importantes, y los importantes nunca son urgentes». Era una observación suya sobre cómo ordenaba su trabajo."},
+{"kind":"statement","tag":"La cuadrícula","title":"La caja llegó {a|después}","text":"Los cuatro cuadrantes aparecen en «Los 7 hábitos» (Stephen Covey, 1989). Eisenhower no dibujó ninguna cuadrícula."},
+{"kind":"rows","tag":"Los cuatro cuadrantes","title":"Qué hacer con {a|cada tarea}","rows":[{"left":"Urgente + importante","mid":"","right":"Hazla","unit":"ya"},{"left":"Importante, no urgente","mid":"","right":"Agéndala","unit":""},{"left":"Urgente, no importante","mid":"","right":"Delégala","unit":""},{"left":"Ni urgente ni importante","mid":"","right":"Suéltala","unit":""}]},
+{"kind":"statement","tag":"Lo que más rinde","title":"El truco está en el {a|segundo}","text":"Covey propone dedicar más tiempo a lo importante pero no urgente: planificar, pensar con creatividad y aprender."},
+{"kind":"bullets","tag":"Ojo con esto","title":"Matices que {a|importan}","items":["{b|La frase varía:} muchas versiones dicen «rara vez»; la transcripción de 1954 dice «nunca».","{b|Hay crisis reales:} lo urgente e importante existe, y va primero.","{b|Lo urgente engaña:} suele sentirse importante sin serlo."],"note":"Es una guía para priorizar, no una ley."},
+{"kind":"book","tag":"Para seguir aprendiendo","title":"Los 7 hábitos de la gente altamente efectiva","author":"Stephen R. Covey · 1989","desc":"El clásico donde Covey explica los cuatro cuadrantes (Hábito 3). Hay edición en español de Paidós.","cta":"Guárdalo y compártelo con alguien curioso."}
+],
+"stories":[]}
