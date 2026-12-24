@@ -1208,5 +1208,54 @@
   "categoria": "historia / aviación",
   "ruta": "posts/2026-12-23/voyager-1986/story-1.jpg",
   "estado": "Programado en Buffer el 2026-12-23: story 13:00 (id Buffer 6b2b9222b205fc5c2e3110c3) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
+ },
+ {
+  "fecha": "2026-12-24",
+  "id": "apolo-8-salida-tierra",
+  "tipo": "carrusel",
+  "tema": "Apolo 8 y la foto «Salida de la Tierra» (Earthrise), 24 dic 1968: primera tripulación en orbitar la Luna, foto no planificada en la 4.ª vuelta, transmisión de Nochebuena, matices",
+  "categoria": "historia / espacio",
+  "libro_recomendado": "Rocket Men: The Daring Odyssey of Apollo 8 and the Astronauts Who Made Man's First Journey to the Moon — Robert Kurson (Random House, 2018)",
+  "fuentes": [
+   "https://www.nasa.gov/image-article/earthrise-by-nasa-astronaut-bill-anders/",
+   "https://science.nasa.gov/resource/apollo-8s-iconic-earthrise/",
+   "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo8_xmas.html",
+   "https://www.history.com/articles/remembering-the-apollo-8-christmas-eve-broadcast",
+   "https://www.nationalgeographic.com/science/article/earthrise-apollo-8-photo-at-50-how-it-changed-the-world",
+   "https://time.com/5479821/earthrise-picture-history-apollo-8",
+   "https://en.wikipedia.org/wiki/Earthrise",
+   "https://www.penguinrandomhouse.com/books/530583/rocket-men-by-robert-kurson"
+  ],
+  "nota": "Verificado 2026-12-24 (búsquedas de esta ejecución; WebFetch devolvió copias en caché de las páginas). Lanzamiento 21-dic-1968, órbita lunar 24-dic, 10 vueltas, salida de órbita tras medianoche (History.com); primeros humanos en orbitar la Luna y foto de Anders del 24-dic-1968 (NASA). Foto en la 4.ª vuelta, no planificada, B/N primero y luego color (NatGeo, Time, Wikipedia). Génesis y cierre de Borman: NASA NSSDC (traducción libre «a todos ustedes en la buena Tierra»). Quién tomó cada toma y quién buscó la película varía entre fuentes (por eso se dice «los relatos varían» y no se nombra a quien buscó la película). Impacto ambiental: atribución (NatGeo, Time, Wikipedia), marcado como valoración. Foto rotada 90°: NatGeo. No se cita la audiencia (≈1.000 millones, solo TV Guide vía History.com; sin 2.ª fuente). Libro: sitio de PRH (abr. 2018).",
+  "ruta": "posts/2026-12-24/apolo-8-salida-tierra",
+  "estado": "Programado en Buffer el 2026-12-24: carrusel 09:00 (id Buffer 6b2ce4e2cf4001168b6977e4) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
+ },
+ {
+  "fecha": "2026-12-24",
+  "id": "matriz-eisenhower",
+  "tipo": "carrusel",
+  "tema": "La «matriz de Eisenhower»: frase de 1954 en Evanston sobre lo urgente y lo importante, cuadrícula de cuatro cuadrantes de Covey (1989), matices",
+  "categoria": "productividad",
+  "libro_recomendado": "Los 7 hábitos de la gente altamente efectiva (The 7 Habits of Highly Effective People) — Stephen R. Covey (Free Press, 1989; edición en español de Paidós)",
+  "fuentes": [
+   "https://quoteinvestigator.com/2014/05/09/urgent/",
+   "https://www.mindtools.com/al1e0k5/eisenhowers-urgentimportant-principle",
+   "https://resources.rework.com/libraries/history-of-productivity/history-of-the-eisenhower-matrix",
+   "https://en.wikipedia.org/wiki/The_7_Habits_of_Highly_Effective_People",
+   "https://www.franklincovey.com/habit-3/",
+   "https://www.planetadelibros.com/libro-los-7-habitos-de-la-gente-altamente-efectiva-30-aniversario/375988?soporte=168410"
+  ],
+  "nota": "Verificado 2026-12-24 (copias en caché vía WebFetch). Discurso del 19-ago-1954 ante la 2.ª Asamblea del Consejo Mundial de Iglesias, Evanston (QuoteInvestigator, Mind Tools, Rework). Transcripción: «The urgent are not important, and the important are never urgent» (QI + Mind Tools); versiones con «seldom» posteriores (QI). Fuentes discrepan sobre si citaba a J. Roscoe Miller (Mind Tools) o a un exrector sin nombrar (QI): la slide dice solo «un exrector universitario». «Eisenhower no dibujó ninguna cuadrícula»: Rework (única fuente explícita; QI solo muestra una frase suelta). Cuadrantes y acciones (hacer/agendar/delegar/eliminar): Wikipedia + Mind Tools; Covey 1989 Free Press (Wikipedia); Hábito 3 «Put First Things First» y énfasis en lo importante no urgente (FranklinCovey). Edición Paidós: Planeta de Libros.",
+  "ruta": "posts/2026-12-24/matriz-eisenhower",
+  "estado": "Programado en Buffer el 2026-12-24: carrusel 20:00 (id Buffer 6b2ce4ef2880381f1948c90a) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
+ },
+ {
+  "fecha": "2026-12-24",
+  "id": "story-apolo-8-salida-tierra",
+  "tipo": "story",
+  "tema": "Story que apunta al carrusel de Apolo 8 / Salida de la Tierra",
+  "categoria": "historia / espacio",
+  "ruta": "posts/2026-12-24/apolo-8-salida-tierra/story-1.jpg",
+  "estado": "Programado en Buffer el 2026-12-24: story 13:00 (id Buffer 6b2ce4ef2880381f1948c8ea) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  }
 ]
