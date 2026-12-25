@@ -1277,7 +1277,7 @@
   ],
   "nota": "Verificado 2026-12-25 (copias en caché vía WebFetch). Fechas dual 25-dic-1642 / 4-ene-1643: Linda Hall, EarthSky, John D. Cook, MathPages. Desfase 10 días en 1642: John D. Cook, EarthSky, Linda Hall. 1752: 2-sep seguido de 14-sep, 11 días omitidos, 1-ene inicio de año: Calendar (New Style) Act 1750 en legislation.gov.uk y EBSCO. Reforma gregoriana 1582 y deriva del año juliano (año medio algo más largo que el solar): EBSCO. «Buena parte de Europa ya usaba el gregoriano»: EarthSky/Linda Hall (continente). El desfase de 11 días en 1752 viene de la omisión de 11 días de la ley (EBSCO + legislación). Libro: PRH (Vintage 2004) y Kirkus (Pantheon, 16-may-2003); vida 1642–1727 y Principia 1687 (Kirkus, Linda Hall). 384 años = 2026−1642.",
   "ruta": "posts/2026-12-25/newton-dos-fechas",
-  "estado": "Pendiente de programar"
+  "estado": "Programado en Buffer el 2026-12-25: carrusel 09:00 (id Buffer 6b2e35301190b2fe8485fc36) (Santiago), con URL pública en create_post (upload_asset falló por permisos del conector, ver nota). Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  },
  {
   "fecha": "2026-12-25",
@@ -1298,7 +1298,7 @@
   ],
   "nota": "Verificado 2026-12-25 (copias en caché vía WebFetch). Thorndike (1920), J. Applied Psychology 4(1), 25–29: correlaciones «demasiado altas y demasiado parejas» en evaluaciones de oficiales sobre cadetes de aviación (PMC, Gwern, EBSCO); se le atribuye el nombre «halo» (PMC; Nisbett y Wilson). Nisbett y Wilson (1977), JPSP 35(4), 250–256: 118 estudiantes de Michigan, mismo instructor belga con acento, versión cálida vs. fría; apariencia/gestos agradables vs. irritantes; la mayoría negó la influencia, los autores lo interpretan como falta de conciencia (Deep Blue + PhilArchive). Efecto «cuernos»/«diablo»: PMC. Evaluar cada rasgo por separado: Thorndike (Gwern). Kahneman: FSG 2011 (Gallup, Penguin), menciona el efecto halo en la introducción (muestra Penguin); español Debate 2012 (WorldCat). Frases de matiz «experimento de laboratorio…» son aclaración editorial, sin cifras.",
   "ruta": "posts/2026-12-25/efecto-halo",
-  "estado": "Pendiente de programar"
+  "estado": "Programado en Buffer el 2026-12-25: carrusel 20:00 (id Buffer 6b2e35316a8dfd2bf7b56b55) (Santiago), con URL pública en create_post (upload_asset falló por permisos del conector, ver nota). Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  },
  {
   "fecha": "2026-12-25",
@@ -1307,6 +1307,6 @@
   "tema": "Story que apunta al carrusel de Newton y sus dos fechas de nacimiento",
   "categoria": "historia / ciencia",
   "ruta": "posts/2026-12-25/newton-dos-fechas/story-1.jpg",
-  "estado": "Pendiente de programar"
+  "estado": "Programado en Buffer el 2026-12-25: story 13:00 (id Buffer 6b2e35211190b2fe8485fabf) (Santiago), con URL pública en create_post (upload_asset falló por permisos del conector, ver nota). Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  }
 ]
