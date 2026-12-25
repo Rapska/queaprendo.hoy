@@ -1,0 +1,85 @@
+{
+ "id": "newton-dos-fechas",
+ "caption": "¿Newton cumple hoy… o el 4 de enero? 🍎 Hoy, 25 de diciembre, se cumplen 384 años de su nacimiento en 1642, según el calendario que usaba Inglaterra. Con el calendario de hoy, la fecha es el 4 de enero de 1643. Desliza para ver por qué conviven las dos. Cuéntame: ¿sabías que Inglaterra «borró» 11 días en 1752? Guárdalo y compártelo con alguien curioso.\n\n#historia #ciencia #newton #calendario #curiosidades",
+ "carousel": [
+  {
+   "kind": "cover",
+   "tag": "Historia · Ciencia",
+   "title": "Newton tiene {a|dos} cumpleaños",
+   "text": "Navidad de 1642… o 4 de enero de 1643. Ambas son correctas."
+  },
+  {
+   "kind": "statement",
+   "tag": "Hoy, 25 de diciembre",
+   "title": "Nació en {a|Navidad}",
+   "text": "Isaac Newton nació el 25 de diciembre de 1642, según el calendario que usaba Inglaterra en esa época."
+  },
+  {
+   "kind": "stat",
+   "tag": "El desfase",
+   "number": "10 días",
+   "label": "de diferencia en 1642",
+   "text": "Inglaterra usaba el calendario juliano; buena parte de Europa ya usaba el gregoriano."
+  },
+  {
+   "kind": "statement",
+   "tag": "¿Por qué?",
+   "title": "El calendario se {a|atrasaba}",
+   "text": "El juliano medía el año algo más largo que el año solar. Con los siglos se desfasó de las estaciones; el gregoriano lo corrigió en 1582."
+  },
+  {
+   "kind": "rows",
+   "tag": "La misma jornada",
+   "title": "Dos calendarios, {a|un día}",
+   "rows": [
+    {
+     "left": "Juliano (Inglaterra)",
+     "mid": "",
+     "right": "25 dic",
+     "unit": "1642"
+    },
+    {
+     "left": "Gregoriano",
+     "mid": "",
+     "right": "4 ene",
+     "unit": "1643"
+    }
+   ]
+  },
+  {
+   "kind": "statement",
+   "tag": "Inglaterra se pone al día",
+   "title": "En 1752 se {a|borraron} 11 días",
+   "text": "Una ley británica decidió que al 2 de septiembre de 1752 le siguiera el 14 de septiembre, y fijó el 1 de enero como inicio del año."
+  },
+  {
+   "kind": "bullets",
+   "tag": "Ojo con esto",
+   "title": "Matices que {a|importan}",
+   "items": [
+    "{b|Ambas fechas son correctas:} cada una usa un calendario distinto.",
+    "{b|Es el mismo día:} Newton no «cumple» en otro momento.",
+    "{b|Antes de 1752} los historiadores suelen anotar las dos fechas."
+   ],
+   "note": "El desfase era de 10 días en 1642 y de 11 en 1752."
+  },
+  {
+   "kind": "book",
+   "tag": "Para seguir aprendiendo",
+   "title": "Isaac Newton",
+   "author": "James Gleick · 2003",
+   "desc": "Biografía legible que recorre su vida, de su nacimiento en 1642 a su funeral de Estado en 1727.",
+   "cta": "Guárdalo y compártelo con alguien curioso."
+  }
+ ],
+ "stories": [
+  {
+   "kind": "story_cta",
+   "tag": "Hoy, 25 de diciembre",
+   "title": "Un cumpleaños, {a|dos} fechas",
+   "author": "Isaac Newton · 1642",
+   "desc": "Nació en Navidad… y también un 4 de enero.",
+   "cta": "Míralo en el feed."
+  }
+ ]
+}

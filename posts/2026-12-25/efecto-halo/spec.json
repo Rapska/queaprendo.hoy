@@ -1,0 +1,62 @@
+{
+ "id": "efecto-halo",
+ "caption": "¿Una persona simpática te parece también más competente? 🤔 Eso tiene nombre: efecto halo, una buena impresión que «ilumina» todo lo demás. Desliza para ver el experimento del profesor belga y cómo se bautizó este sesgo en 1920. Cuéntame: ¿cuándo te dejaste llevar por una primera impresión? Guárdalo y compártelo con alguien curioso.\n\n#psicologia #efectohalo #sesgos #mente #aprender",
+ "carousel": [
+  {
+   "kind": "cover",
+   "tag": "Psicología",
+   "title": "El {a|halo} que nos engaña",
+   "text": "Una buena impresión hace que veamos mejor todo lo demás."
+  },
+  {
+   "kind": "statement",
+   "tag": "La idea",
+   "title": "Una impresión, {a|muchos} juicios",
+   "text": "El efecto halo es la tendencia a que la impresión general de alguien influya en cómo juzgamos cada uno de sus rasgos."
+  },
+  {
+   "kind": "statement",
+   "tag": "Origen · 1920",
+   "title": "Thorndike notó algo {a|raro}",
+   "text": "Al estudiar las evaluaciones que oficiales hacían de cadetes de aviación, vio rasgos distintos demasiado correlacionados. Le puso nombre: halo."
+  },
+  {
+   "kind": "statement",
+   "tag": "Experimento · 1977",
+   "title": "Un profesor, {a|dos} versiones",
+   "text": "Nisbett y Wilson mostraron a 118 estudiantes de Michigan al mismo instructor belga: amable en un video y distante en el otro."
+  },
+  {
+   "kind": "statement",
+   "tag": "El resultado",
+   "title": "Cambió hasta su {a|acento}",
+   "text": "Con la versión amable, su apariencia y gestos parecieron agradables. Con la fría, irritantes. Era la misma persona."
+  },
+  {
+   "kind": "statement",
+   "tag": "Lo más curioso",
+   "title": "Casi nadie lo {a|notó}",
+   "text": "La mayoría negó que su simpatía influyera en esos juicios. Para los autores, el sesgo actuaba sin que se dieran cuenta."
+  },
+  {
+   "kind": "bullets",
+   "tag": "Ojo con esto",
+   "title": "Matices que {a|importan}",
+   "items": [
+    "{b|Funciona al revés:} una mala impresión también contagia (efecto «cuernos»).",
+    "{b|Es un experimento de laboratorio:} ayuda a entender el sesgo, no a predecir a alguien.",
+    "{b|Un truco útil:} evaluar cada rasgo por separado, con evidencia."
+   ],
+   "note": "Es un sesgo frecuente, no una regla fija."
+  },
+  {
+   "kind": "book",
+   "tag": "Para seguir aprendiendo",
+   "title": "Pensar rápido, pensar despacio",
+   "author": "Daniel Kahneman · 2011",
+   "desc": "Recorrido por los atajos de la mente y sus sesgos; el efecto halo aparece como ejemplo. Edición en español: Debate.",
+   "cta": "Guárdalo y compártelo con alguien curioso."
+  }
+ ],
+ "stories": []
+}

@@ -1257,5 +1257,56 @@
   "categoria": "historia / espacio",
   "ruta": "posts/2026-12-24/apolo-8-salida-tierra/story-1.jpg",
   "estado": "Programado en Buffer el 2026-12-24: story 13:00 (id Buffer 6b2ce4ef2880381f1948c8ea) (Santiago), con URL pública en create_post. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
+ },
+ {
+  "fecha": "2026-12-25",
+  "id": "newton-dos-fechas",
+  "tipo": "carrusel",
+  "tema": "Isaac Newton nació el 25-dic-1642 (calendario juliano) = 4-ene-1643 (gregoriano): desfase de 10 días en 1642; Inglaterra adopta el gregoriano en 1752 (se omiten 11 días)",
+  "categoria": "historia / ciencia",
+  "libro_recomendado": "Isaac Newton — James Gleick (Pantheon, 2003; Vintage 2004)",
+  "fuentes": [
+   "https://www.lindahall.org/isaac-newton/",
+   "https://earthsky.org/human-world/this-date-in-science-isaac-newtons-birthday",
+   "https://www.johndcook.com/blog/2025/12/23/when-was-newton-born/",
+   "https://mathpages.com/home/kmath121/kmath121.htm",
+   "https://www.legislation.gov.uk/apgb/Geo2/24/23/section/1.",
+   "https://ebsco.com/research-starters/history/britain-employs-gregorian-calendar",
+   "https://penguinrandomhouse.com/books/isbn/9781400032952",
+   "https://kirkusreviews.com/book-reviews/james-gleick/isaac-newton-2"
+  ],
+  "nota": "Verificado 2026-12-25 (copias en caché vía WebFetch). Fechas dual 25-dic-1642 / 4-ene-1643: Linda Hall, EarthSky, John D. Cook, MathPages. Desfase 10 días en 1642: John D. Cook, EarthSky, Linda Hall. 1752: 2-sep seguido de 14-sep, 11 días omitidos, 1-ene inicio de año: Calendar (New Style) Act 1750 en legislation.gov.uk y EBSCO. Reforma gregoriana 1582 y deriva del año juliano (año medio algo más largo que el solar): EBSCO. «Buena parte de Europa ya usaba el gregoriano»: EarthSky/Linda Hall (continente). El desfase de 11 días en 1752 viene de la omisión de 11 días de la ley (EBSCO + legislación). Libro: PRH (Vintage 2004) y Kirkus (Pantheon, 16-may-2003); vida 1642–1727 y Principia 1687 (Kirkus, Linda Hall). 384 años = 2026−1642.",
+  "ruta": "posts/2026-12-25/newton-dos-fechas",
+  "estado": "Pendiente de programar"
+ },
+ {
+  "fecha": "2026-12-25",
+  "id": "efecto-halo",
+  "tipo": "carrusel",
+  "tema": "El efecto halo: Thorndike (1920, cadetes de aviación) y el experimento de Nisbett y Wilson (1977, instructor belga cálido vs. frío, 118 estudiantes)",
+  "categoria": "psicología",
+  "libro_recomendado": "Pensar rápido, pensar despacio (Thinking, Fast and Slow) — Daniel Kahneman (Farrar, Straus and Giroux, 2011; edición en español: Debate, 2012)",
+  "fuentes": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11614318/",
+   "https://ebsco.com/research-starters/psychology/halo-effect",
+   "https://www.Gwern.net/doc/psychology/personality/1920-thorndike.pdf",
+   "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/92158/TheHaloEffect.pdf?sequence=1",
+   "https://dc2.philarchive.org/rec/NISTHE-2",
+   "https://cdn.penguin.co.uk/dam-assets/books/9780141033570/9780141033570-sample.pdf",
+   "https://news.gallup.com/businessjournal/153062/truth-think.aspx",
+   "https://search.worldcat.org/es/title/pensar-rapido-pensar-despacio/oclc/798648541"
+  ],
+  "nota": "Verificado 2026-12-25 (copias en caché vía WebFetch). Thorndike (1920), J. Applied Psychology 4(1), 25–29: correlaciones «demasiado altas y demasiado parejas» en evaluaciones de oficiales sobre cadetes de aviación (PMC, Gwern, EBSCO); se le atribuye el nombre «halo» (PMC; Nisbett y Wilson). Nisbett y Wilson (1977), JPSP 35(4), 250–256: 118 estudiantes de Michigan, mismo instructor belga con acento, versión cálida vs. fría; apariencia/gestos agradables vs. irritantes; la mayoría negó la influencia, los autores lo interpretan como falta de conciencia (Deep Blue + PhilArchive). Efecto «cuernos»/«diablo»: PMC. Evaluar cada rasgo por separado: Thorndike (Gwern). Kahneman: FSG 2011 (Gallup, Penguin), menciona el efecto halo en la introducción (muestra Penguin); español Debate 2012 (WorldCat). Frases de matiz «experimento de laboratorio…» son aclaración editorial, sin cifras.",
+  "ruta": "posts/2026-12-25/efecto-halo",
+  "estado": "Pendiente de programar"
+ },
+ {
+  "fecha": "2026-12-25",
+  "id": "story-newton-dos-fechas",
+  "tipo": "story",
+  "tema": "Story que apunta al carrusel de Newton y sus dos fechas de nacimiento",
+  "categoria": "historia / ciencia",
+  "ruta": "posts/2026-12-25/newton-dos-fechas/story-1.jpg",
+  "estado": "Pendiente de programar"
  }
 ]
