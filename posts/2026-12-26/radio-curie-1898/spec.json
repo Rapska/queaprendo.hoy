@@ -1,0 +1,63 @@
+{
+ "id": "radio-curie-1898",
+ "caption": "Un hallazgo anunciado hace 128 años… y sus cuadernos siguen contaminados ☢️ Un 26 de diciembre de 1898, los Curie y Gustave Bémont presentaron el radio ante la Academia de Ciencias de Francia. Desliza para ver cómo llegaron a él y por qué hoy esos cuadernos se consultan con protocolo estricto. Cuéntame: ¿conocías esta historia? Guárdalo y compártelo con alguien curioso.\n\n#ciencia #mariecurie #radio #historia #curiosidades",
+ "carousel": [
+  {
+   "kind": "cover",
+   "tag": "Ciencia",
+   "title": "Un nuevo elemento llamado {a|radio}",
+   "text": "El 26 de diciembre de 1898, los Curie y Gustave Bémont lo presentaron ante la Academia de Ciencias de Francia."
+  },
+  {
+   "kind": "statement",
+   "tag": "La pista",
+   "title": "Algo era más {a|radiactivo} que el uranio",
+   "text": "Marie Curie midió pecblenda y vio que emitía más radiación que el uranio puro. Debía haber algo más escondido."
+  },
+  {
+   "kind": "statement",
+   "tag": "Julio de 1898",
+   "title": "Primero llegó el {a|polonio}",
+   "text": "El primer elemento nuevo recibió ese nombre en honor a Polonia, la patria de Marie Curie."
+  },
+  {
+   "kind": "statement",
+   "tag": "26 de diciembre",
+   "title": "El segundo fue el {a|radio}",
+   "text": "Su nombre viene del latín «radius», rayo. Se estimó su radiactividad en unas 900 veces la del uranio."
+  },
+  {
+   "kind": "stat",
+   "tag": "1902",
+   "number": "0,1",
+   "label": "gramos de radio puro",
+   "text": "Tras procesar varias toneladas de pecblenda, lograron aislar un decigramo de radio puro en 1902."
+  },
+  {
+   "kind": "statement",
+   "tag": "Reconocimiento",
+   "title": "Dos premios {a|Nobel}",
+   "text": "En 1903 Marie compartió el de Física con Pierre Curie y Henri Becquerel. En 1911 recibió sola el de Química."
+  },
+  {
+   "kind": "bullets",
+   "tag": "Ojo con esto",
+   "title": "Matices que {a|importan}",
+   "items": [
+    "{b|Entonces se sabía poco:} Marie manipuló material radiactivo sin las protecciones de hoy.",
+    "{b|Sus cuadernos siguen contaminados:} la BnF los consulta solo con protocolo estricto.",
+    "{b|Verlos en vitrina es seguro:} la BnF midió que no suman radiación apreciable."
+   ],
+   "note": "La radiactividad se maneja con medidas de protección."
+  },
+  {
+   "kind": "book",
+   "tag": "Para seguir aprendiendo",
+   "title": "Madame Curie",
+   "author": "Ève Curie · 1937",
+   "desc": "Biografía de Marie Curie escrita por su hija. Se publicó en varios países en 1937.",
+   "cta": "Guárdalo y compártelo con alguien curioso."
+  }
+ ],
+ "stories": []
+}

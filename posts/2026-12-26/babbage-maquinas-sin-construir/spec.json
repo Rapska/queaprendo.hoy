@@ -1,0 +1,21 @@
+{
+ "id": "babbage-maquinas-sin-construir",
+ "caption": "Diseñó máquinas de engranajes que casi nadie construyó en su vida ⚙️ Hoy, 26 de diciembre, se cumplen 235 años del nacimiento de Charles Babbage. Desliza para ver qué planeó, qué papel tuvo Ada Lovelace y cómo una de sus máquinas se construyó en el siglo XX. Cuéntame: ¿qué proyecto tuyo lleva años esperando? Guárdalo y compártelo con alguien curioso.\n\n#informatica #historia #babbage #tecnologia #curiosidades",
+ "carousel": [
+  {"kind": "cover", "tag": "Informática", "title": "La {a|computadora} que nunca se construyó", "text": "Hoy se cumplen 235 años del nacimiento de Charles Babbage, que diseñó máquinas de cálculo adelantadas a su época."},
+  {"kind": "statement", "tag": "El problema", "title": "Tablas llenas de {a|errores}", "text": "Las tablas matemáticas se calculaban a mano y traían fallas. Babbage imaginó una máquina que las calculara sola."},
+  {"kind": "statement", "tag": "Máquina diferencial", "title": "Un proyecto que {a|se estancó}", "text": "El gobierno británico financió su primera gran máquina, pero el proyecto se detuvo y el apoyo se retiró. No se terminó en vida de Babbage."},
+  {"kind": "statement", "tag": "Máquina analítica", "title": "Tarjetas perforadas y {a|memoria}", "text": "Su siguiente diseño leería instrucciones en tarjetas perforadas, con un «molino» que calculaba y un «almacén» para guardar números."},
+  {"kind": "statement", "tag": "1843", "title": "Ada Lovelace y la {a|Nota G}", "text": "Ada Lovelace tradujo un artículo sobre la máquina y añadió notas más largas que el original. La Nota G muestra cómo calcular números de Bernoulli."},
+  {"kind": "stat", "tag": "Siglo XX", "number": "8.000", "label": "piezas, más o menos", "text": "Con planos de 1847-49, el Museo de la Ciencia de Londres construyó la Máquina Diferencial n.º 2: calculadora en 1991, impresora en 2002."},
+  {"kind": "bullets", "tag": "Ojo con esto", "title": "Matices que {a|importan}", "items": [
+   "{b|La analítica nunca se construyó:} solo existió en planos y dibujos.",
+   "{b|«Primer programa» se discute:} algunos historiadores ven la Nota G como una traza de ejecución.",
+   "{b|Babbage murió en 1871:} no vio construida su Máquina Diferencial n.º 2."
+  ], "note": "Eran máquinas mecánicas, no electrónicas."},
+  {"kind": "book", "tag": "Para seguir aprendiendo", "title": "The Cogwheel Brain", "author": "Doron Swade · 2001", "desc": "Biografía de Babbage y de su empeño por construir sus máquinas. Swade dirigió la construcción en el Museo de la Ciencia. Edición en inglés.", "cta": "Guárdalo y compártelo con alguien curioso."}
+ ],
+ "stories": [
+  {"kind": "story_cta", "tag": "Hoy, 26 de diciembre", "title": "Planos que esperaron {a|más de un siglo}", "author": "Charles Babbage · 1791", "desc": "Nació hace 235 años y diseñó máquinas de cálculo.", "cta": "Míralo en el feed."}
+ ]
+}
