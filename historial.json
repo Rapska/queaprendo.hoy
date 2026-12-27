@@ -1364,5 +1364,54 @@
   "categoria": "informática / historia",
   "ruta": "posts/2026-12-26/babbage-maquinas-sin-construir/story-1.jpg",
   "estado": "Subido al repo el 2026-12-26 y guardado en Buffer como BORRADOR (id 6b2f85c56a8dfd2bf725f299), sin programar: todos los carruseles desde el 15-dic fallaron con «Instagram flagged this post as potential spam» y no se insistió. Pendiente de decisión de Pietro (horarios previstos: carrusel Babbage 09:00, story 13:00, carrusel radio 20:00). Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
+ },
+ {
+  "fecha": "2026-12-27",
+  "id": "darwin-beagle-1831",
+  "tipo": "carrusel",
+  "tema": "El HMS Beagle zarpa el 27-dic-1831 con Darwin (22 años) a bordo: plan de 2 años, casi 5 reales (regreso a Falmouth 2-oct-1836), Galápagos en sept. de 1835 (~5 semanas), el mito del momento eureka y El origen de las especies (1859)",
+  "categoria": "historia / ciencia",
+  "libro_recomendado": "El viaje del Beagle (Journal of Researches; en español «Diario del viaje de un naturalista alrededor del mundo») — Charles Darwin (1839)",
+  "fuentes": [
+   "https://www.pbs.org/wgbh/evolution/darwin/diary/1831.html",
+   "https://www.smithsonianmag.com/smart-news/on-this-day-in-1831-charles-darwin-embarked-on-a-journey-that-led-to-his-groundbreaking-theory-of-evolution-by-natural-selection-180985740/",
+   "https://www.amnh.org/exhibitions/darwin/trip/five.php",
+   "https://en.wikipedia.org/wiki/Second_voyage_of_HMS_Beagle",
+   "https://wwwe.lib.cam.ac.uk/CUL/exhibitions/Darwin/timeline.html",
+   "https://www.nationalgeographic.com/history/history-magazine/article/darwin-voyage-beagle-first-only-trip-around-world-scientific-revolution",
+   "https://darwin200.christs.cam.ac.uk/galapagos",
+   "https://www.scientificamerican.com/article/its-dogged-as-does-it/",
+   "https://www.marcialpons.es/libros/diario-del-viaje-de-un-naturalista-alrededor-del-mundo/9788467027181/"
+  ],
+  "nota": "Verificado 2026-12-27 (WebSearch + WebFetch). Salida 27-dic-1831 desde Plymouth: PBS, Smithsonian, AMNH, Cambridge, Wikipedia, NatGeo. Temporales que retrasaron la salida: PBS y Wikipedia (intentos del 10 y 21 dic solo en Wikipedia: no se citan). Objetivo oficial cartografiar la costa sudamericana: NatGeo y AMNH. Darwin 22 años: Smithsonian y Wikipedia; papel informal/acompañante de FitzRoy: PBS, Smithsonian, Wikipedia. Edad de FitzRoy NO se cita (PBS 26 vs Wikipedia 27). Plan de dos años, casi cinco: PBS, AMNH, NatGeo, Wikipedia; regreso a Falmouth 2-oct-1836: AMNH, Cambridge, NatGeo. Galápagos sept. 1835: AMNH, Smithsonian, Wikipedia; ~cinco semanas: NatGeo y Wikipedia (15-sep a 20-oct). Mito: Cambridge (Christ's College) y Sci. Am. (Sulloway: marzo 1837). Origen 1859 y Journal 1839: Cambridge. Libro: Cambridge (1839) y Marcial Pons (título en español). Cifras descartadas por una sola fuente: 1.500 especies, dos tercios en tierra.",
+  "ruta": "posts/2026-12-27/darwin-beagle-1831",
+  "estado": "Subido al repo el 2026-12-27; pendiente de programar en Buffer (carrusel 09:00)."
+ },
+ {
+  "fecha": "2026-12-27",
+  "id": "efecto-nuevo-comienzo",
+  "tipo": "carrusel",
+  "tema": "El efecto de nuevo comienzo (fresh start effect): Dai, Milkman y Riis (Management Science, 2014): búsquedas de «diet» +82% al empezar el año, visitas a un gimnasio universitario, contratos stickK; hipótesis y límites",
+  "categoria": "psicología / productividad (educativo)",
+  "libro_recomendado": "How to Change — Katy Milkman (2021)",
+  "fuentes": [
+   "https://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf",
+   "https://pubsonline.informs.org/doi/fpi/10.1287/mnsc.2014.1901",
+   "https://psychologytoday.com/ie/blog/psyched/201312/why-we-form-new-years-resolutions",
+   "https://knowledge.wharton.upenn.edu/article/need-fresh-start-heres-begin/",
+   "https://magazine.wharton.upenn.edu/issues/spring-summer-2021/katy-milkman-on-the-science-of-change/"
+  ],
+  "nota": "Verificado 2026-12-27 (WebSearch + WebFetch). Tres estudios (Google «diet», gimnasio, stickK) y hitos (semana, mes, año, semestre, cumpleaños, feriados): paper (Wharton PDF), INFORMS, Psychology Today, Wharton Knowledge. +82% búsquedas de «diet» al empezar el año (2004-2012): paper (+82,1%) y Psychology Today (82%). Excepción del cumpleaños 21: paper, Psych. Today, Wharton Knowledge y Wharton Magazine. stickK incluye metas no de salud: paper y Psych. Today. Mecanismos (separarse de errores pasados, mirar el panorama) propuestos y no probados directamente: paper y Psych. Today. Efecto se desvanece (feriados rápido, mes/año más lento): paper y Wharton Knowledge (impulso breve). Muestra de gimnasio: estudiantes de una universidad (Penn): paper y Wharton Knowledge. Libro How to Change (Portfolio, mayo 2021): Wharton Magazine y Penn CHIBE (resultado de búsqueda). No se citaron los porcentajes de éxito de stickK (78% vs 35%, de la empresa, sin verificar) ni el matiz de rutinas que funcionan (una sola fuente). Incluye 'Contenido educativo, no es asesoría'.",
+  "ruta": "posts/2026-12-27/efecto-nuevo-comienzo",
+  "estado": "Subido al repo el 2026-12-27; pendiente de programar en Buffer (carrusel 20:00)."
+ },
+ {
+  "fecha": "2026-12-27",
+  "id": "story-darwin-beagle-1831",
+  "tipo": "story",
+  "tema": "Story que apunta al carrusel del Beagle y Darwin",
+  "categoria": "historia / ciencia",
+  "ruta": "posts/2026-12-27/darwin-beagle-1831/story-1.jpg",
+  "estado": "Subido al repo el 2026-12-27; pendiente de programar en Buffer (story 13:00). Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  }
 ]

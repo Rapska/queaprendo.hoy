@@ -1,0 +1,19 @@
+{
+ "id": "efecto-nuevo-comienzo",
+ "caption": "¿Por qué el 1 de enero parece el momento ideal para empezar algo? 📅 Un estudio de Dai, Milkman y Riis analizó búsquedas en Google, visitas a un gimnasio y contratos de metas, y encontró picos al empezar semanas, meses y años. Desliza para ver qué mostraron y qué límites tiene. Cuéntame: ¿qué te gustaría empezar? Guárdalo y compártelo con alguien curioso.\n\nContenido educativo, no es asesoría.\n\n#psicologia #habitos #productividad #metas #curiosidades",
+ "carousel": [
+  {"kind": "cover", "tag": "Psicología", "title": "El poder de los {a|nuevos comienzos}", "text": "Se acerca el 1 de enero. La investigación muestra por qué ciertas fechas nos dan ganas de empezar algo."},
+  {"kind": "stat", "tag": "Google", "number": "+82%", "label": "búsquedas de «diet»", "text": "En EE. UU., al empezar el año las búsquedas de «diet» subieron 82% (datos de 2004 a 2012)."},
+  {"kind": "statement", "tag": "No solo enero", "title": "Semanas, meses y {a|feriados}", "text": "Las búsquedas también subieron al empezar cada semana, cada mes y el primer día hábil tras un feriado."},
+  {"kind": "statement", "tag": "Gimnasio", "title": "Más visitas tras un {a|hito}", "text": "En un gimnasio universitario, las visitas subieron al empezar semana, mes, año o semestre, y tras un cumpleaños (salvo el 21.º)."},
+  {"kind": "statement", "tag": "Metas", "title": "Más contratos de {a|compromiso}", "text": "En stickK, donde se firman compromisos de metas, hubo más contratos al empezar semanas, meses y años, y no solo de salud."},
+  {"kind": "statement", "tag": "¿Por qué?", "title": "Una hipótesis: {a|borrón y cuenta nueva}", "text": "Los autores proponen que esas fechas nos separan de errores pasados y nos hacen mirar el panorama general. No lo probaron directamente."},
+  {"kind": "bullets", "tag": "Ojo con esto", "title": "Límites del {a|efecto}", "items": [
+   "{b|Es asociación:} se observó en datos; la causa no se probó directamente.",
+   "{b|Se desvanece:} el impulso de un feriado dura poco; el de un año, algo más.",
+   "{b|Muestras acotadas:} datos de EE. UU. y de estudiantes de una universidad."
+  ], "note": "Contenido educativo, no es asesoría."},
+  {"kind": "book", "tag": "Para seguir aprendiendo", "title": "How to Change", "author": "Katy Milkman · 2021", "desc": "De una de las autoras del estudio: la ciencia de cómo lograr cambios. Edición en inglés.", "cta": "Guárdalo y compártelo con alguien curioso."}
+ ],
+ "stories": []
+}
