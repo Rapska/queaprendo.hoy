@@ -1385,7 +1385,7 @@
   ],
   "nota": "Verificado 2026-12-27 (WebSearch + WebFetch). Salida 27-dic-1831 desde Plymouth: PBS, Smithsonian, AMNH, Cambridge, Wikipedia, NatGeo. Temporales que retrasaron la salida: PBS y Wikipedia (intentos del 10 y 21 dic solo en Wikipedia: no se citan). Objetivo oficial cartografiar la costa sudamericana: NatGeo y AMNH. Darwin 22 años: Smithsonian y Wikipedia; papel informal/acompañante de FitzRoy: PBS, Smithsonian, Wikipedia. Edad de FitzRoy NO se cita (PBS 26 vs Wikipedia 27). Plan de dos años, casi cinco: PBS, AMNH, NatGeo, Wikipedia; regreso a Falmouth 2-oct-1836: AMNH, Cambridge, NatGeo. Galápagos sept. 1835: AMNH, Smithsonian, Wikipedia; ~cinco semanas: NatGeo y Wikipedia (15-sep a 20-oct). Mito: Cambridge (Christ's College) y Sci. Am. (Sulloway: marzo 1837). Origen 1859 y Journal 1839: Cambridge. Libro: Cambridge (1839) y Marcial Pons (título en español). Cifras descartadas por una sola fuente: 1.500 especies, dos tercios en tierra.",
   "ruta": "posts/2026-12-27/darwin-beagle-1831",
-  "estado": "Subido al repo el 2026-12-27; pendiente de programar en Buffer (carrusel 09:00)."
+  "estado": "Programado en Buffer el 2026-12-27: carrusel 09:00 (id Buffer 6b30d98d7ef1858d8505d490) (Santiago), con URL pública en create_post. Aviso: los carruseles del 15 al 25-dic fallaron al publicarse con «Instagram flagged this post as potential spam»; revisar si este sale. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  },
  {
   "fecha": "2026-12-27",
@@ -1403,7 +1403,7 @@
   ],
   "nota": "Verificado 2026-12-27 (WebSearch + WebFetch). Tres estudios (Google «diet», gimnasio, stickK) y hitos (semana, mes, año, semestre, cumpleaños, feriados): paper (Wharton PDF), INFORMS, Psychology Today, Wharton Knowledge. +82% búsquedas de «diet» al empezar el año (2004-2012): paper (+82,1%) y Psychology Today (82%). Excepción del cumpleaños 21: paper, Psych. Today, Wharton Knowledge y Wharton Magazine. stickK incluye metas no de salud: paper y Psych. Today. Mecanismos (separarse de errores pasados, mirar el panorama) propuestos y no probados directamente: paper y Psych. Today. Efecto se desvanece (feriados rápido, mes/año más lento): paper y Wharton Knowledge (impulso breve). Muestra de gimnasio: estudiantes de una universidad (Penn): paper y Wharton Knowledge. Libro How to Change (Portfolio, mayo 2021): Wharton Magazine y Penn CHIBE (resultado de búsqueda). No se citaron los porcentajes de éxito de stickK (78% vs 35%, de la empresa, sin verificar) ni el matiz de rutinas que funcionan (una sola fuente). Incluye 'Contenido educativo, no es asesoría'.",
   "ruta": "posts/2026-12-27/efecto-nuevo-comienzo",
-  "estado": "Subido al repo el 2026-12-27; pendiente de programar en Buffer (carrusel 20:00)."
+  "estado": "Programado en Buffer el 2026-12-27: carrusel 20:00 (id Buffer 6b30d98dd0309689436f7831) (Santiago), con URL pública en create_post. Aviso: los carruseles del 15 al 25-dic fallaron al publicarse con «Instagram flagged this post as potential spam»; revisar si este sale. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  },
  {
   "fecha": "2026-12-27",
@@ -1412,6 +1412,6 @@
   "tema": "Story que apunta al carrusel del Beagle y Darwin",
   "categoria": "historia / ciencia",
   "ruta": "posts/2026-12-27/darwin-beagle-1831/story-1.jpg",
-  "estado": "Subido al repo el 2026-12-27; pendiente de programar en Buffer (story 13:00). Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
+  "estado": "Programado en Buffer el 2026-12-27: story 13:00 (id Buffer 6b30d97ae1a66c0620aea58b) (Santiago), con URL pública en create_post. Aviso: los carruseles del 15 al 25-dic fallaron al publicarse con «Instagram flagged this post as potential spam»; revisar si este sale. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  }
 ]
