@@ -1,0 +1,21 @@
+{
+ "id": "lumiere-1895",
+ "caption": "¿Sabes cuándo el cine empezó a cobrar entrada? 🎬 El 28 de diciembre de 1895, en un sótano de París, los hermanos Lumière hicieron su primera función de pago. Desliza para ver qué se proyectó, qué NO fue primicia y qué parte de la historia es leyenda. Cuéntame: ¿cuál fue la última película que viste en una sala? Guárdalo y compártelo con alguien curioso.\n\n#historia #cine #curiosidades #lumiere #aprendehoy",
+ "carousel": [
+  {"kind": "cover", "tag": "Historia", "title": "El día que el cine empezó a {a|cobrar}", "text": "28 de diciembre de 1895: una función de pago en un sótano de París."},
+  {"kind": "stat", "tag": "El precio", "number": "1", "label": "franco la entrada", "text": "La sala era el Salón Indien, en el sótano del Grand Café, en el Boulevard des Capucines."},
+  {"kind": "stat", "tag": "El programa", "number": "10", "label": "películas muy cortas", "text": "Cada una duraba menos de un minuto. Una mostraba a obreros saliendo de la fábrica Lumière."},
+  {"kind": "statement", "tag": "El invento", "title": "Una máquina, {a|tres} funciones", "text": "El cinematógrafo servía de cámara, copiadora y proyector. Se accionaba a manivela y no necesitaba electricidad."},
+  {"kind": "statement", "tag": "Ojo con esto", "title": "No fue la {a|primera} proyección", "text": "Los Lumière ya habían mostrado su invento en marzo de 1895, y los Latham cobraban funciones en Nueva York desde mayo."},
+  {"kind": "statement", "tag": "Lo que sí cambió", "title": "Fue el inicio del {a|negocio}", "text": "Semanas después se vendían entre 2.000 y 2.500 entradas al día, según relatos posteriores."},
+  {"kind": "bullets", "tag": "Matices", "title": "Historia vs. {a|leyenda}", "items": [
+   "{b|El tren:} no hay registros de que el público huyera de la película.",
+   "{b|Relatos tardíos:} varios detalles vienen de textos escritos después.",
+   "{b|Cifras:} el número de asistentes cambia según la fuente."
+  ], "note": "Basado en museos y estudios de historia del cine."},
+  {"kind": "book", "tag": "Para seguir aprendiendo", "title": "¡Lumière! Comienza la aventura", "author": "Thierry Frémaux · 2016", "desc": "Documental de 90 minutos con películas de los hermanos Lumière restauradas.", "cta": "Guárdalo y compártelo con alguien curioso."}
+ ],
+ "stories": [
+  {"kind": "story_cta", "tag": "Hoy, 28 de diciembre", "title": "El cine empezó a cobrar por {a|1 franco}", "author": "París · 1895", "desc": "Diez películas, un sótano y una máquina a manivela.", "cta": "Míralo en el feed."}
+ ]
+}

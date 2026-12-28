@@ -1413,5 +1413,55 @@
   "categoria": "historia / ciencia",
   "ruta": "posts/2026-12-27/darwin-beagle-1831/story-1.jpg",
   "estado": "Programado en Buffer el 2026-12-27: story 13:00 (id Buffer 6b30d97ae1a66c0620aea58b) (Santiago), con URL pública en create_post. Aviso: los carruseles del 15 al 25-dic fallaron al publicarse con «Instagram flagged this post as potential spam»; revisar si este sale. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
+ },
+ {
+  "fecha": "2026-12-28",
+  "id": "lumiere-1895",
+  "tipo": "carrusel",
+  "tema": "Primera función de pago de los Lumière (28-dic-1895, Salón Indien del Grand Café, París): 1 franco, diez películas cortas, cinematógrafo; no fue la primera proyección; leyenda del tren sin registros",
+  "categoria": "historia / cine",
+  "libro_recomendado": "¡Lumière! Comienza la aventura — Thierry Frémaux (documental, 2016, 90 min)",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Salon_Indien_du_Grand_Caf%C3%A9",
+   "https://www.guinnessworldrecords.com/world-records/first-cinema-in-operation",
+   "https://www.history.com/this-day-in-history/december-28/first-commercial-movie-screened",
+   "https://entertainment.inquirer.net/400315/first-public-cinema-screening-in-france-held-125-years-ago/amp",
+   "https://blog.scienceandmediamuseum.org.uk/the-lumiere-brothers-pioneers-of-cinema-and-colour-photography",
+   "https://atlasobscura.com/articles/did-a-silent-film-about-a-train-really-cause-audiences-to-stampede",
+   "https://en.wikipedia.org/wiki/L%27Arriv%C3%A9e_d%27un_train_en_gare_de_La_Ciotat",
+   "https://www.unifrance.org/film/42583/lumiere-l-aventure-commence",
+   "https://cineuropa.org/film/318161"
+  ],
+  "nota": "Verificado 2026-12-28 (WebSearch + WebFetch). Fecha y sala (sótano/Salón Indien, antigua sala de billar, Grand Café, Bd des Capucines): Wikipedia, Guinness, Science and Media Museum, History.com. Entrada de 1 franco: Guinness, Inquirer (AFP), Science and Media Museum. Diez películas de menos de 50 s (38-49 s) incl. salida de obreros de la fábrica: Wikipedia, Inquirer. Cinematógrafo = cámara, copiadora y proyector, sin electricidad: Science and Media Museum; a manivela: Wikipedia; NatGeo habla de grabar, revelar y proyectar. No fue la primera proyección: Lumière en marzo 1895 (Wikipedia, History.com) y Latham en Nueva York desde 20-may-1895 (Wikipedia, Science and Media Museum). 2.000-2.500 entradas diarias semanas después (Inquirer) / hasta 2.500 francos al día (Science and Media Museum); detalles de fuentes secundarias (Coissac 1925), por eso se rotula «según relatos posteriores». Leyenda del tren sin registros de pánico: Atlas Obscura (Loiperdinger) y Wikipedia (Loiperdinger, Bottomore). Se OMITIÓ el número de asistentes porque Guinness da 35 y otras fuentes difieren, y se omitió si L'Arrivée d'un train estaba en el programa (Guinness dice que sí; Wikipedia, que no) y la cita de Louis Lumière sobre el cine «sin futuro» (atribución dudosa). Documental ¡Lumière! Comienza la aventura (Thierry Frémaux, 2016, 90 min): UniFrance y Cineuropa; título en español según Filmin (resultado de búsqueda).",
+  "ruta": "posts/2026-12-28/lumiere-1895",
+  "estado": "Pendiente de programar en Buffer (2026-12-28)."
+ },
+ {
+  "fecha": "2026-12-28",
+  "id": "wason-2-4-6",
+  "tipo": "carrusel",
+  "tema": "La tarea 2-4-6 de Peter Wason (1960): hipótesis demasiado estrechas, 6 de 29 aciertan a la primera (~21%); matices de Klayman y Ha (1987) y del planteamiento de la tarea",
+  "categoria": "psicología",
+  "libro_recomendado": "Pensar rápido, pensar despacio — Daniel Kahneman (2011)",
+  "fuentes": [
+   "https://bear.warrington.ufl.edu/brenner/mar7588/Papers/wason-qjep1960.pdf",
+   "https://en.wikipedia.org/wiki/Peter_Cathcart_Wason",
+   "https://pages.ucsd.edu/~mckenzie/KlaymanHaPsychReview1987.pdf",
+   "https://escholarship.org/content/qt2p36c3wj/qt2p36c3wj_noSplash_a229c4c36ea94849ad4239aaf032444a.pdf",
+   "https://learninglink.oup.com/access/content/arcapalooza/master-poc-discovery-lab-the-2-4-6-task-result-page",
+   "https://www.penguinrandomhouse.com/books/240541/pensar-rapido-pensar-despacio--thinking-fast-and-slow-by-daniel-kahneman/"
+  ],
+  "nota": "Verificado 2026-12-28 (WebSearch + WebFetch). Artículo original: Wason (1960), Quarterly Journal of Experimental Psychology 12(3):129-140 (PDF del artículo y Wikipedia). 29 estudiantes; 6 anunciaron la regla correcta en el primer intento (PDF del artículo); «solo 21%» confirmado por Van der Henst, Rossi y Schroyens (escholarship). Regla: tres números en orden creciente (artículo, Wikipedia, OUP, Van der Henst et al.). Ejemplo de hipótesis «pares ascendentes»/«+2» y pruebas solo positivas: OUP, Klayman y Ha. Matiz: Klayman y Ha (1987, Psychological Review 94(2):211-228) — probar casos que encajan es una heurística razonable salvo si la hipótesis es más estrecha que la regla real; Van der Henst et al. atribuyen parte del fallo a cómo se comunica la tarea. Libro: Kahneman, Thinking, Fast and Slow (2011); edición en español Pensar rápido, pensar despacio (Penguin Random House / WorldCat). El año 2011 del original proviene de conocimiento previo; no se afirma que el libro trate la tarea 2-4-6. Ejemplos numéricos (8-10-12, 1-2-3, 5-90-700) son ilustrativos.",
+  "ruta": "posts/2026-12-28/wason-2-4-6",
+  "estado": "Pendiente de programar en Buffer (2026-12-28)."
+ },
+ {
+  "fecha": "2026-12-28",
+  "id": "story-lumiere-1895",
+  "tipo": "story",
+  "tema": "Story que apunta al carrusel de la primera función de pago de los Lumière",
+  "categoria": "historia / cine",
+  "ruta": "posts/2026-12-28/lumiere-1895/story-1.jpg",
+  "estado": "Pendiente de programar en Buffer (2026-12-28)."
  }
 ]

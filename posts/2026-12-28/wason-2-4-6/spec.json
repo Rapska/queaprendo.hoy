@@ -1,0 +1,19 @@
+{
+ "id": "wason-2-4-6",
+ "caption": "¿Cómo descubrirías una regla oculta con solo tres números? 🔢 En 1960 el psicólogo Peter Wason propuso un reto mínimo y casi todos cayeron en la misma trampa. Desliza para probarlo, ver qué pasó en el estudio original y qué matices tiene hablar de «sesgo de confirmación». Cuéntame: ¿qué regla habías imaginado tú? Guárdalo y compártelo con alguien curioso.\n\n#psicologia #sesgos #pensamientocritico #curiosidades #aprendehoy",
+ "carousel": [
+  {"kind": "cover", "tag": "Psicología", "title": "Un juego de {a|tres números} que engaña a casi todos", "text": "El experimento 2-4-6 de Peter Wason, 1960."},
+  {"kind": "statement", "tag": "El reto", "title": "Descubre la {a|regla} oculta", "text": "Te dicen que 2-4-6 cumple una regla. Propones otros tríos y te responden solo «sí» o «no». ¿Cuál es la regla?"},
+  {"kind": "statement", "tag": "Lo habitual", "title": "Piensas «{a|suma 2}»", "text": "Entonces pruebas 8-10-12 y 20-22-24. Todos dan «sí». Te sientes seguro, pero no has puesto a prueba tu idea."},
+  {"kind": "statement", "tag": "La regla real", "title": "Cualquier trío {a|creciente}", "text": "Valen 1-2-3 y 5-90-700. Tu idea era más estrecha que la verdadera, y los «sí» nunca la iban a desmentir."},
+  {"kind": "stat", "tag": "El estudio original", "number": "6/29", "label": "acertó a la primera", "text": "De 29 estudiantes, 6 anunciaron la regla correcta en su primer intento: cerca del 21%."},
+  {"kind": "statement", "tag": "La salida", "title": "Prueba lo que podría {a|fallar}", "text": "Si crees que es «suma 2», prueba 1-2-3. Un «sí» inesperado te muestra que tu hipótesis era demasiado corta."},
+  {"kind": "bullets", "tag": "Ojo con esto", "title": "Matices que {a|importan}", "items": [
+   "{b|Probar lo que encaja} suele ser razonable; falla si tu idea es más estrecha.",
+   "{b|El planteamiento} de la tarea también influye en los errores.",
+   "{b|Es un laboratorio:} números, no la vida real."
+  ], "note": "Basado en el artículo de Wason (1960) y en estudios posteriores."},
+  {"kind": "book", "tag": "Para seguir aprendiendo", "title": "Pensar rápido, pensar despacio", "author": "Daniel Kahneman · 2011", "desc": "Un recorrido por los atajos mentales y los sesgos con los que razonamos sin darnos cuenta.", "cta": "Guárdalo y compártelo con alguien curioso."}
+ ],
+ "stories": []
+}
