@@ -1488,7 +1488,7 @@
    "https://kirkusreviews.com/book-reviews/dava-sobel/longitude/print"
   ],
   "nota": "Verificado 2026-12-30 (WebSearch + WebFetch; páginas de copia almacenada). 27 segundos intercalares desde 1972, todos positivos, último 31-dic-2016 23:59:60 UTC: NIST, timeanddate, Wikipedia, phys.org, Euronews. Propósito (mantener UT1-UTC dentro de 0,9 s; rotación terrestre algo más lenta que los relojes atómicos): NIST, timeanddate, phys.org. Resolución 4 de 2022 (aumentar el máximo UT1-UTC en o antes de 2035): BIPM, phys.org, Wikipedia. Resolución 5 de 2026 (28.ª CGPM, Versailles, 13-15 oct; votación 15-oct; UTC continuo efectivo 20-may-2027; máximo |UT1-UTC| = 3.600 s): lilting.ch, Euronews (fecha y 3.600 s/una hora), Wikipedia, borrador C del BIPM; la página BIPM cgpm-2026 lista la Resolución 5 pero no declara su adopción (la adopción se apoya en lilting.ch, Euronews y Wikipedia). Día más corto 29-jun-2022, 1,59 ms más corto que 86.400 s, el más corto desde que hay mediciones con relojes atómicos (1960; hubo días más cortos en 1930 y 1870): NASA GSFC y NPR (timeanddate: récord de la era atómica en junio de 2022). Posibilidad de un segundo negativo por aceleración terrestre: Euronews, timeanddate, borrador BIPM. Nunca se ha restado un segundo: NPR, Wikipedia, timeanddate. Sin segundo intercalar a fin de 2026: Wikipedia (tabla) y lilting.ch (Boletín C 72 del IERS); no se pudo abrir el boletín del IERS directamente. Matiz incluido en el carrusel: la resolución fija el límite de 1 h pero no detalla el ajuste futuro (lilting.ch y borrador BIPM). Se OMITIÓ 'leap hour', 2035 para radiodifusión y duración de la continuidad (varias fuentes difieren: siglos/milenios). Libro: Publishers Weekly y Kirkus confirman título, autora, editorial y año; no se confirmó edición en español, por eso se usa el título original.",
-  "estado": "Pendiente de programar en Buffer (se actualiza tras la programación)."
+  "estado": "Programado en Buffer el 2026-12-30: carrusel 09:00 Santiago (id Buffer 6b34ce2e131484acae6d57bf), imágenes con URL pública del repo. Aviso: los carruseles del 15 al 28-dic fallaron en Buffer con «Instagram flagged this post as potential spam» y luego aparecen como enviados por otra vía (via network); revisar si estos salen. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  },
  {
   "fecha": "2026-12-30",
@@ -1506,7 +1506,7 @@
    "https://openlibrary.org/books/OL30941750M/Hábitos_atómicos"
   ],
   "nota": "Verificado 2026-12-30 (WebSearch + WebFetch). Definición «si X, entonces Y» (cuándo, dónde, cómo) y atribución a Gollwitzer: Gollwitzer y Oettingen (PDF Konstanz) y NCI. Metaanálisis Gollwitzer y Sheeran (2006), 94 estudios, efecto medio a grande d = 0,65: PDF Konstanz y NCI. Experimento de la gripe (empresa grande de EE. UU.; control 33,1%; plan de fecha y hora ≈ +4 puntos, ~37%; solo fecha no significativo): PMC (Milkman et al., PNAS 2011; sin ajustar 37,1%, +4,0) y NBER (+4,2 ajustado): por eso se dice «cerca de 37%» y «unos 4 puntos». Límites (requiere compromiso con la meta; efecto varía según la persona/meta): PDF Konstanz y NCI. Se OMITIERON por tener una sola fuente: 8.000+ participantes, tamaño de muestra del estudio de la gripe (3.272), planes vagos aportan poco, d = 0,61/0,77, año 1999 de Gollwitzer. Wikipedia no se pudo abrir (permiso). Los ejemplos de planes son ilustrativos y están rotulados así. Libro: Penguin Random House (título, autor, Avery, 16-oct-2018) y Open Library (edición en español Planeta 2019); no se verificó en esta ejecución qué dice el libro sobre intenciones de implementación, por eso la descripción no lo afirma. Incluye 'Contenido educativo, no es asesoría'.",
-  "estado": "Pendiente de programar en Buffer (se actualiza tras la programación)."
+  "estado": "Programado en Buffer el 2026-12-30: carrusel 20:00 Santiago (id Buffer 6b34ce3cf825697b22b0b12e), imágenes con URL pública del repo. Aviso: los carruseles del 15 al 28-dic fallaron en Buffer con «Instagram flagged this post as potential spam» y luego aparecen como enviados por otra vía (via network); revisar si estos salen. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  },
  {
   "fecha": "2026-12-30",
@@ -1515,6 +1515,6 @@
   "tema": "Story que apunta al carrusel del segundo intercalar",
   "categoria": "ciencia / tiempo",
   "ruta": "posts/2026-12-30/segundo-intercalar-2027/story-1.jpg",
-  "estado": "Pendiente de programar en Buffer (se actualiza tras la programación)."
+  "estado": "Programado en Buffer el 2026-12-30: story 13:00 Santiago (id Buffer 6b34ce3b83506ddadd307a26), imagen con URL pública del repo. Aviso: los carruseles del 15 al 28-dic fallaron en Buffer con «Instagram flagged this post as potential spam» y luego aparecen como enviados por otra vía (via network); revisar si estos salen. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  }
 ]
