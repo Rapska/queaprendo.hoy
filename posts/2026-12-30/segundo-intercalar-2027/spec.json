@@ -1,0 +1,21 @@
+{
+ "id": "segundo-intercalar-2027",
+ "caption": "¿Sabías que el reloj oficial llegó a marcar las 23:59:60? ⏱️ Entre 1972 y 2016 se añadieron 27 segundos extra a la hora mundial, y en 2026 se votó que dejen de sumarse desde el 20 de mayo de 2027. Desliza para ver por qué existían, qué cambia y qué matices tiene. Cuéntame: ¿te imaginabas un minuto de 61 segundos? Guárdalo y compártelo con alguien curioso.\n\n#ciencia #tiempo #curiosidades #datoscuriosos #aprendehoy",
+ "carousel": [
+  {"kind": "cover", "tag": "Ciencia", "title": "El {a|segundo extra} que ya no se sumará", "text": "Qué se decidió en 2026 sobre la hora oficial del mundo."},
+  {"kind": "statement", "tag": "El problema", "title": "La Tierra no es un {a|reloj} perfecto", "text": "Los relojes atómicos marcan un ritmo muy estable. La rotación de la Tierra varía y es algo más lenta, así que se van separando."},
+  {"kind": "formula", "tag": "La solución", "big": "{a|23:59:60}", "small": "Un minuto con 61 segundos", "text": "Desde 1972 se añadieron segundos extra para mantener la hora oficial (UTC) a menos de 0,9 s de la rotación terrestre."},
+  {"kind": "stat", "tag": "Cuántos fueron", "number": "27", "label": "segundos añadidos desde 1972", "text": "El último fue el 31 de diciembre de 2016. Todos sumaron un segundo; nunca se restó ninguno."},
+  {"kind": "statement", "tag": "El giro reciente", "title": "La Tierra {a|aceleró} un poco", "text": "El 29 de junio de 2022 fue el día más corto desde que hay relojes atómicos: 1,59 ms menos. Surgió la posibilidad de restar un segundo."},
+  {"kind": "statement", "tag": "La decisión", "title": "Desde el {a|20 de mayo de 2027}", "text": "En octubre de 2026 la Conferencia General de Pesas y Medidas aprobó un UTC continuo. La diferencia con la Tierra podrá llegar a 1 hora."},
+  {"kind": "bullets", "tag": "Ojo con esto", "title": "Matices {a|importantes}", "items": [
+   "{b|Este 31 de diciembre} no habrá segundo extra: ya estaba anunciado.",
+   "{b|El ajuste futuro} no está detallado: se fijó un límite de 1 hora.",
+   "{b|Es una decisión técnica:} redes y sistemas necesitan hora continua."
+  ], "note": "Fuentes: BIPM, NIST, NASA, Euronews, NPR."},
+  {"kind": "book", "tag": "Para seguir aprendiendo", "title": "Longitude", "author": "Dava Sobel · 1995", "desc": "La historia de John Harrison y los relojes que permitieron medir la longitud en el mar.", "cta": "Guárdalo y compártelo con alguien curioso."}
+ ],
+ "stories": [
+  {"kind": "story_cta", "tag": "Hora oficial", "title": "Un minuto con {a|61 segundos}", "author": "Pasó 27 veces · 1972-2016", "desc": "Por qué existió y por qué se acaba.", "cta": "Míralo en el feed."}
+ ]
+}

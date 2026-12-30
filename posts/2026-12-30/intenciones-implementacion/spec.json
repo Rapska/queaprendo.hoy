@@ -1,0 +1,23 @@
+{
+ "id": "intenciones-implementacion",
+ "caption": "¿Y si tu meta solo necesitara un «si… entonces…»? 🧠 La psicología llama intención de implementación a un plan que une una señal concreta con una acción. Desliza para ver cómo funciona, qué evidencia hay y cuáles son sus límites. Cuéntame: ¿qué meta te gustaría probar en 2027? Guárdalo y compártelo con alguien curioso.\n\n#psicologia #habitos #productividad #metas #aprendehoy",
+ "carousel": [
+  {"kind": "cover", "tag": "Psicología", "title": "Tu meta necesita un {a|«si… entonces…»}", "text": "Una técnica estudiada por la psicología para pasar de querer a hacer."},
+  {"kind": "statement", "tag": "El problema", "title": "Querer no {a|basta}", "text": "«Quiero hacer ejercicio» es una intención de meta. No dice cuándo, dónde ni cómo: eso lo fija un plan específico."},
+  {"kind": "formula", "tag": "La fórmula", "big": "Si {a|X}, entonces {a|Y}", "small": "Peter Gollwitzer la llamó «intención de implementación»", "text": "Ejemplo ilustrativo: «Si termino de cenar, entonces camino 15 minutos»."},
+  {"kind": "stat", "tag": "La evidencia", "number": "94", "label": "estudios en un metaanálisis", "text": "Los planes «si… entonces…» mostraron un efecto medio a grande sobre el logro de metas (Gollwitzer y Sheeran, 2006)."},
+  {"kind": "stat", "tag": "Un caso real", "number": "+4", "label": "puntos de vacunación", "text": "En una gran empresa de EE. UU., anotar fecha y hora para vacunarse subió la tasa de 33,1% a cerca de 37% (PNAS, 2011)."},
+  {"kind": "bullets", "tag": "Cómo usarlo", "title": "Un buen plan {a|concreto}", "items": [
+   "{b|Una señal clara:} una hora, un lugar o un evento.",
+   "{b|Una acción precisa,} no «hacer más».",
+   "{b|Una meta} que de verdad quieras lograr."
+  ], "note": "Los ejemplos son ilustrativos; adáptalos a tu vida."},
+  {"kind": "bullets", "tag": "Ojo con esto", "title": "Límites {a|reales}", "items": [
+   "{b|Hay que querer la meta:} el efecto depende de ese compromiso.",
+   "{b|No es magia:} en el estudio de la gripe fueron unos 4 puntos.",
+   "{b|Varía} según la persona y la meta."
+  ], "note": "Contenido educativo, no es asesoría."},
+  {"kind": "book", "tag": "Para seguir aprendiendo", "title": "Atomic Habits", "author": "James Clear · 2018", "desc": "Una guía práctica para construir hábitos pequeños y sostenerlos. En español: «Hábitos atómicos».", "cta": "Guárdalo y compártelo con alguien curioso."}
+ ],
+ "stories": []
+}
