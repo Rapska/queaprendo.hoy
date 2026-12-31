@@ -1,0 +1,23 @@
+{
+ "id": "efecto-2000-y2k",
+ "caption": "¿Qué pasó de verdad con el efecto 2000? 💾 Muchos programas guardaban el año con dos dígitos y se temía que «00» se leyera como 1900. Desliza para ver el costo, los fallos reales y por qué aún se discute si fue exagerado. Cuéntame: ¿recuerdas el cambio de milenio? Guárdalo y compártelo con alguien curioso.\n\n#informatica #historia #y2k #tecnologia #aprendehoy",
+ "carousel": [
+  {"kind": "cover", "tag": "Informática", "title": "El {a|error del año 2000}", "text": "Qué se temía, qué pasó de verdad y por qué todavía se discute."},
+  {"kind": "formula", "tag": "La causa", "big": "{a|70} = 1970", "small": "Años guardados con dos dígitos", "text": "Muchos programas omitían el «19» para ahorrar almacenamiento, que entonces era caro."},
+  {"kind": "statement", "tag": "El miedo", "title": "¿Y si «00» se leía como {a|1900}?", "text": "Se temían desde cálculos erróneos en hipotecas hasta apagones."},
+  {"kind": "stat", "tag": "El costo", "number": "100", "label": "mil millones de dólares gastados en EE. UU. (estimación)", "text": "Cifra citada por TIME y por el Senado de EE. UU.; otras estimaciones fueron más altas."},
+  {"kind": "statement", "tag": "Lo que sí pasó", "title": "Fallos {a|pequeños}, no el caos", "text": "La mayoría fueron errores menores, como una multa de miles de dólares en un videoclub por un video atrasado."},
+  {"kind": "bullets", "tag": "¿Exagerado?", "title": "Dos {a|lecturas}", "items": [
+   "{b|Sí funcionó:} un experto dijo que no hubo crisis porque se preparó una década antes.",
+   "{b|Fue exagerado:} Italia, Rusia o Corea del Sur hicieron poco y no sufrieron más fallos.",
+   "{b|La mayoría de expertos} cree que valió la pena, sin prueba definitiva."
+  ], "note": "Fuentes: TIME, Slate, National Geographic, The Conversation."},
+  {"kind": "bullets", "tag": "Ojo con esto", "title": "Matices {a|importantes}", "items": [
+   "{b|El costo} es una estimación; otras cifras fueron más altas.",
+   "{b|Quien hizo poco} pudo beneficiarse de parches hechos por otros.",
+   "{b|El 29 de febrero de 2000} también causó fallos menores."
+  ], "note": "Fuentes: Computerworld, The Conversation, EBSCO."},
+  {"kind": "book", "tag": "Para seguir aprendiendo", "title": "Code", "author": "Charles Petzold · 2.ª ed., 2022", "desc": "Cómo funcionan por dentro las computadoras y el software, explicado paso a paso.", "cta": "Guárdalo y compártelo con alguien curioso."}
+ ],
+ "stories": []
+}

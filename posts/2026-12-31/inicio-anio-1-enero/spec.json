@@ -1,0 +1,25 @@
+{
+ "id": "inicio-anio-1-enero",
+ "caption": "¿Por qué el año empieza el 1 de enero? 🗓️ En la antigua Roma el año arrancaba en marzo; el 1 de enero se fijó en 153 a. C. para los cónsules y Julio César lo llevó al calendario en 45 a. C. Desliza para ver la historia y sus matices. Cuéntame: ¿cómo recibes el año? Guárdalo y compártelo con alguien curioso.\n\n#historia #calendario #nochevieja #curiosidades #aprendehoy",
+ "carousel": [
+  {"kind": "cover", "tag": "Historia", "title": "¿Por qué el año empieza el {a|1 de enero}?", "text": "Durante siglos, Roma empezó su año en otro mes."},
+  {"kind": "statement", "tag": "Al principio", "title": "El año empezaba en {a|marzo}", "text": "El primer calendario romano tenía 10 meses y 304 días. Marzo, el mes de Marte, abría el año; el invierno no tenía nombre."},
+  {"kind": "statement", "tag": "Se suman dos meses", "title": "Enero y febrero {a|llegaron después}", "text": "Según la tradición, el rey Numa los añadió. Enero lleva el nombre de Jano, el dios de las puertas y los comienzos."},
+  {"kind": "stat", "tag": "El cambio", "number": "153", "label": "a. C.: los cónsules asumen el 1 de enero", "text": "Antes tomaban el cargo en marzo. Desde entonces el año civil romano empezó en enero."},
+  {"kind": "stat", "tag": "César y el calendario", "number": "445", "label": "días tuvo el año 46 a. C.", "text": "Julio César lo alargó para que el calendario juliano empezara el 1 de enero del 45 a. C."},
+  {"kind": "bullets", "tag": "Después", "title": "Y luego se {a|perdió}", "items": [
+   "{b|Edad Media:} celebrar el 1 de enero cayó en desuso.",
+   "{b|Otras fechas:} se usaron distintas fiestas cristianas.",
+   "{b|1582:} Gregorio XIII reformó el calendario y omitió 10 días."
+  ], "note": "Fuentes: History, National Geographic, Encyclopaedia Romana."},
+  {"kind": "bullets", "tag": "Ojo con esto", "title": "Matices {a|importantes}", "items": [
+   "{b|El motivo de 153 a. C.} se atribuye a la guerra en Hispania, con una sola fuente antigua.",
+   "{b|Otros historiadores} lo ven como una decisión administrativa.",
+   "{b|César decretó la reforma} en 46 a. C.; rigió desde el 45 a. C."
+  ], "note": "Fuentes: Encyclopaedia Romana, History, Amusing Planet."},
+  {"kind": "book", "tag": "Para seguir aprendiendo", "title": "Calendar", "author": "David Ewing Duncan · 1998", "desc": "Cómo la humanidad intentó medir el año, desde Julio César hasta el calendario que usamos hoy.", "cta": "Guárdalo y compártelo con alguien curioso."}
+ ],
+ "stories": [
+  {"kind": "story_cta", "tag": "Año Nuevo", "title": "El año empezaba en {a|marzo}", "author": "Roma antigua · 153 a. C.", "desc": "Por qué hoy empieza el 1 de enero.", "cta": "Míralo en el feed."}
+ ]
+}

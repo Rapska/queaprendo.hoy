@@ -1516,5 +1516,59 @@
   "categoria": "ciencia / tiempo",
   "ruta": "posts/2026-12-30/segundo-intercalar-2027/story-1.jpg",
   "estado": "Programado en Buffer el 2026-12-30: story 13:00 Santiago (id Buffer 6b34ce3b83506ddadd307a26), imagen con URL pública del repo. Aviso: los carruseles del 15 al 28-dic fallaron en Buffer con «Instagram flagged this post as potential spam» y luego aparecen como enviados por otra vía (via network); revisar si estos salen. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
+ },
+ {
+  "fecha": "2026-12-31",
+  "id": "inicio-anio-1-enero",
+  "tipo": "carrusel",
+  "tema": "Por qué el año empieza el 1 de enero: año romano desde marzo (10 meses, 304 días), enero y febrero añadidos según la tradición (Numa; Jano), cónsules asumen el 1-ene desde 153 a. C., año 46 a. C. de 445 días y calendario juliano desde el 1-ene-45 a. C., desuso medieval y reforma gregoriana de 1582 (10 días omitidos)",
+  "categoria": "historia / calendario",
+  "libro_recomendado": "Calendar: Humanity's Epic Struggle to Determine a True and Accurate Year — David Ewing Duncan (1998)",
+  "fuentes": [
+   "https://penelope.uchicago.edu/encyclopaedia_Romana/calendar/consuls.html",
+   "https://www.history.com/articles/new-year-march-ancient-rome",
+   "https://www.history.com/this-day-in-history/january-1/new-years-day",
+   "https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why",
+   "https://en.wikipedia.org/wiki/Ianuarius",
+   "https://robinfo.oma.be/astro-info/calendar/the-roman-and-julian-calendars/",
+   "https://www.amusingplanet.com/2021/07/46-bc-445-day-year.html",
+   "https://brewminate.com/rome-consuls-january-spain-war/",
+   "https://www.kirkusreviews.com/book-reviews/a/david-ewing-duncan-3/calendar-humanitys-epic-struggle-to-determine-a/",
+   "https://publishersweekly.com/9780380975280"
+  ],
+  "nota": "Verificado 2026-12-31 (WebSearch + WebFetch; varias páginas en copia almacenada). Calendario romano inicial de 10 meses y 304 días que empezaba en marzo: History, National Geographic. Enero y febrero añadidos según la tradición por Numa; enero por Jano: History, NatGeo, Wikipedia (Ianuarius; aclara que no está claro cuándo se reajustó el año). Cónsules asumen el 1-ene desde 153 a. C.: Encyclopaedia Romana, History, Wikipedia. Motivo (guerra en Hispania/Nobilior) se apoya en una sola frase antigua (Livio, periocha): Encyclopaedia Romana y Brewminate; History cita a Overtoom que lo ve como decisión administrativa (matiz incluido en el carrusel). Año 46 a. C. de 445 días: Observatorio Real de Bélgica y Amusing Planet (History habla de 67 días añadidos); calendario juliano rige desde 1-ene-45 a. C.: History, Amusing Planet, robinfo ('desde 45 a. C.'); decretado en 46 a. C. Edad Media: 1-ene cayó en desuso, otras fiestas cristianas: History y NatGeo. 1582 Gregorio XIII, 10 días omitidos: History; título de la obra de Duncan también habla de 'los diez días perdidos'. Se OMITIÓ: fecha del año nuevo medieval concreto (25-mar), adopción británica de 1752 (una sola fuente) y cuándo enero pasó a ser primer mes (fuentes difieren: 450 a. C. vs Numa). Libro: Kirkus y Publishers Weekly confirman título, autor y año 1998; no se confirmó edición en español.",
+  "estado": "Pendiente de programar en Buffer (se actualiza tras programar)."
+ },
+ {
+  "fecha": "2026-12-31",
+  "id": "efecto-2000-y2k",
+  "tipo": "carrusel",
+  "tema": "El efecto 2000 (Y2K): años con dos dígitos por ahorro de almacenamiento, miedo a que '00' fuera 1900, costo estimado de ~100.000 millones de dólares en EE. UU., fallos menores y el debate sobre si fue exagerado",
+  "categoria": "informática / historia",
+  "libro_recomendado": "Code: The Hidden Language of Computer Hardware and Software — Charles Petzold (Microsoft Press, 2.ª edición, 2022)",
+  "fuentes": [
+   "https://time.com/5752129/y2k-bug-history/",
+   "https://ebsco.com/research-starters/computer-science/y2k-crisis",
+   "https://www.computerworld.com/article/2593290/senate--y2k-fixes-worth-the-billions-spent.html",
+   "https://www.nationalgeographic.org/encyclopedia/Y2K-bug/",
+   "https://slate.com/news-and-politics/2000/01/were-the-y2k-preparations-in-vain.html",
+   "https://theconversation.com/if-you-think-the-millennium-bug-was-a-hoax-here-comes-a-history-lesson-129042",
+   "https://en.wikipedia.org/wiki/Code:_The_Hidden_Language_of_Computer_Hardware_and_Software",
+   "https://www.oreilly.com/library/view/-/9780137909261/"
+  ],
+  "nota": "Verificado 2026-12-31 (WebSearch + WebFetch; copias almacenadas). Causa (años de dos dígitos para ahorrar almacenamiento caro): TIME, NatGeo, EBSCO, The Conversation. Miedo (hipotecas erróneas a apagones): TIME. Costo ~US$100.000 M en EE. UU.: TIME (cita Washington Post), Computerworld (informe del Senado), EBSCO (Dpto. de Comercio), Slate; otras estimaciones más altas (Gartner 150-225 mil M, IDC 320 mil M mundial): Computerworld. Fallos menores, p. ej. multa de miles de dólares por un video atrasado: TIME, EBSCO, Slate (91.000 USD solo en Slate; se usó 'miles'). Debate: Saffo y Koskinen en TIME; países que hicieron poco (Italia, Rusia, Corea del Sur): NatGeo, Slate (Italia, Paraguay), The Conversation (Corea del Sur, Rusia); consenso de expertos de que valió la pena: Slate (2000) y The Conversation. Fallos del 29-feb-2000: EBSCO y Slate. Se OMITIÓ: Bob Bemer y sus advertencias de 1971/1979 (solo EBSCO), caso de la Observatorio Naval '19100' (solo EBSCO), planta de Ishikawa (solo NatGeo) y la cifra mundial de 500-600 mil M (sin fuente). Libro: Wikipedia (autor, Microsoft Press, 1.ª ed. 1999; 2.ª ed. 2022) y O'Reilly/Pearson confirman la 2.ª edición de 2022; por eso solo se cita la 2.ª edición.",
+  "estado": "Pendiente de programar en Buffer (se actualiza tras programar)."
+ },
+ {
+  "fecha": "2026-12-31",
+  "id": "story-inicio-anio-1-enero",
+  "tipo": "story",
+  "tema": "Story que apunta al carrusel de por qué el año empieza el 1 de enero",
+  "categoria": "historia / calendario",
+  "fuentes": [
+   "(ver inicio-anio-1-enero)"
+  ],
+  "nota": "Misma verificación que el carrusel inicio-anio-1-enero.",
+  "estado": "Pendiente de programar en Buffer (se actualiza tras programar)."
  }
 ]
