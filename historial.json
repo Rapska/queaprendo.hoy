@@ -1537,7 +1537,7 @@
    "https://publishersweekly.com/9780380975280"
   ],
   "nota": "Verificado 2026-12-31 (WebSearch + WebFetch; varias páginas en copia almacenada). Calendario romano inicial de 10 meses y 304 días que empezaba en marzo: History, National Geographic. Enero y febrero añadidos según la tradición por Numa; enero por Jano: History, NatGeo, Wikipedia (Ianuarius; aclara que no está claro cuándo se reajustó el año). Cónsules asumen el 1-ene desde 153 a. C.: Encyclopaedia Romana, History, Wikipedia. Motivo (guerra en Hispania/Nobilior) se apoya en una sola frase antigua (Livio, periocha): Encyclopaedia Romana y Brewminate; History cita a Overtoom que lo ve como decisión administrativa (matiz incluido en el carrusel). Año 46 a. C. de 445 días: Observatorio Real de Bélgica y Amusing Planet (History habla de 67 días añadidos); calendario juliano rige desde 1-ene-45 a. C.: History, Amusing Planet, robinfo ('desde 45 a. C.'); decretado en 46 a. C. Edad Media: 1-ene cayó en desuso, otras fiestas cristianas: History y NatGeo. 1582 Gregorio XIII, 10 días omitidos: History; título de la obra de Duncan también habla de 'los diez días perdidos'. Se OMITIÓ: fecha del año nuevo medieval concreto (25-mar), adopción británica de 1752 (una sola fuente) y cuándo enero pasó a ser primer mes (fuentes difieren: 450 a. C. vs Numa). Libro: Kirkus y Publishers Weekly confirman título, autor y año 1998; no se confirmó edición en español.",
-  "estado": "Pendiente de programar en Buffer (se actualiza tras programar)."
+  "estado": "Programado en Buffer el 2026-12-31: carrusel 09:00 Santiago (id Buffer 6b361fb3897ea29066fb1af1). Aviso: Buffer ahora exige IDs de asset (upload_asset con URL del repo) en vez de URLs directas en create_post; los carruseles del 15 al 28-dic fallaron con «Instagram flagged this post as potential spam» pero los del 30-dic salieron bien (status sent). Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  },
  {
   "fecha": "2026-12-31",
@@ -1557,7 +1557,7 @@
    "https://www.oreilly.com/library/view/-/9780137909261/"
   ],
   "nota": "Verificado 2026-12-31 (WebSearch + WebFetch; copias almacenadas). Causa (años de dos dígitos para ahorrar almacenamiento caro): TIME, NatGeo, EBSCO, The Conversation. Miedo (hipotecas erróneas a apagones): TIME. Costo ~US$100.000 M en EE. UU.: TIME (cita Washington Post), Computerworld (informe del Senado), EBSCO (Dpto. de Comercio), Slate; otras estimaciones más altas (Gartner 150-225 mil M, IDC 320 mil M mundial): Computerworld. Fallos menores, p. ej. multa de miles de dólares por un video atrasado: TIME, EBSCO, Slate (91.000 USD solo en Slate; se usó 'miles'). Debate: Saffo y Koskinen en TIME; países que hicieron poco (Italia, Rusia, Corea del Sur): NatGeo, Slate (Italia, Paraguay), The Conversation (Corea del Sur, Rusia); consenso de expertos de que valió la pena: Slate (2000) y The Conversation. Fallos del 29-feb-2000: EBSCO y Slate. Se OMITIÓ: Bob Bemer y sus advertencias de 1971/1979 (solo EBSCO), caso de la Observatorio Naval '19100' (solo EBSCO), planta de Ishikawa (solo NatGeo) y la cifra mundial de 500-600 mil M (sin fuente). Libro: Wikipedia (autor, Microsoft Press, 1.ª ed. 1999; 2.ª ed. 2022) y O'Reilly/Pearson confirman la 2.ª edición de 2022; por eso solo se cita la 2.ª edición.",
-  "estado": "Pendiente de programar en Buffer (se actualiza tras programar)."
+  "estado": "Programado en Buffer el 2026-12-31: carrusel 20:00 Santiago (id Buffer 6b361fb4897ea29066fb1af5). Aviso: Buffer ahora exige IDs de asset (upload_asset con URL del repo) en vez de URLs directas en create_post; los carruseles del 15 al 28-dic fallaron con «Instagram flagged this post as potential spam» pero los del 30-dic salieron bien (status sent). Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  },
  {
   "fecha": "2026-12-31",
@@ -1569,6 +1569,6 @@
    "(ver inicio-anio-1-enero)"
   ],
   "nota": "Misma verificación que el carrusel inicio-anio-1-enero.",
-  "estado": "Pendiente de programar en Buffer (se actualiza tras programar)."
+  "estado": "Programado en Buffer el 2026-12-31: story 13:00 Santiago (id Buffer 6b361fb40ddb17bb3e5673a1). Aviso: Buffer ahora exige IDs de asset (upload_asset con URL del repo) en vez de URLs directas en create_post; los carruseles del 15 al 28-dic fallaron con «Instagram flagged this post as potential spam» pero los del 30-dic salieron bien (status sent). Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  }
 ]
