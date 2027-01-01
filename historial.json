@@ -1570,5 +1570,56 @@
   ],
   "nota": "Misma verificación que el carrusel inicio-anio-1-enero.",
   "estado": "Programado en Buffer el 2026-12-31: story 13:00 Santiago (id Buffer 6b361fb40ddb17bb3e5673a1). Aviso: Buffer ahora exige IDs de asset (upload_asset con URL del repo) en vez de URLs directas en create_post; los carruseles del 15 al 28-dic fallaron con «Instagram flagged this post as potential spam» pero los del 30-dic salieron bien (status sent). Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
+ },
+ {
+  "fecha": "2027-01-01",
+  "id": "habito-66-dias",
+  "tipo": "carrusel",
+  "tema": "¿Cuánto tarda en formarse un hábito? El mito de los 21 días (Maxwell Maltz, Psycho-Cybernetics, 1960) vs. el estudio de UCL (Lally y colegas): 96 voluntarios, 12 semanas, 66 días de promedio, rango 18-254 (extrapolado)",
+  "categoria": "psicología / productividad (educativo)",
+  "libro_recomendado": "Atomic Habits — James Clear (Avery, 2018); ed. en español 'Hábitos atómicos'",
+  "fuentes": [
+   "https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit",
+   "https://bps.org.uk/research-digest/how-form-habit",
+   "https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/",
+   "https://jamesclear.com/new-habit",
+   "https://www.goodreads.com/author_blog_posts/18374767-think-it-takes-21-days-to-form-a-habit-think-again",
+   "https://www.penguinrandomhouse.com/books/543993/atomic-habits-by-james-clear/9780735211292",
+   "https://search.worldcat.org/title/1055766559",
+   "https://www.planetadelibros.com/libro-habitos-atomicos/310441?soporte=387403"
+  ],
+  "nota": "Verificado 2027-01-01 (WebSearch + WebFetch, varias páginas en copia almacenada). 66 días promedio, 96 participantes, 12 semanas (84 días): UCL News, BPS Research Digest, blog UCL, James Clear. Rango 18-254, con 254 como extrapolación: BPS y blog UCL. Fallar un día casi no afecta / fallar muchas veces reduce la automatización; ejercicio ~1,5 veces más lento que comer/beber: BPS (un día perdido: UCL News). Origen de los 21 días en Maxwell Maltz (cirujano plástico, 1960): blog UCL, James Clear, Goodreads (blog); la idea de que se confundió habituarse con formar hábito es interpretación de los autores del blog UCL (redactado como 'sugieren'). 82 de 96 terminaron y muestra de estudiantes universitarios: BPS (una sola fuente; dato secundario). Automatización autorreportada: UCL News. Libro: Penguin Random House y WorldCat confirman título, autor, editorial Avery y año 2018; título en español confirmado en Planeta de Libros (edición Diana 2023).",
+  "estado": "Reels: no se generan (reels/ESTADO.md = prueba-9-reels). Pendiente de programar en Buffer (se actualiza tras programar)."
+ },
+ {
+  "fecha": "2027-01-01",
+  "id": "euro-efectivo-2002",
+  "tipo": "carrusel",
+  "tema": "El euro en efectivo cumple 25 años: 1-ene-2002 en 12 países; antes, 1-ene-1999, 11 países como moneda electrónica; más de 50.000 millones de monedas y ~15.000 millones de billetes; doble circulación; 21 miembros desde Bulgaria (1-ene-2026)",
+  "categoria": "historia / economía (educativo)",
+  "libro_recomendado": "The Ascent of Money — Niall Ferguson (The Penguin Press, 2008)",
+  "fuentes": [
+   "https://www.ecb.europa.eu/euro/changeover/2002/html/index.en.html",
+   "https://www.bundesbank.de/en/tasks/topics/euro-cash-turns-20--856390",
+   "https://www.euronews.com/business/2022/01/12/key-facts-about-the-euro-20-years-after-eurocash-first-hit-our-streets",
+   "https://www.eeas.europa.eu/delegations/montenegro/20-years-euro-your-pocket_en",
+   "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html",
+   "https://hnb.hr/en/-/bugarska-je-uvela-euro",
+   "https://wcfia.harvard.edu/publications/ascent-money-financial-history-world"
+  ],
+  "nota": "Verificado 2027-01-01 (WebSearch + WebFetch, varias páginas en copia almacenada). 1-ene-2002 y 12 países: BCE, Bundesbank, Euronews, EEAS (lista de los 12: Bundesbank y EEAS). 1999, 11 países, moneda electrónica: Euronews y EEAS. Monedas >50.000 millones (BCE 52.000; Bundesbank >51.000) y billetes (BCE 14.890 millones; Bundesbank ~15.000): BCE y Bundesbank. Doble circulación de hasta dos meses: BCE; Alemania hasta el 28-feb-2002: Bundesbank (más el BCE, que fija el 1-mar-2002 como fin de la doble circulación). Bulgaria, 21.º miembro desde el 1-ene-2026: BCE y HNB. Libro: Harvard WCFIA (Penguin Press, 2008) y Penguin. Se OMITIÓ el tipo de conversión del marco, los kits de inicio y la cifra de monedas devueltas (una sola fuente), y el porcentaje de billetes fuera de la zona euro.",
+  "estado": "Reels: no se generan (reels/ESTADO.md = prueba-9-reels). Pendiente de programar en Buffer (se actualiza tras programar)."
+ },
+ {
+  "fecha": "2027-01-01",
+  "id": "story-habito-66-dias",
+  "tipo": "story",
+  "tema": "Story que apunta al carrusel del mito de los 21 días y el estudio de UCL",
+  "categoria": "psicología / productividad",
+  "fuentes": [
+   "(ver habito-66-dias)"
+  ],
+  "nota": "Misma verificación que el carrusel habito-66-dias.",
+  "estado": "Reels: no se generan (reels/ESTADO.md = prueba-9-reels). Pendiente de programar en Buffer (se actualiza tras programar)."
  }
 ]

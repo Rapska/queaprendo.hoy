@@ -1,0 +1,65 @@
+{
+ "id": "euro-efectivo-2002",
+ "caption": "Hoy el euro en efectivo cumple 25 años 💶 El 1 de enero de 2002, billetes y monedas empezaron a circular en 12 países; antes, desde 1999, había existido solo como dinero electrónico. Desliza para ver los números del cambio y sus matices. Cuéntame: ¿alguna vez usaste euros? Guárdalo y compártelo con alguien curioso.\n\nContenido educativo, no es asesoría.\n\n#historia #euro #economia #curiosidades #aprendehoy",
+ "carousel": [
+  {
+   "kind": "cover",
+   "tag": "Historia",
+   "title": "El euro en {a|efectivo} cumple 25 años",
+   "text": "El 1 de enero de 2002 empezó a circular en 12 países."
+  },
+  {
+   "kind": "stat",
+   "tag": "El estreno",
+   "number": "12",
+   "label": "países estrenaron billetes y monedas",
+   "text": "Alemania, Austria, Bélgica, España, Finlandia, Francia, Grecia, Irlanda, Italia, Luxemburgo, Países Bajos y Portugal."
+  },
+  {
+   "kind": "statement",
+   "tag": "Antes de 2002",
+   "title": "Primero fue {a|dinero invisible}",
+   "text": "El 1 de enero de 1999, 11 países lanzaron el euro, pero solo como moneda electrónica para mercados financieros y pagos sin efectivo."
+  },
+  {
+   "kind": "stat",
+   "tag": "La logística",
+   "number": "50.000",
+   "label": "millones de monedas, o más, se fabricaron para el cambio",
+   "text": "Y cerca de 15.000 millones de billetes, según el BCE y el Bundesbank."
+  },
+  {
+   "kind": "statement",
+   "tag": "La transición",
+   "title": "Dos monedas a la {a|vez}",
+   "text": "En algunos países se aceptaron ambas monedas hasta dos meses. Alemania permitió pagar en marcos hasta el 28 de febrero de 2002."
+  },
+  {
+   "kind": "stat",
+   "tag": "Hoy",
+   "number": "21",
+   "label": "países usan el euro",
+   "text": "Bulgaria se sumó el 1 de enero de 2026 y pasó a ser el miembro número 21 de la zona euro."
+  },
+  {
+   "kind": "bullets",
+   "tag": "Ojo con esto",
+   "title": "Matices {a|importantes}",
+   "items": [
+    "{b|Las cifras varían} según la fuente: el BCE cuenta 14.890 millones de billetes; el Bundesbank, unos 15.000.",
+    "{b|Cada país tuvo su calendario} de doble circulación, de hasta dos meses.",
+    "{b|Es un repaso histórico:} no opina si el euro conviene o no."
+   ],
+   "note": "Contenido educativo, no es asesoría."
+  },
+  {
+   "kind": "book",
+   "tag": "Para seguir aprendiendo",
+   "title": "The Ascent of Money",
+   "author": "Niall Ferguson · 2008",
+   "desc": "Una historia de las finanzas del mundo, desde la antigua Mesopotamia hasta hoy.",
+   "cta": "Guárdalo y compártelo con alguien curioso."
+  }
+ ],
+ "stories": []
+}

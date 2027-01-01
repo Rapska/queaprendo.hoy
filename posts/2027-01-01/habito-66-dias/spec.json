@@ -1,0 +1,78 @@
+{
+ "id": "habito-66-dias",
+ "caption": "¿De verdad un hábito se forma en 21 días? 🧠 Ese número viene de las observaciones de un cirujano plástico en 1960; un estudio de UCL midió otra cosa: 66 días de promedio, con un rango enorme entre personas. Desliza para ver qué encontraron y sus límites. Cuéntame: ¿qué hábito quieres construir este año? Guárdalo y compártelo con alguien curioso.\n\nContenido educativo, no es asesoría.\n\n#psicologia #habitos #productividad #añonuevo #aprendehoy",
+ "carousel": [
+  {
+   "kind": "cover",
+   "tag": "Psicología",
+   "title": "¿Cuánto tarda en formarse un {a|hábito}?",
+   "text": "El número que todos repiten quizá no sea el correcto."
+  },
+  {
+   "kind": "statement",
+   "tag": "El mito",
+   "title": "El famoso {a|21 días}",
+   "text": "Lo planteó Maxwell Maltz, cirujano plástico, en su libro de 1960: observó que sus pacientes tardaban unos 21 días en acostumbrarse a su nuevo rostro."
+  },
+  {
+   "kind": "statement",
+   "tag": "Una confusión",
+   "title": "Acostumbrarse no es {a|tener un hábito}",
+   "text": "Investigadores de UCL sugieren que se confundió habituarse a un cambio con automatizar una conducta. Eran observaciones, no un estudio de hábitos."
+  },
+  {
+   "kind": "stat",
+   "tag": "El estudio",
+   "number": "66",
+   "label": "días en promedio hasta que la conducta se volvió automática",
+   "text": "UCL siguió a 96 voluntarios que repitieron una conducta diaria durante 12 semanas."
+  },
+  {
+   "kind": "stat",
+   "tag": "La variación",
+   "number": "254",
+   "label": "días: lo proyectado para la persona más lenta; la más rápida tardó 18",
+   "text": "La variación entre personas fue enorme. El 254 es una estimación, no un caso medido."
+  },
+  {
+   "kind": "bullets",
+   "tag": "Lo que se observó",
+   "title": "Qué {a|ayudó} y qué no",
+   "items": [
+    "{b|Fallar un día} casi no afectó el avance posterior.",
+    "{b|Fallar muchas veces} redujo lo automática que llegó a ser la conducta.",
+    "{b|Lo simple} se automatizó antes: el ejercicio tardó cerca de 1,5 veces más que comer o beber."
+   ],
+   "note": "Fuentes: UCL y BPS Research Digest."
+  },
+  {
+   "kind": "bullets",
+   "tag": "Ojo con esto",
+   "title": "Matices {a|importantes}",
+   "items": [
+    "{b|El 66 es un promedio,} no un plazo que te toque a ti.",
+    "{b|Muestra pequeña:} 96 estudiantes universitarios; 82 terminaron.",
+    "{b|Automatización autorreportada:} las personas calificaban cuán automática se sentía."
+   ],
+   "note": "Contenido educativo, no es asesoría."
+  },
+  {
+   "kind": "book",
+   "tag": "Para seguir aprendiendo",
+   "title": "Atomic Habits",
+   "author": "James Clear · 2018",
+   "desc": "Un método práctico para construir buenos hábitos y dejar los malos. En español: «Hábitos atómicos».",
+   "cta": "Guárdalo y compártelo con alguien curioso."
+  }
+ ],
+ "stories": [
+  {
+   "kind": "story_cta",
+   "tag": "Hábitos",
+   "title": "No son {a|21 días}",
+   "author": "Mito vs. estudio de UCL",
+   "desc": "Cuánto tarda de verdad en formarse un hábito.",
+   "cta": "Míralo en el feed."
+  }
+ ]
+}
