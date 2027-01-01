@@ -1589,7 +1589,7 @@
    "https://www.planetadelibros.com/libro-habitos-atomicos/310441?soporte=387403"
   ],
   "nota": "Verificado 2027-01-01 (WebSearch + WebFetch, varias páginas en copia almacenada). 66 días promedio, 96 participantes, 12 semanas (84 días): UCL News, BPS Research Digest, blog UCL, James Clear. Rango 18-254, con 254 como extrapolación: BPS y blog UCL. Fallar un día casi no afecta / fallar muchas veces reduce la automatización; ejercicio ~1,5 veces más lento que comer/beber: BPS (un día perdido: UCL News). Origen de los 21 días en Maxwell Maltz (cirujano plástico, 1960): blog UCL, James Clear, Goodreads (blog); la idea de que se confundió habituarse con formar hábito es interpretación de los autores del blog UCL (redactado como 'sugieren'). 82 de 96 terminaron y muestra de estudiantes universitarios: BPS (una sola fuente; dato secundario). Automatización autorreportada: UCL News. Libro: Penguin Random House y WorldCat confirman título, autor, editorial Avery y año 2018; título en español confirmado en Planeta de Libros (edición Diana 2023).",
-  "estado": "Reels: no se generan (reels/ESTADO.md = prueba-9-reels). Pendiente de programar en Buffer (se actualiza tras programar)."
+  "estado": "Programado en Buffer el 2027-01-01: carrusel 09:00 Santiago (id Buffer 6b376fd71ce30ac4b7ef7265). Se subieron las imágenes con upload_asset (URL raw del repo) y se adjuntaron por ID. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  },
  {
   "fecha": "2027-01-01",
@@ -1608,7 +1608,7 @@
    "https://wcfia.harvard.edu/publications/ascent-money-financial-history-world"
   ],
   "nota": "Verificado 2027-01-01 (WebSearch + WebFetch, varias páginas en copia almacenada). 1-ene-2002 y 12 países: BCE, Bundesbank, Euronews, EEAS (lista de los 12: Bundesbank y EEAS). 1999, 11 países, moneda electrónica: Euronews y EEAS. Monedas >50.000 millones (BCE 52.000; Bundesbank >51.000) y billetes (BCE 14.890 millones; Bundesbank ~15.000): BCE y Bundesbank. Doble circulación de hasta dos meses: BCE; Alemania hasta el 28-feb-2002: Bundesbank (más el BCE, que fija el 1-mar-2002 como fin de la doble circulación). Bulgaria, 21.º miembro desde el 1-ene-2026: BCE y HNB. Libro: Harvard WCFIA (Penguin Press, 2008) y Penguin. Se OMITIÓ el tipo de conversión del marco, los kits de inicio y la cifra de monedas devueltas (una sola fuente), y el porcentaje de billetes fuera de la zona euro.",
-  "estado": "Reels: no se generan (reels/ESTADO.md = prueba-9-reels). Pendiente de programar en Buffer (se actualiza tras programar)."
+  "estado": "Programado en Buffer el 2027-01-01: carrusel 20:00 Santiago (id Buffer 6b376fd84ded4d9c91dbd16a). Se subieron las imágenes con upload_asset (URL raw del repo) y se adjuntaron por ID. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  },
  {
   "fecha": "2027-01-01",
@@ -1620,6 +1620,6 @@
    "(ver habito-66-dias)"
   ],
   "nota": "Misma verificación que el carrusel habito-66-dias.",
-  "estado": "Reels: no se generan (reels/ESTADO.md = prueba-9-reels). Pendiente de programar en Buffer (se actualiza tras programar)."
+  "estado": "Programado en Buffer el 2027-01-01: story 13:00 Santiago (id Buffer 6b376fd74ded4d9c91dbd168). Se subieron las imágenes con upload_asset (URL raw del repo) y se adjuntaron por ID. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  }
 ]
