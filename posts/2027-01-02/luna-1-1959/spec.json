@@ -1,0 +1,78 @@
+{
+ "id": "luna-1-1959",
+ "caption": "Hace 68 años, una sonda soviética pasó de largo la Luna y aun así hizo historia 🌙 Luna 1 despegó el 2 de enero de 1959 y se convirtió en el primer objeto humano en escapar de la gravedad terrestre. Desliza para ver qué logró, qué falló y qué midió. Cuéntame: ¿qué hito espacial te fascina más? Guárdalo y compártelo con alguien curioso.\n\n#historia #espacio #ciencia #curiosidades #aprendehoy",
+ "carousel": [
+  {
+   "kind": "cover",
+   "tag": "Historia espacial",
+   "title": "La sonda que {a|falló}… y aun así hizo historia",
+   "text": "Luna 1, 2 de enero de 1959."
+  },
+  {
+   "kind": "statement",
+   "tag": "El plan",
+   "title": "Apuntaba a la {a|Luna}",
+   "text": "Despegó el 2 de enero de 1959 desde Baikonur (URSS). Se cree que el objetivo era impactar la superficie lunar."
+  },
+  {
+   "kind": "stat",
+   "tag": "El fallo",
+   "number": "≈6.000",
+   "label": "km de distancia: pasó junto a la Luna el 4 de enero",
+   "text": "Tardó unas 34 horas en llegar. Las fuentes difieren en la causa exacta del error."
+  },
+  {
+   "kind": "statement",
+   "tag": "El primer logro",
+   "title": "Escapó de la {a|gravedad terrestre}",
+   "text": "Fue el primer objeto humano en alcanzar la velocidad de escape y el primero en orbitar el Sol: un «planeta artificial»."
+  },
+  {
+   "kind": "bullets",
+   "tag": "La ciencia",
+   "title": "Qué {a|midió}",
+   "items": [
+    "{b|Viento solar:} primeras mediciones directas del flujo de partículas del Sol.",
+    "{b|Campo magnético lunar:} no detectó uno.",
+    "{b|Nube de sodio:} soltó un rastro brillante el 3 de enero para que se pudiera seguir."
+   ],
+   "note": "Fuentes: EarthSky, This Day in Aviation y Astronomy."
+  },
+  {
+   "kind": "stat",
+   "tag": "Hoy",
+   "number": "450",
+   "label": "días dura su vuelta al Sol",
+   "text": "Su órbita solar queda entre la Tierra y Marte. En ruso se la llamó «Mechta» (Sueño)."
+  },
+  {
+   "kind": "bullets",
+   "tag": "Ojo con esto",
+   "title": "Matices {a|importantes}",
+   "items": [
+    "{b|La intención de impactar} es lo que se cree; no todas las fuentes lo dan por seguro.",
+    "{b|La causa del error} se describe distinto según la fuente.",
+    "{b|Las cifras varían:} algunas dan un rango de 5.000 a 7.500 km."
+   ],
+   "note": "Repaso histórico y divulgativo."
+  },
+  {
+   "kind": "book",
+   "tag": "Para seguir aprendiendo",
+   "title": "Sputnik: The Shock of the Century",
+   "author": "Paul Dickson · Walker, 2001",
+   "desc": "Cómo el Sputnik de 1957 sacudió a Estados Unidos y encendió la carrera espacial.",
+   "cta": "Guárdalo y compártelo con alguien curioso."
+  }
+ ],
+ "stories": [
+  {
+   "kind": "story_cta",
+   "tag": "Espacio",
+   "title": "Falló… y {a|escapó} de la Tierra",
+   "author": "Luna 1 · 2 de enero de 1959",
+   "desc": "La sonda que se saltó la Luna y orbitó el Sol.",
+   "cta": "Míralo en el feed."
+  }
+ ]
+}

@@ -1621,5 +1621,55 @@
   ],
   "nota": "Misma verificación que el carrusel habito-66-dias.",
   "estado": "Programado en Buffer el 2027-01-01: story 13:00 Santiago (id Buffer 6b376fd74ded4d9c91dbd168). Se subieron las imágenes con upload_asset (URL raw del repo) y se adjuntaron por ID. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
+ },
+ {
+  "fecha": "2027-01-02",
+  "id": "luna-1-1959",
+  "tipo": "carrusel",
+  "tema": "Luna 1 (Mechta): lanzada el 2-ene-1959 desde Baikonur; pasó a ~5.995 km de la Luna el 4-ene tras ~34 h; primer objeto humano en alcanzar la velocidad de escape y en orbitar el Sol; primeras mediciones directas del viento solar; sin campo magnético lunar detectado; nube de sodio el 3-ene; órbita solar de 450 días",
+  "categoria": "historia / ciencia (espacio)",
+  "libro_recomendado": "Sputnik: The Shock of the Century — Paul Dickson (Walker & Company, 2001)",
+  "fuentes": [
+   "https://www.astronomy.com/today-in-the-history-of-astronomy/today-in-the-history-of-astronomy-the-first-craft-leaves-the-bounds-of-earths-gravity/",
+   "https://www.thisdayinaviation.com/2-january-1959/",
+   "https://earthsky.org/space/this-date-in-science-luna-1-spacecraft-heads-toward-moon/",
+   "https://en.wikipedia.org/wiki/Luna_1",
+   "https://www.kirkusreviews.com/book-reviews/paul-dickson/sputnik",
+   "https://www.powells.com/book/sputnik-9780802713650"
+  ],
+  "nota": "Verificado 2027-01-02 (WebSearch + WebFetch, varias páginas en copia almacenada). Lanzamiento 2-ene-1959, paso junto a la Luna el 4-ene a ~5.995 km tras ~34 h, primer objeto en alcanzar la velocidad de escape/orbitar el Sol: This Day in Aviation, EarthSky, Wikipedia, Astronomy (Astronomy da 5.000-7.500 km; por eso se anota el rango en el carrusel). Viento solar (primeras mediciones directas): EarthSky, This Day in Aviation, Wikipedia. Sin campo magnético lunar detectado: This Day in Aviation y Wikipedia. Nube de sodio el 3-ene: Astronomy, EarthSky, Wikipedia. Órbita de 450 días y entre la Tierra y Marte: This Day in Aviation y Wikipedia. Nombre Mechta (Sueño): This Day in Aviation y Wikipedia. La intención de impactar la Luna se redacta como 'se cree' (EarthSky: 'many believe'; Wikipedia y This Day in Aviation la dan como objetivo); la causa del fallo difiere entre fuentes (antena de control, duración de la combustión de la tercera etapa, retraso de la señal desde tierra) y se redacta como tal. Libro: Kirkus y Powell's confirman título, autor, editorial Walker y año 2001.",
+  "estado": "Pendiente de programar en Buffer (carrusel 09:00 Santiago)."
+ },
+ {
+  "fecha": "2027-01-02",
+  "id": "efecto-anclaje",
+  "tipo": "carrusel",
+  "tema": "El efecto de anclaje: ruleta trucada de Tversky y Kahneman (Science, 1974; ruleta en 10 → mediana 25 %, en 65 → 45 % de países africanos en la ONU); Northcraft y Neale (1987, agentes inmobiliarios y estudiantes); pagar por acertar no eliminó el efecto; réplica en Many Labs (Klein et al., 2014)",
+  "categoria": "psicología / economía conductual (educativo)",
+  "libro_recomendado": "Thinking, Fast and Slow — Daniel Kahneman (Farrar, Straus and Giroux, 2011); ed. en español 'Pensar rápido, pensar despacio' (Penguin Bolsillo, 2014)",
+  "fuentes": [
+   "https://pubmed.ncbi.nlm.nih.gov/17835457/",
+   "https://sites.stat.washington.edu/peter/498.Sp16/Tversky.pdf",
+   "https://courses.eller.arizona.edu/mgmt/delaney/p_chapter13.pdf",
+   "https://en.wikipedia.org/wiki/Anchoring_effect",
+   "https://ideas.repec.org/a/eee/jobhdp/v39y1987i1p84-97.html",
+   "https://business.columbia.edu/sites/default/files-efs/imce-uploads/CDS/Anchoring%2CConfirmatorySearch%2CandtheConstructionofValues.pdf",
+   "https://www.doi.org/10.1027/1864-9335/A000178",
+   "https://psychologytoday.com/gb/blog/cultural-animal/202204/is-anchoring-and-adjustment-the-best-replicated-finding",
+   "https://www.casadellibro.com/libro-thinking-fast-and-slow/9780374275631/1956764",
+   "https://www.penguinrandomhouse.com/books/240541/pensar-rapido-pensar-despacio--thinking-fast-and-slow-by-daniel-kahneman/"
+  ],
+  "nota": "Verificado 2027-01-02 (WebSearch + WebFetch, varias páginas en copia almacenada). Ruleta en 10/65 y medianas 25/45: texto de Tversky y Kahneman (PDF U. Washington), capítulo U. Arizona y Wikipedia; artículo en Science 185(4157):1124-1131, 27-sep-1974 (PubMed). Pagar por acertar no redujo el efecto: PDF de Tversky y Wikipedia. Northcraft y Neale (1987, Organizational Behavior and Human Decision Processes 39(1):84-97): estudiantes y agentes tasaron una casa tras verla con distintos precios de lista; más alto el precio, más alta la tasación; también afectó a profesionales (Columbia, Arizona, Wikipedia); solo 1 de 10 agentes mencionó el precio de lista entre sus 3 factores principales (Arizona) y Wikipedia dice que los agentes negaron haber sido influidos. Many Labs (Klein et al., 2014): 36 muestras, 6.344 participantes, anclaje replicado con variación entre muestras (DOI/Social Psychology y Psychology Today). 'Muchos experimentos son de laboratorio con preguntas breves' se apoya en Psychology Today (mini-estudios de 1-2 minutos) y en el diseño de la ruleta. Se omitieron por tener una sola fuente: advertencias previas, 'considerar lo contrario' y fallos de réplica con anclas aleatorias. Libro: Casa del Libro confirma FSG 2011; Penguin Random House confirma el título en español, Penguin Bolsillo, 14-ene-2014.",
+  "estado": "Pendiente de programar en Buffer (carrusel 20:00 Santiago)."
+ },
+ {
+  "fecha": "2027-01-02",
+  "id": "story-luna-1-1959",
+  "tipo": "story",
+  "tema": "Story que apunta al carrusel de Luna 1 (2-ene-1959)",
+  "categoria": "historia / ciencia",
+  "fuentes": [],
+  "nota": "Usa los datos verificados del carrusel luna-1-1959.",
+  "estado": "Pendiente de programar en Buffer (story 13:00 Santiago)."
  }
 ]

@@ -1,0 +1,80 @@
+{
+ "id": "efecto-anclaje",
+ "caption": "¿Y si un número al azar cambiara lo que crees que vale algo? 🎯 Los psicólogos Tversky y Kahneman mostraron en 1974 que una cifra inicial, incluso irrelevante, puede sesgar nuestras estimaciones: es el efecto de anclaje. Desliza para ver el experimento de la ruleta, el caso de los agentes inmobiliarios y sus límites. Cuéntame: ¿te pasó al negociar un precio? Guárdalo y compártelo con alguien curioso.\n\nContenido educativo, no es asesoría.\n\n#psicologia #sesgoscognitivos #economiaconductual #curiosidades #aprendehoy",
+ "carousel": [
+  {
+   "kind": "cover",
+   "tag": "Psicología",
+   "title": "El número que te {a|engancha}",
+   "text": "Cómo una cifra irrelevante puede cambiar tus estimaciones."
+  },
+  {
+   "kind": "statement",
+   "tag": "La idea",
+   "title": "El efecto de {a|anclaje}",
+   "text": "Tendemos a partir de un número inicial y ajustar poco, aunque ese número no tenga nada que ver con la respuesta."
+  },
+  {
+   "kind": "rows",
+   "tag": "El experimento (1974)",
+   "title": "Una ruleta {a|trucada}",
+   "rows": [
+    {
+     "left": "Sale 10",
+     "mid": "→",
+     "right": "25 %",
+     "unit": "mediana"
+    },
+    {
+     "left": "Sale 65",
+     "mid": "→",
+     "right": "45 %",
+     "unit": "mediana"
+    }
+   ]
+  },
+  {
+   "kind": "statement",
+   "tag": "La pregunta",
+   "title": "¿Cuántos países de {a|África}?",
+   "text": "Tras ver el número de la ruleta, se estimó qué porcentaje de países de la ONU son africanos. El número al azar empujó las respuestas."
+  },
+  {
+   "kind": "statement",
+   "tag": "Con expertos",
+   "title": "También le pasa a los {a|profesionales}",
+   "text": "En 1987, estudiantes y agentes inmobiliarios tasaron una casa tras verla. Cuanto más alto el precio de lista que recibían, más alta su tasación."
+  },
+  {
+   "kind": "bullets",
+   "tag": "Lo que se observó",
+   "title": "Cuesta {a|soltar} el ancla",
+   "items": [
+    "{b|Pagar por acertar} no eliminó el efecto en un experimento clásico.",
+    "{b|La experiencia} no lo elimina: también afectó a profesionales.",
+    "{b|Sin darnos cuenta:} pocos agentes mencionaron el precio de lista entre sus razones."
+   ],
+   "note": "Fuentes: Science (1974) y revisiones académicas."
+  },
+  {
+   "kind": "bullets",
+   "tag": "Ojo con esto",
+   "title": "Matices {a|importantes}",
+   "items": [
+    "{b|Varía entre muestras:} el proyecto Many Labs (2014) lo replicó, con diferencias grandes.",
+    "{b|Es un promedio:} no una regla que se cumpla igual en cada persona.",
+    "{b|Muchos experimentos} son de laboratorio, con preguntas breves."
+   ],
+   "note": "Contenido educativo, no es asesoría."
+  },
+  {
+   "kind": "book",
+   "tag": "Para seguir aprendiendo",
+   "title": "Thinking, Fast and Slow",
+   "author": "Daniel Kahneman · 2011",
+   "desc": "Sesgos, intuición y decisiones. En español: «Pensar rápido, pensar despacio».",
+   "cta": "Guárdalo y compártelo con alguien curioso."
+  }
+ ],
+ "stories": []
+}
