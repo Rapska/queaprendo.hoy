@@ -1638,7 +1638,7 @@
    "https://www.powells.com/book/sputnik-9780802713650"
   ],
   "nota": "Verificado 2027-01-02 (WebSearch + WebFetch, varias páginas en copia almacenada). Lanzamiento 2-ene-1959, paso junto a la Luna el 4-ene a ~5.995 km tras ~34 h, primer objeto en alcanzar la velocidad de escape/orbitar el Sol: This Day in Aviation, EarthSky, Wikipedia, Astronomy (Astronomy da 5.000-7.500 km; por eso se anota el rango en el carrusel). Viento solar (primeras mediciones directas): EarthSky, This Day in Aviation, Wikipedia. Sin campo magnético lunar detectado: This Day in Aviation y Wikipedia. Nube de sodio el 3-ene: Astronomy, EarthSky, Wikipedia. Órbita de 450 días y entre la Tierra y Marte: This Day in Aviation y Wikipedia. Nombre Mechta (Sueño): This Day in Aviation y Wikipedia. La intención de impactar la Luna se redacta como 'se cree' (EarthSky: 'many believe'; Wikipedia y This Day in Aviation la dan como objetivo); la causa del fallo difiere entre fuentes (antena de control, duración de la combustión de la tercera etapa, retraso de la señal desde tierra) y se redacta como tal. Libro: Kirkus y Powell's confirman título, autor, editorial Walker y año 2001.",
-  "estado": "Pendiente de programar en Buffer (carrusel 09:00 Santiago)."
+  "estado": "Programado en Buffer el 2027-01-02: carrusel 09:00 Santiago (id Buffer 6b38c0435491fab350a092cb). Imágenes subidas con upload_asset (URL raw del repo) y adjuntadas por ID. Reels: no se generan (reels/ESTADO.md = prueba-9-reels)."
  },
  {
   "fecha": "2027-01-02",
@@ -1660,7 +1660,7 @@
    "https://www.penguinrandomhouse.com/books/240541/pensar-rapido-pensar-despacio--thinking-fast-and-slow-by-daniel-kahneman/"
   ],
   "nota": "Verificado 2027-01-02 (WebSearch + WebFetch, varias páginas en copia almacenada). Ruleta en 10/65 y medianas 25/45: texto de Tversky y Kahneman (PDF U. Washington), capítulo U. Arizona y Wikipedia; artículo en Science 185(4157):1124-1131, 27-sep-1974 (PubMed). Pagar por acertar no redujo el efecto: PDF de Tversky y Wikipedia. Northcraft y Neale (1987, Organizational Behavior and Human Decision Processes 39(1):84-97): estudiantes y agentes tasaron una casa tras verla con distintos precios de lista; más alto el precio, más alta la tasación; también afectó a profesionales (Columbia, Arizona, Wikipedia); solo 1 de 10 agentes mencionó el precio de lista entre sus 3 factores principales (Arizona) y Wikipedia dice que los agentes negaron haber sido influidos. Many Labs (Klein et al., 2014): 36 muestras, 6.344 participantes, anclaje replicado con variación entre muestras (DOI/Social Psychology y Psychology Today). 'Muchos experimentos son de laboratorio con preguntas breves' se apoya en Psychology Today (mini-estudios de 1-2 minutos) y en el diseño de la ruleta. Se omitieron por tener una sola fuente: advertencias previas, 'considerar lo contrario' y fallos de réplica con anclas aleatorias. Libro: Casa del Libro confirma FSG 2011; Penguin Random House confirma el título en español, Penguin Bolsillo, 14-ene-2014.",
-  "estado": "Pendiente de programar en Buffer (carrusel 20:00 Santiago)."
+  "estado": "Programado en Buffer el 2027-01-02: carrusel 20:00 Santiago (id Buffer 6b38c0445871fb99d5e6628a). Imágenes subidas con upload_asset (URL raw del repo) y adjuntadas por ID."
  },
  {
   "fecha": "2027-01-02",
@@ -1670,6 +1670,6 @@
   "categoria": "historia / ciencia",
   "fuentes": [],
   "nota": "Usa los datos verificados del carrusel luna-1-1959.",
-  "estado": "Pendiente de programar en Buffer (story 13:00 Santiago)."
+  "estado": "Programado en Buffer el 2027-01-02: story 13:00 Santiago (id Buffer 6b38c0445491fab350a092cc)."
  }
 ]
